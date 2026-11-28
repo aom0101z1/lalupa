@@ -221,6 +221,289 @@
   ],
   "casos": [
     {
+      "id": 3619,
+      "titulo": "Unidad para las Víctimas denuncia presunto desfalco en donaciones de la Dian",
+      "categoria": "denuncias",
+      "fecha": "2026-11-28",
+      "descripcion": "La Unidad para las Víctimas denunció un presunto desfalco en el manejo de donaciones administradas por la Dian destinadas a poblaciones vulnerables, en medio de la emergencia nacional derivada del terremoto. La denuncia apunta a posibles irregularidades en la ejecución de recursos de ayuda humanitaria.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/unidad-para-las-victimas-denuncio-presunto-desfalco-en-el-manejo-de-donaciones-de-la-dian-para-poblaciones-vulnerables/202610/",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Unidad para las Victimas / DIAN",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
+      "id": 3618,
+      "titulo": "Cancillería gestiona retorno de colombiana víctima de trata en Surinam",
+      "categoria": "internacional",
+      "fecha": "2026-11-28",
+      "descripcion": "La Cancillería de Colombia logró el regreso al país de una ciudadana colombiana víctima de trata de personas que se encontraba en Surinam, mediante gestiones diplomáticas de cooperación internacional.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/confidenciales/articulo/cancilleria-logro-el-regreso-de-colombiana-victima-de-trata-de-personas-desde-surinam/202651/",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3617,
+      "titulo": "Atentado con coche bomba en Villavicencio deja 23 heridos",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-11-24",
+      "descripcion": "Un vehículo bomba explotó frente al edificio de la Gobernación del Meta en Villavicencio, dejando al menos 23 heridos, incluida una menor de edad, y graves daños materiales. El presidente De la Espriella anunció su desplazamiento a la zona para atender la emergencia.",
+      "evidencia": "Reportado por Elconfidencial.com",
+      "fuentes": [
+        {
+          "nombre": "Elconfidencial.com",
+          "url": "https://www.elconfidencial.com/mundo/2026-11-24/atentado-villavicencio-vehiculo-bomba-heridos-1tps_4471159/",
+          "fecha": "2026-11-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Policia Militar / Gobernacion del Meta",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3616,
+      "titulo": "Nombramiento de médico como embajador ante Portugal",
+      "categoria": "gabinete",
+      "fecha": "2026-11-28",
+      "descripcion": "El Gobierno de Abelardo de la Espriella designó al médico cordobés Óscar Gómez como nuevo embajador de Colombia ante Portugal, publicando su hoja de vida. La designación se suma a otros nombramientos de profesionales de la medicina en cargos diplomáticos, incluyendo las embajadas en República Dominicana y Uruguay, consolidando un patrón de designaciones de médicos en el servicio exterior del nuevo gobierno.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/otro-medico-al-servicio-diplomatico-del-presidente-de-la-espriella-oscar-gomez-sera-embajador-de-colombia-ante-portugal-3605167",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Oscar Gomez"
+      ],
+      "entidad": "Presidencia de la Republica / Ministerio de Relaciones Exteriores",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3615,
+      "titulo": "De la Espriella respalda a Santiago Abascal (Vox) en elecciones de España",
+      "categoria": "internacional",
+      "fecha": "2026-11-28",
+      "descripcion": "El presidente Abelardo de la Espriella manifestó públicamente su apoyo a Santiago Abascal, líder de Vox, de cara a las elecciones presidenciales en España este domingo. Esta es la tercera vez que el mandatario colombiano interviene en contiendas electorales de otros países, tras haber respaldado previamente a Flávio Bolsonaro en Brasil y a María Elvira Salazar en Estados Unidos.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/de-la-espriella-manifesto-apoyo-a-abascal-para-las-presidenciales-en-espana-4536095",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Santiago Abascal"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3614,
+      "titulo": "Gobierno reconoce que embalses no alcanzarán meta de 80% ante El Niño",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-11-28",
+      "descripcion": "El Gobierno reconoció que los embalses del país no llegarán a la meta de 80% de nivel fijada para enfrentar El Niño. A partir del lunes el ministerio publicará un reporte diario sobre el nivel de los embalses y el cumplimiento de la meta de ahorro, con base en cálculos de la UMEC que estiman reducciones de entre 3% y 10%.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/gobierno-reconoce-que-los-embalses-no-llegaran-a-la-meta-de-80-para-enfrentar-el-nino-4536190",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Minas y Energia / UMEC",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3613,
+      "titulo": "Ejército desmantela central de comunicaciones del Clan del Golfo en Anorí",
+      "categoria": "seguridad",
+      "fecha": "2026-11-28",
+      "descripcion": "Tropas de la Séptima División del Ejército Nacional desmantelaron una central de comunicaciones del Clan del Golfo en zona rural de Anorí, Antioquia, durante una operación contra la Subestructura Jorge Mario Valle. En el procedimiento, en el corregimiento Liberia-El Charcón, se registró un combate tras el cual el cabecilla señalado alias Pinky logró huir.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/ejercito-desmantelo-central-de-comunicaciones-clan-del-golfo-anori-OI44194280",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "alias Pinky"
+      ],
+      "entidad": "Ejército Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3612,
+      "titulo": "Mujer irrumpe en audiencia en Cali para exigir cuentas sobre recursos del Fondo Milagro",
+      "categoria": "denuncias",
+      "fecha": "2026-11-28",
+      "descripcion": "Una mujer interrumpio una audiencia publica en Cali para reclamar respuestas sobre el destino de los recursos administrados por el Fondo Milagro para la reconstruccion tras el terremoto, evidenciando el descontento de damnificados por la falta de claridad en la ejecucion de los dineros.",
+      "evidencia": "Reportado por El Irreverente",
+      "fuentes": [
+        {
+          "nombre": "El Irreverente",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOU1ueERWQTFwNzNwLTJkTUp3a3E3TzlDWm85RTM0Tmp6VGtiQllhMnNBVDEwb3dhbkFjemdjTXl1N25kaklhRTNiVHZ0UnVsalZPRzNhMG13OUxxYV94Q2pOWVNIMWJuNFhxaEZIdnpEQTQ2ekMyWFhOTWIzWU5kWllvQ3BqMmhIUG5Cem5mNkYxZlgzLU9MOVBUNXo1dERXcmo1SGk0ZGZlLUNsQ0RHUzdYMDFSWTg0bzJWS1VRUXMwb2dTQml2LV9R?oc=5",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "negativo"
+    },
+    {
+      "id": 3611,
+      "titulo": "Fondo Milagro lidera implosion controlada del edificio Invico en Pereira",
+      "categoria": "avances",
+      "fecha": "2026-11-28",
+      "descripcion": "El edificio Invico, de 15 pisos y emblematico de Pereira, sera demolido mediante implosion controlada el 29 de noviembre tras sufrir graves afectaciones estructurales por el terremoto del 10 de agosto. El Fondo Milagro lidera el proceso como entidad contratante.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/pereira-se-despide-de-su-emblematico-edificio-invico-asi-sera-la-implosion-de-la-estructura-de-15-pisos-este-domingo-DI44190542",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "neutro"
+    },
+    {
+      "id": 3610,
+      "titulo": "De la Espriella denuncia 'bienes fantasma' en entrega de ayudas a victimas del terremoto",
+      "categoria": "denuncias",
+      "fecha": "2026-11-28",
+      "descripcion": "El presidente Abelardo de la Espriella denuncio la existencia de 'bienes fantasma' en el proceso de entrega de ayudas humanitarias a las victimas del terremoto, señalando posibles irregularidades en el reporte y distribucion de recursos y bienes destinados a los damnificados.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/bienes-fantasma-la-denuncia-del-presidente-abelardo-de-la-espriella-sobre-irregularidades-en-entrega-de-ayudas-a-las-victimas/202651/",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
+      "id": 3609,
+      "titulo": "Imputan a cuatro personas por irregularidades en convenio educativo indigena en Choco",
+      "categoria": "contratos",
+      "fecha": "2026-11-28",
+      "descripcion": "La Fiscalia imputo cargos a un contratista y tres subcontratistas por irregularidades en un convenio para la educacion de comunidades indigenas del Choco, que genero un detrimento patrimonial de $350 millones de pesos. El caso fue reportado el 28 de noviembre.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-imputa-a-cuatro-personas-por-irregularidades-en-convenio-para-la-educacion-de-comunidades-indigenas-del-choco-3605175",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23"
+    },
+    {
+      "id": 3608,
+      "titulo": "Juez niega reapertura de proceso contra Ricardo Roa por contratos de Ecopetrol",
+      "categoria": "contratos",
+      "fecha": "2026-11-28",
+      "descripcion": "El 27 de noviembre un juez de segunda instancia rechazo la solicitud de Helicol para reabrir la investigacion penal contra Ricardo Roa, expresidente de Ecopetrol, y otros funcionarios del sector petrolero, por presunto concierto para delinquir, interes indebido en contratos y acuerdos restrictivos de la competencia. La decision confirma el archivo previo del caso.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/juez-rechazo-solicitud-helicol-reabrir-proceso-penal-ricardo-roa-contratos-ecopetrol-PC44200258",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Ricardo Roa"
+      ],
+      "entidad": "Ecopetrol / Rama Judicial",
+      "estado": "Desmentido",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-28 23:23"
+    },
+    {
       "id": 3607,
       "titulo": "MinSalud lanza campaña nacional para prevenir quemados por pólvora",
       "categoria": "gestion-emergencia",
@@ -84132,7 +84415,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-11-28",
-    "total_casos": 3518,
+    "total_casos": 3530,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
