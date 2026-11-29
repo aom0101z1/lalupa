@@ -221,6 +221,241 @@
   ],
   "casos": [
     {
+      "id": 3637,
+      "titulo": "Congreso se alista para sesiones extras por la reforma tributaria",
+      "categoria": "economia",
+      "fecha": "2026-11-28",
+      "descripcion": "El Gobierno Nacional busca asegurar los votos necesarios para la aprobacion de la reforma tributaria antes del cierre del ano legislativo, en medio de sesiones extraordinarias inminentes en el Congreso de la Republica.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/congreso/sesiones-extras-son-inminentes-asi-estan-los-tiempos-en-la-recta-final-del-congreso-3605246",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3636,
+      "titulo": "De la Espriella exige que bienes de las Farc reparen a las victimas",
+      "categoria": "seguridad",
+      "fecha": "2026-11-29",
+      "descripcion": "El presidente Abelardo De la Espriella rechazo las excusas presentadas por las Farc sobre su patrimonio y exigio que los bienes de los responsables del conflicto se destinen efectivamente a la reparacion de las victimas.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/11/de-la-espriella-rechaza-excusas-de-las-farc-por-su-patrimonio/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3635,
+      "titulo": "Gobierno ajusta esquemas de seguridad de la UNP para concentrar recursos en riesgo real",
+      "categoria": "seguridad",
+      "fecha": "2026-11-29",
+      "descripcion": "El Gobierno Nacional anuncio ajustes en la asignacion de esquemas de proteccion de la Unidad Nacional de Proteccion (UNP), con el objetivo de concentrar recursos y personal de seguridad en personas que acrediten situaciones reales de riesgo.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/11/gobierno-colombiano-anuncia-el-retiro-de-esquemas-de-seguridad-y-cambios-en-la-unp/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Unidad Nacional de Proteccion (UNP) / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3634,
+      "titulo": "MinMinas anuncia marcador diario de embalses ante riesgo de racionamiento",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-11-28",
+      "descripcion": "El Ministerio de Minas y Energia anuncio que desde el lunes publicara diariamente un indicador sobre la carga de los embalses y el consumo energetico del dia anterior, como medida de transparencia ante el riesgo de racionamiento por El Nino.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/minminas-reconoce-riesgo-de-racionamiento-y-anuncia-marcador-diario/",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Minas y Energia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3633,
+      "titulo": "Gobierno anuncia que 45% de escoltas de la UNP seran veteranos y retirados de la Fuerza Publica",
+      "categoria": "seguridad",
+      "fecha": "2026-11-29",
+      "descripcion": "El presidente Abelardo de la Espriella anuncio el 28 de noviembre, durante la Convencion Nacional de Veteranos y Reservistas, que el 45% del personal de escoltas de la Unidad Nacional de Proteccion (UNP) estara conformado por veteranos, policias retirados y exmilitares, como parte de una reestructuracion de los esquemas de seguridad.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/de-la-espriella-45-escoltas-unp-veteranos-retirados-fuerza-publica-AC44208769",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Unidad Nacional de Proteccion (UNP) / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3632,
+      "titulo": "Red de contratos y titulos falsos vincula a Veronica Estrada, Daniel Quintero y Alejandro Toro",
+      "categoria": "contratos",
+      "fecha": "2026-11-28",
+      "descripcion": "Una investigacion revela que una cuestionada fundacion que recibio contratos millonarios de la Alcaldia de Medellin durante la administracion de Daniel Quintero (2020-2023) esta detras del ascenso politico de la representante suspendida Luz Veronica Estrada, cuyo escandalo por irregularidades en titulos academicos la llevo a ser apartada de su curul. El reportaje detalla los vinculos entre Estrada, Quintero y el empresario Alejandro Toro.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/veronica-estrada-estos-son-los-hilos-que-la-unen-con-daniel-quintero-PC44205381",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Luz Veronica Estrada",
+        "Daniel Quintero",
+        "Alejandro Toro"
+      ],
+      "entidad": "Alcaldia de Medellin",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03"
+    },
+    {
+      "id": 3631,
+      "titulo": "Capturan a alias 'Franco', cabecilla del Clan del Golfo en Magdalena",
+      "categoria": "seguridad",
+      "fecha": "2026-11-29",
+      "descripcion": "Autoridades capturaron en Magdalena a alias Franco, señalado cabecilla del Clan del Golfo, en un nuevo golpe de las fuerzas de seguridad contra esta estructura criminal bajo el gobierno de Abelardo de la Espriella.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/nuevo-golpe-contra-el-clan-del-golfo-en-magdalena-con-la-captura-de-alias-franco-la-autoridad-se-ejerce/202646/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "alias Franco"
+      ],
+      "entidad": "Policia Nacional / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3630,
+      "titulo": "Frustrado robo de camioneta de la UNP en Bogotá deja dos delincuentes muertos y dos capturados",
+      "categoria": "seguridad",
+      "fecha": "2026-11-28",
+      "descripcion": "Un intercambio de disparos entre un escolta de la Unidad Nacional de Protección (UNP) y cuatro delincuentes que intentaban robar una camioneta institucional dejó dos presuntos delincuentes muertos y dos capturados, en el norte de Bogotá, según la Policía Metropolitana.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/balacera-robo-camioneta-unp-dos-delincuentes-muertos-dos-capturados-bogota-CI44193177",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Unidad Nacional de Proteccion (UNP) / Policia Metropolitana de Bogota",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3629,
+      "titulo": "Fondo Milagro ofrece 1.600 viviendas terminadas en Cali y alrededores",
+      "categoria": "avances",
+      "fecha": "2026-11-28",
+      "descripcion": "El Fondo Milagro anunció la oferta de 1.600 viviendas terminadas para damnificados del terremoto en Cali y sus alrededores, como parte de la estrategia de reconstrucción en el Valle del Cauca.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN1ZMalBsWGZiQXpHUXdPekgyalRSVkxIOEM0cHdnVDJ1MnlDNGhLZFZOVVU4NTVoeF9xaE5ZaDhJX2dzU09iaVBDV3lIcVhzQWJoWURoT3ZKa28zdDVPVGNkY3VXQzNvbUxnVXlFQ2xFWDFqX0prOTR0MWRVaEpzbGk4LVU4R0c2TFJFZ0U3TGhUOFpNUU1TQUtiSWQ4bmpFaHBTTW1jSlFYcVVZVDN1NndrM2ROaURRVG5BVlpveGVvOEV6WExuQkV2V19DWDh3NGJaNzVnaEQ2OE1LaUM2OTRhcGJrb3gt0gHuAUFVX3lxTE50ZkVfX2J0RnEzZ19qS01GTXQ2amdvaXNEMTdjbnQ4X0dRT20xMXViNTlKNnJhZm8ydmFUMG9hWU9VVW43ZkpMbHBJV0t0SXhzWVJPNE9KdVNFQ2lSVDdqSGpvMlZtbldITzlOckdta2tiTEpRcUstVEZINDBzNmtWUVFhcU1oSC1uTHk5ZXRmOG5xcU1LWV9iZGtJa2wxMU9OOUVTTFh6T1pKX0ptY0g1LW9wVE1fZDJ2N1lfTjhuYlpENnR3TGJBcUxVVXpkMkJjMUJRNFdPZ2tuZFRVX3ljc0t3V3lrTTJfRmoxS3c?oc=5",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "positivo"
+    },
+    {
+      "id": 3628,
+      "titulo": "Gobierno responde por uso de donación de China para damnificados del terremoto en Chocó",
+      "categoria": "dineros",
+      "fecha": "2026-11-29",
+      "descripcion": "El vocero del Gobierno, Miller Soto, respondió a cuestionamientos sobre el uso de una donación de China destinada a atender a damnificados del terremoto en Chocó, junto con otros temas sobre seguridad de Petro y la muerte de un soldado.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/gobierno-nacional-le-respondio-a-gustavo-petro-HC44207550",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "Miller Soto"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 15:03",
+      "seccion": "terremoto",
+      "region": "choco",
+      "signo": "neutro"
+    },
+    {
       "id": 3627,
       "titulo": "Colombia recupera su lugar en el Grupo Egmont tras sanción en era Petro",
       "categoria": "internacional",
@@ -84599,7 +84834,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-11-29",
-    "total_casos": 3538,
+    "total_casos": 3548,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
