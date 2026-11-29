@@ -221,6 +221,190 @@
   ],
   "casos": [
     {
+      "id": 3627,
+      "titulo": "Colombia recupera su lugar en el Grupo Egmont tras sanción en era Petro",
+      "categoria": "internacional",
+      "fecha": "2026-11-28",
+      "descripcion": "La directora de la Uiaf, Martha Reyes, afirmó que Colombia 'recuperó la confianza ante la comunidad internacional de inteligencia financiera' al reingresar al Grupo Egmont, organismo que había sancionado al país por malas prácticas en el manejo de inteligencia financiera durante el gobierno de Petro. El hecho se presenta como un logro de gestión del nuevo gobierno en materia de lucha contra el lavado de activos.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/recuperamos-la-confianza-ante-la-comunidad-internacional-de-inteligencia-financiera-directora-de-la-uiaf-3605224",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Martha Reyes"
+      ],
+      "entidad": "Uiaf",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3626,
+      "titulo": "Capturan a cinco disidentes de 'Mordisco' en Nariño con explosivos",
+      "categoria": "seguridad",
+      "fecha": "2026-11-28",
+      "descripcion": "Operativo militar y policial en Nariño resultó en la captura de cinco disidentes de las Farc, entre ellos alias 'Gafitas', señalado de participar en el atentado con dron contra la Policía Metropolitana de Pasto del 7 de agosto. El presidente De la Espriella anunció el resultado del operativo que incluyó hallazgo de material explosivo.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/golpe-mordisco-en-narino-capturan-cinco-disidentes-con-explosivos",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "alias Gafitas"
+      ],
+      "entidad": "Ejercito Nacional / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3625,
+      "titulo": "Ponencia de ajuste fiscal continúa sin consenso en el Congreso",
+      "categoria": "economia",
+      "fecha": "2026-11-28",
+      "descripcion": "La ponencia para primer debate del proyecto de ley de ajuste fiscal del gobierno De la Espriella continúa estancada tras reuniones con partidos de la coalición, que mantienen objeciones al articulado. El Gobierno espera tener listo el texto esta semana.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/ponencia-para-primer-debate-de-proyecto-de-ley-de-ajuste-fiscal-continua-embolatada",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3624,
+      "titulo": "Gobierno firmará en diciembre acuerdo comercial con Estados Unidos",
+      "categoria": "internacional",
+      "fecha": "2026-11-28",
+      "descripcion": "El ministro de Comercio, Mauricio Gómez Amín, confirmó que el gobierno firmará en diciembre un acuerdo comercial con Estados Unidos para ampliar exportaciones, además de destacar avances comerciales con Japón y El Salvador, y una meta de atraer más de 500 billones de pesos en inversión extranjera.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/gobierno-firmara-el-proximo-mes-un-acuerdo-comercial-con-estados-unidos-para-ampliar",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Mauricio Gomez Amin"
+      ],
+      "entidad": "Ministerio de Comercio",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3623,
+      "titulo": "De la Espriella anuncia proyecto de ley para proteger a militares y policías",
+      "categoria": "seguridad",
+      "fecha": "2026-11-28",
+      "descripcion": "El presidente Abelardo de la Espriella anunció ante veteranos y reservistas de las Fuerzas Militares y la Policía un proyecto de ley para fortalecer el sistema de salud de la fuerza pública. El Ministerio de Defensa prepara una hoja de ruta para brindar atención digna a este sector.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/de-la-espriella-anuncio-proyecto-de-ley-para-proteger-militares-y-policias",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Ministerio de Defensa",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3622,
+      "titulo": "Gobierno desmiente a Petro sobre reducción de su esquema de seguridad",
+      "categoria": "mentiras",
+      "fecha": "2026-11-29",
+      "descripcion": "El Gobierno Nacional desmintió al expresidente Gustavo Petro, quien había denunciado una presunta reducción de su esquema de protección personal. Las autoridades aseguraron que el esquema se mantiene conforme a lo establecido por el Decreto 169 de 2018, calificando la afirmación de Petro como infundada.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/gobierno-nacional-desmiente-a-gustavo-petro-sobre-supuesta-reduccion-de-su-esquema-de-seguridad/202659/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro"
+      ],
+      "entidad": "Gobierno Nacional / Presidencia de la Republica",
+      "estado": "Desmentido",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34"
+    },
+    {
+      "id": 3621,
+      "titulo": "Lobista de la oficina 210 de la Casa de Nariño genera nuevo escándalo en el gobierno Petro",
+      "categoria": "corrupcion",
+      "fecha": "2026-11-29",
+      "descripcion": "Una investigación periodística revela la existencia de un misterioso lobista que operaba desde la oficina 210 de la Casa de Nariño durante el gobierno de Gustavo Petro, lo que ha desatado un nuevo escándalo sobre posibles influencias indebidas y tráfico de gestiones dentro del Palacio presidencial.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/la-historia-del-misterioso-lobista-de-la-oficina-210-de-la-casa-de-narino-que-desata-un-nuevo-escandalo-en-el-gobierno-petro/202619/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34"
+    },
+    {
+      "id": 3620,
+      "titulo": "Ejército incauta más de dos toneladas de marihuana en Funza",
+      "categoria": "seguridad",
+      "fecha": "2026-11-29",
+      "descripcion": "El Ejército Nacional incautó más de dos toneladas de marihuana en el municipio de Funza, Cundinamarca, y confirmó la captura de un sospechoso vinculado al cargamento. La operación se enmarca en la ofensiva del gobierno De la Espriella contra el narcotráfico en la región central del país.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/ejercito-incauta-mas-de-dos-toneladas-de-marihuana-en-funza-y-confirma-la-captura-de-un-sospechoso/202629/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 05:34",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3619,
       "titulo": "Unidad para las Víctimas denuncia presunto desfalco en donaciones de la Dian",
       "categoria": "denuncias",
@@ -84414,8 +84598,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-11-28",
-    "total_casos": 3530,
+    "ultima_actualizacion": "2026-11-29",
+    "total_casos": 3538,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
