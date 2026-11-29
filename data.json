@@ -221,6 +221,145 @@
   ],
   "casos": [
     {
+      "id": 3643,
+      "titulo": "Policía reporta 110 capturas en operativo contra el crimen en Norte de Santander",
+      "categoria": "seguridad",
+      "fecha": "2026-11-29",
+      "descripcion": "La Policía Nacional anunció una estrategia de seguridad en Norte de Santander que ha resultado en 110 capturas y 59 diligencias de allanamiento y registro, afectando a siete estructuras criminales que operaban en el territorio.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/policia-anuncia-estrategia-para-combatir-crimen-en-norte-de-santander",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 23:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3642,
+      "titulo": "Gerente del Fondo Milagro responde a senador por señalamientos de politizacion",
+      "categoria": "control",
+      "fecha": "2026-11-29",
+      "descripcion": "Luis Felipe Henao, gerente del Fondo Milagro, rechazo publicamente señalamientos de un senador sobre presunta desinformacion y politizacion en el manejo de los recursos de reconstruccion tras el terremoto.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/gerente-del-fondo-milagro-luis-felipe-henao-le-reclamo-al-senador-del-elefante-blanco-por-desinformacion-y-politizacion/202619/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Felipe Henao"
+      ],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 23:43",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3641,
+      "titulo": "Fitch y Oxford advierten riesgos fiscales y de deuda para Colombia",
+      "categoria": "economia",
+      "fecha": "2026-11-29",
+      "descripcion": "Las calificadoras Fitch y la Universidad de Oxford advirtieron sobre riesgos en la calificacion soberana de Colombia y el nivel de deuda publica, en medio de un camino legislativo incierto para la consolidacion fiscal, considerada la mas compleja de America Latina.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/borrador-automatico-3encrucijada-fiscal-en-colombia-fitch-y-oxford-advierten-riesgos-en-la-calificacion-soberana-y-la-deuda-publica/",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-11-29 23:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3640,
+      "titulo": "Damnificados del terremoto en Cali reciben tercer pago de ayudas economicas",
+      "categoria": "avances",
+      "fecha": "2026-11-29",
+      "descripcion": "Las autoridades anunciaron el inicio del tercer pago de apoyos economicos para los damnificados del terremoto en Cali y sus alrededores, y abrieron un cuarto corte para quienes aun no han cobrado sus ayudas, en el marco de la ejecucion de recursos del Fondo Milagro para la region.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/regiones/damnificados-del-terremoto-en-cali-recibiran-el-tercer-pago-a-partir-de-esta-fecha-507344",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro / Alcaldia de Cali",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-11-29 23:43",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "positivo"
+    },
+    {
+      "id": 3639,
+      "titulo": "Procuraduria archiva indagacion contra exdirector de la Ungrd Ruben Dario Acevedo",
+      "categoria": "corrupcion",
+      "fecha": "2026-11-29",
+      "descripcion": "Mediante auto del 19 de noviembre de 2026, la Procuraduria General de la Nacion archivo la indagacion disciplinaria contra el exdirector de la Ungrd Ruben Dario Acevedo, al concluir que las actuaciones administrativas investigadas no constituyeron falta disciplinaria y descartar cualquier sustraccion, modificacion o alteracion del acervo documental de la entidad.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/procuraduria-archiva-indagacion-contra-exdirector-ruben-dario-acevedo",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [
+        "Ruben Dario Acevedo"
+      ],
+      "entidad": "Procuraduria General de la Nacion / Ungrd",
+      "estado": "Desmentido",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 23:43"
+    },
+    {
+      "id": 3638,
+      "titulo": "Ecopetrol coloca bonos internacionales por US$2.000 millones con demanda récord de casi US$7.000 millones",
+      "categoria": "economia",
+      "fecha": "2026-11-29",
+      "descripcion": "El Gobierno Nacional anunció la emisión internacional de bonos de Ecopetrol por US$2.000 millones, destinada a reemplazar deuda existente y extender el perfil de vencimientos. Más de 235 inversionistas de Estados Unidos, Europa, Asia, Africa y America Latina participaron, con ordenes de compra que alcanzaron cerca de US$7.000 millones, 3,5 veces la oferta inicial, la demanda mas alta en cinco anos para bonos de la petrolera.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/economia/inversionistas-ofrecen-casi-us7000-millones-por-bonos-de-ecopetrol",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ecopetrol / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-29 23:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3637,
       "titulo": "Congreso se alista para sesiones extras por la reforma tributaria",
       "categoria": "economia",
@@ -84834,7 +84973,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-11-29",
-    "total_casos": 3548,
+    "total_casos": 3554,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
