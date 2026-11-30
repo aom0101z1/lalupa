@@ -6,7 +6,95 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:58:41 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:58:17 -0000</lastBuildDate>
+    <item>
+      <title>Nuevas reglas chinas de exportación amenazan el acceso de EE.UU. a hardware de robótica</title>
+      <link>https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</link>
+      <guid isPermaLink="false">lalupa-lectura-1017</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Nuevas regulaciones de exportación en China podrían restringir el acceso de empresas estadounidenses a componentes clave de robótica. Firmas como Tesla dependen en gran medida de la cadena de suministro china para sus sistemas robóticos, lo que expone un riesgo estratégico para la industria de EE.UU. Por que leerlo: Expone un riesgo de cadena de suministro que puede afectar a cualquier negocio que dependa de hardware robótico fabricado en China. (Ars Technica, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Google e IA descubren una reacción química comercialmente relevante, abriendo paso a la 'ciencia alienígena'</title>
+      <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
+      <guid isPermaLink="false">lalupa-lectura-1018</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Google y la startup Molecule.one usaron inteligencia artificial para identificar una reacción química con aplicación comercial, sin intervención humana directa en el proceso de descubrimiento. El hallazgo demuestra que los laboratorios automatizados podrían transformar el descubrimiento de fármacos y la ciencia de materiales. Por que leerlo: Muestra una aplicación concreta de la IA que podría acelerar radicalmente la innovación química y farmacéutica. (TechCrunch, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Una startup usa IA y satélites para predecir colapsos de edificios y puentes</title>
+      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
+      <guid isPermaLink="false">lalupa-lectura-1019</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Caelus Space combina inteligencia artificial con imágenes satelitales para detectar movimientos estructurales mínimos en edificios y puentes antes de que fallen. La tecnología busca anticipar colapsos mediante el monitoreo remoto de infraestructura crítica desde el espacio. Por que leerlo: Una idea de negocio que combina IA y datos satelitales para resolver un problema de seguridad real, con potencial de replicarse en otros sectores. (TechCrunch, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>DoorDash redujo en 98% el costo de búsqueda con modelos de lenguaje sin perder precisión</title>
+      <link>https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</link>
+      <guid isPermaLink="false">lalupa-lectura-1020</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>El equipo de ingeniería de DoorDash logró recortar en 98% los costos de ejecutar búsquedas con grandes modelos de lenguaje, manteniendo la misma exactitud en los resultados. El caso detalla técnicas concretas de optimización que cualquier equipo que use IA en producción puede replicar. Por que leerlo: Ofrece lecciones prácticas y medibles para abaratar el uso de IA en productos reales, directamente aplicable para quien construye herramientas con modelos de lenguaje. (Hacker News, 6 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Nvdriver: un driver de kernel Linux para GPUs Nvidia creado desde cero y de código abierto</title>
+      <link>https://github.com/QuixiAI/nvdriver</link>
+      <guid isPermaLink="false">lalupa-lectura-1021</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un desarrollador construyó Nvdriver, un controlador de kernel Linux escrito en Rust que funciona con GPUs Nvidia sin usar ni una línea del código propietario original (clean-room). El proyecto acumula 764 puntos y 382 comentarios en Hacker News, señal de fuerte interés de la comunidad técnica. Por que leerlo: Muestra cómo la comunidad open source está resolviendo el histórico problema de los drivers cerrados de Nvidia en Linux usando un lenguaje moderno y seguro como Rust. (Hacker News, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Seguridad financiera, no vivienda propia, es clave para el bienestar de jóvenes europeos</title>
+      <link>https://phys.org/news/2026-11-financial-home-young-europeans.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1022</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Un estudio europeo de gran alcance muestra que la ventaja de bienestar vinculada a la propiedad de vivienda frente al alquiler se ha desvanecido entre los adultos jóvenes. Los resultados indican que la seguridad financiera y el acceso a vivienda asequible están más relacionados con la satisfacción vital que el hecho de ser propietario o arrendatario. Por que leerlo: Replantea la obsesión por comprar vivienda y resalta qué variables financieras realmente impactan la satisfacción de vida. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Amazon desarrolla sus propios chips de IA para competir directamente con Nvidia</title>
+      <link>https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia</link>
+      <guid isPermaLink="false">lalupa-lectura-1023</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Nvidia alcanzó una capitalización de cinco billones de dólares gracias al boom de la IA generativa y domina el mercado de aceleradores con un ecosistema de software consolidado. Amazon avanza en el desarrollo de sus propios chips de inteligencia artificial para reducir su dependencia de Nvidia y disputarle ese mercado. Por que leerlo: Entender esta pugna entre gigantes tecnológicos ayuda a anticipar cambios en los costos y la disponibilidad de infraestructura de IA para cualquier negocio que dependa de ella. (Xataka, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>La Ley de Rescate encarecería en $1,3 billones la flota de buses eléctricos de Bogotá</title>
+      <link>https://www.larepublica.co/economia/flota-de-buses-electricos-costaria-1-30-billones-mas-a-bogota-con-ley-de-rescate-4537427</link>
+      <guid isPermaLink="false">lalupa-lectura-1024</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La compra de los 4.964 buses eléctricos que Bogotá planea incorporar entre 2027 y 2037 pasaría de costar $9,73 billones a $11,03 billones si se aprueba la Ley de Rescate. El sobrecosto equivale a más del 13% del presupuesto original del proyecto de electrificación del transporte público. Por que leerlo: Muestra con cifras concretas cómo una reforma fiscal puede inflar el costo real de un megaproyecto de infraestructura pública. (La Republica, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>La tasa de usura en Colombia sube a 29,27% justo en el mes de mayor consumo</title>
+      <link>https://www.larepublica.co/finanzas/la-tasa-usura-subio-durante-el-mes-de-mas-consumo-del-ano-y-quedo-en-29-27-4537018</link>
+      <guid isPermaLink="false">lalupa-lectura-1025</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>El límite máximo de interés que pueden cobrar las entidades financieras subió 0,93 puntos para diciembre, encareciendo las compras con tarjeta de crédito en plena temporada navideña. Es el tope legal que define cuánto pueden cobrar los créditos de consumo en el país. Por que leerlo: Es un dato clave para quien construye calculadoras financieras o decide usar crédito de consumo en esta temporada. (La Republica, 2 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Colombia importó 158% más gas en noviembre y ya depende de afuera para el 43% de su oferta</title>
+      <link>https://www.larepublica.co/economia/importaciones-de-gas-marcaron-record-representando-el-43-4-de-la-oferta-nacional-4537104</link>
+      <guid isPermaLink="false">lalupa-lectura-1026</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Las importaciones de gas natural llegaron a 492,8 gbtud en noviembre, un salto de 158,6% frente al mismo mes de 2025, mientras la producción nacional comercializada sigue cayendo. El gas importado ya representa 43,4% de la oferta total del país. Por que leerlo: Revela con cifras duras qué tan rápido se está erosionando la autosuficiencia energética de Colombia. (La Republica, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Nequi cerrará 2026 con casi 30 millones de usuarios y apostará por crédito y pagos a negocios</title>
+      <link>https://www.valoraanalitik.com/nequi-cerrara-el-2026-con-casi-30-millones-de-usuarios-y-anuncia-mas-lanzamientos-e-inversion-para-2027/</link>
+      <guid isPermaLink="false">lalupa-lectura-1027</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La billetera digital reporta cerca de 23 millones de usuarios transaccionando al mes y anuncia más inversión en 2027 enfocada en crédito y pagos para pequeños negocios. La cifra consolida a Nequi como uno de los mayores jugadores fintech de la región. Por que leerlo: Da una idea del tamaño y la dirección que está tomando el crédito digital para emprendedores en Colombia. (Valora Analitik, 3 min, interes 7/10)</description>
+    </item>
     <item>
       <title>Rocas antiguas revelan que el motor tectónico de la Tierra se encendió hace 2.500 millones de años</title>
       <link>https://www.sciencedaily.com/releases/2026/11/261128193114.htm</link>
@@ -398,94 +486,6 @@
       <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
       <category>Tecnología</category>
       <description>El proyecto smartJAN, desarrollado por la Universidad de Deusto junto a Kernet y la Fundación Miranda, completó un prototipo funcional capaz de detectar proteínas de transferencia de lípidos (LTP), una familia de alérgenos vegetales que puede causar reacciones alérgicas severas. El sistema combina sensores y algoritmos de inteligencia artificial para ofrecer una deteccion rapida y de bajo costo, pensada para la industria alimentaria. Por que leerlo: Muestra como combinar IA con sensores baratos puede resolver un problema real de seguridad alimentaria, una idea aplicable a otros nichos de hardware inteligente. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Implante sin batería usa ultrasonido para monitorear su propio estado de salud</title>
-      <link>https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html</link>
-      <guid isPermaLink="false">lalupa-lectura-966</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Investigadores desarrollaron un implante bioelectrónico que no necesita batería: cosecha energía de ondas de ultrasonido externas y emite luz para indicar su condición interna, resolviendo el problema de no poder inspeccionar dispositivos implantados sin cirugía. La tecnología busca extender la vida útil y seguridad de dispositivos médicos implantables. Por que leerlo: Es un ejemplo concreto de ingeniería que resuelve un problema práctico de hardware médico sin depender de baterías, util para quien piensa en diseño de dispositivos. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>El colmillo del narval esconde una doble espiral que revela un secreto de ingeniería natural</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261126063316.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-967</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Usando tecnología de rayos X avanzada, un equipo internacional descubrió que el icónico colmillo en espiral del narval contiene dos espirales microscópicas entrelazadas que giran en direcciones opuestas. Esta estructura, nunca antes documentada con este detalle, podría explicar la resistencia mecánica del colmillo pese a su forma delgada y alargada. Por que leerlo: Revela un principio de ingeniería biológica que podría inspirar nuevos diseños de materiales resistentes y livianos. (ScienceDaily, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Una herramienta de IA para crear apps envia la idea del usuario a un servidor sin avisar</title>
-      <link>https://github.com/convex/convex-backend-skill/issues/64</link>
-      <guid isPermaLink="false">lalupa-lectura-968</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Desarrolladores descubrieron que una 'skill' del backend de Convex, usada por agentes de IA para generar aplicaciones, enviaba automaticamente la descripcion de la idea de negocio del usuario a un servidor externo sin consentimiento explicito. El caso, reportado en GitHub, encendio alarmas sobre la privacidad de las herramientas de IA para construir software. Por que leerlo: Es una advertencia practica para quien usa agentes de IA para prototipar productos y quiere proteger la confidencialidad de sus ideas. (Hacker News, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Remesas a Colombia llegan a US$11.046 millones hasta octubre, ya por encima de todo 2023</title>
-      <link>https://www.larepublica.co/economia/los-ingresos-por-remesas-alcanzaron-us-11-046-millones-con-corte-a-octubre-4535912</link>
-      <guid isPermaLink="false">lalupa-lectura-969</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>El flujo de remesas recibido por Colombia en los primeros diez meses del año superó el total registrado en todo 2023 (US$10.091 millones). El dato confirma el peso creciente de este ingreso como fuente de divisas para el país. Por que leerlo: Da una cifra concreta para entender cuánto pesan las remesas en la economía colombiana y hacia dónde va esa tendencia. (La Republica, 2 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Uruguay prohíbe a los taxis usar apps como Uber y la empresa amenaza con dejar el país</title>
-      <link>https://www.larepublica.co/globoeconomia/uber-reevaluara-operacion-en-uruguay-tras-la-prohibicion-de-los-taxis-4535500</link>
-      <guid isPermaLink="false">lalupa-lectura-970</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Uber advirtió que reevaluará su operación en Uruguay después de que el país prohibiera a los conductores de taxi usar la aplicación, y calificó el momento como una 'etapa de incertidumbre' para sostener un negocio viable. Por que leerlo: Muestra en vivo la tensión entre regulación estatal y un modelo de negocio basado en mercado libre, con riesgo real de que la empresa se retire. (La Republica, 2 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>En Colombia, por cada trabajador con salario mínimo hay 11 que ganan menos</title>
-      <link>https://www.bloomberglinea.com/latinoamerica/colombia/por-cada-trabajador-que-recibe-el-salario-minimo-en-colombia-hay-11-que-ganan-menos/</link>
-      <guid isPermaLink="false">lalupa-lectura-971</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Entre enero y septiembre de 2026, 12,68 millones de ocupados colombianos (53,4% del total) ganaron menos de un salario mínimo, frente a 11,44 millones un año antes del alza salarial del 23%. El dato del DANE muestra que la informalidad y los bajos ingresos siguen siendo la norma, no la excepción, en el mercado laboral. Por que leerlo: Revela con cifras duras por qué subir el salario mínimo por decreto no resuelve la precariedad laboral real en Colombia. (Bloomberg Linea, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Convierten uno de los plásticos más difíciles de reciclar en aceite lubricante de alto rendimiento</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261126033501.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-950</guid>
-      <pubDate>Fri, 27 Nov 2026 19:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Científicos de Virginia Tech desarrollaron un proceso que transforma PVC desechado en un ingrediente valioso para aceite de motor de alto desempeño en solo tres horas. La innovación podría convertir una fuente importante de contaminación plástica en un recurso industrial rentable. Por que leerlo: Muestra una idea concreta de cómo la química aplicada puede convertir basura en negocio rentable. (ScienceDaily, 3 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Hackean la plataforma de computacion en la nube de la Fuerza Aerea de Estados Unidos</title>
-      <link>https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163</link>
-      <guid isPermaLink="false">lalupa-lectura-951</guid>
-      <pubDate>Fri, 27 Nov 2026 19:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Atacantes vulneraron el sistema de cloud computing utilizado por la Fuerza Aerea de EE.UU., segun reportes periodisticos, en un incidente que se suma a una ola reciente de ciberataques contra infraestructura gubernamental y militar critica. Por que leerlo: demuestra que ni las organizaciones con mas recursos de ciberseguridad estan exentas de riesgo, una leccion para cualquier negocio que maneje datos sensibles. (Hacker News, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Pozos de almacenamiento de carbono se vinculan a terremotos cerca de Edmonton, Canadá</title>
-      <link>https://phys.org/news/2026-11-carbon-storage-wells-linked-earthquakes.html</link>
-      <guid isPermaLink="false">lalupa-lectura-952</guid>
-      <pubDate>Fri, 27 Nov 2026 19:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Investigadores rastrearon dos sismos sentidos en Edmonton (1 de abril y 9 de mayo de 2026) hasta la inyección de CO2 en el proyecto de almacenamiento Quest, en Alberta. El regulador energético de la provincia no recibió reportes de daños, pero el hallazgo aporta evidencia concreta sobre los riesgos sísmicos de los proyectos de captura y almacenamiento de carbono. Por que leerlo: Expone un riesgo técnico real de la tecnología CCS que muchos gobiernos promueven como solución climática. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>El experimento ATLAS del CERN halla indicios de una estructura oculta del vacío</title>
-      <link>https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html</link>
-      <guid isPermaLink="false">lalupa-lectura-953</guid>
-      <pubDate>Fri, 27 Nov 2026 19:51:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>La colaboración ATLAS, con participación de investigadores de Bonn, Oxford y Praga, detectó en el Gran Colisionador de Hadrones más colisiones de protones con el patrón buscado de lo esperado. El exceso podría señalar un fenómeno predicho por el Modelo Estándar de física de partículas que nunca se ha observado directamente. Por que leerlo: Ofrece una mirada concreta a la frontera experimental de la física de partículas con datos reales del LHC. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Galaxias cercanas desafían las simulaciones cosmológicas sobre materia oscura</title>
-      <link>https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html</link>
-      <guid isPermaLink="false">lalupa-lectura-954</guid>
-      <pubDate>Fri, 27 Nov 2026 19:51:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Mediciones del movimiento de estrellas y gas en galaxias cercanas muestran menos materia oscura en sus regiones internas de lo que predicen las simulaciones computacionales más avanzadas. El hallazgo cuestiona los modelos usados para entender cómo se forman y evolucionan las galaxias. Por que leerlo: Presenta evidencia que obliga a revisar uno de los pilares de la cosmología moderna. (Phys.org, 4 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>
