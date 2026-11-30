@@ -221,6 +221,74 @@
   ],
   "casos": [
     {
+      "id": 3646,
+      "titulo": "Gobierno impulsa cuatro reformas para agilizar entrega rural de tierras",
+      "categoria": "economia",
+      "fecha": "2026-11-29",
+      "descripcion": "El Gobierno Nacional presentará ante el Congreso un paquete de cuatro reformas, enmarcadas en el próximo Plan Nacional de Desarrollo, orientadas a agilizar la entrega de tierras rurales y beneficiar a más de 400.000 familias del sector arrocero y comunidades rurales del país.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/gobierno-impulsa-cuatro-reformas-para-agilizar-entrega-rural-de-tierras",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-30 06:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3645,
+      "titulo": "Disminuyen citaciones a debates de control politico a ministros en el Congreso",
+      "categoria": "gabinete",
+      "fecha": "2026-11-29",
+      "descripcion": "Tras casi cuatro meses del gobierno de Abelardo de la Espriella, las plenarias de Cámara y Senado han citado a un menor número de ministros a debates de control político en comparación con el gobierno anterior, segun un analisis reportado por El Nuevo Siglo.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/bajo-indice-sobre-el-control-los-nuevos-ministros-en-el-congreso",
+          "fecha": "2026-11-29"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-11-30 06:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3644,
+      "titulo": "Colombia extradita a presunto narcotraficante buscado por República Dominicana",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "Autoridades colombianas entregaron a República Dominicana a César Augusto Rodríguez Severino, alias 'Dondy', capturado el 19 de noviembre de 2026 en Cali y requerido por narcotráfico y lavado de activos, según informó el Ministerio Público dominicano el 30 de noviembre.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/11/autoridades-colombianas-entregan-a-republica-dominicana-un-hombre-buscado-por-narcotrafico/",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "César Augusto Rodríguez Severino"
+      ],
+      "entidad": "Policia Nacional / Fiscalia General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-11-30 06:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3643,
       "titulo": "Policía reporta 110 capturas en operativo contra el crimen en Norte de Santander",
       "categoria": "seguridad",
@@ -84972,8 +85040,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-11-29",
-    "total_casos": 3554,
+    "ultima_actualizacion": "2026-11-30",
+    "total_casos": 3557,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
