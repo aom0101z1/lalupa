@@ -221,6 +221,593 @@
   ],
   "casos": [
     {
+      "id": 3671,
+      "titulo": "Cancillería posesiona nuevos embajadores en Bolivia, Países Bajos e Israel",
+      "categoria": "internacional",
+      "fecha": "2026-11-30",
+      "descripcion": "La Cancillería de Colombia posesionó a un nuevo embajador en Bolivia y en Países Bajos, mientras Tania Gilinski presentó credenciales ante Israel. Además se publicó la hoja de vida del nominado como embajador ante el Vaticano, en el marco de la reorganización diplomática del gobierno De la Espriella.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/canciller-posesiono-a-embajador-en-bolivia-y-tania-gilinski-presento-credenciales-ante-israel-asi-se-mueve-la-diplomacia-de-de-la-espriella-3605694",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Tania Gilinski"
+      ],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3670,
+      "titulo": "Gobierno lanza campaña para reducir consumo de agua, energía y gas ante El Niño",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-11-30",
+      "descripcion": "El Gobierno Nacional puso en marcha una campaña para promover el ahorro de agua, energía y gas en todo el país ante los efectos del fenómeno de El Niño y el riesgo de desabastecimiento, complementando medidas previas del Ministerio de Minas sobre niveles de embalses.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/11/gobierno-colombiano-pide-reducir-el-consumo-de-agua-energia-y-gas-ante-la-llegada-de-el-nino/",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3669,
+      "titulo": "Frustrado robo a lideresa escoltada por la UNP en Barrancabermeja deja un muerto",
+      "categoria": "seguridad",
+      "fecha": "2026-12-01",
+      "descripcion": "La UNP reportó que un intento de robo contra una lideresa social en Barrancabermeja, quien viajaba con dos escoltas, terminó en una balacera que dejó un presunto asaltante muerto. La entidad confirmó la incautación de elementos y la presunta desaparición de dos chalecos antibalas tras el enfrentamiento.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/01/balacera-por-intento-de-robo-a-una-lideresa-en-barrancabermeja-dejo-un-presunto-asaltante-muerto-la-unp-revelo-detalles/",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Unidad Nacional de Proteccion (UNP)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3668,
+      "titulo": "Inversionistas prevén trabas al paquete económico de De la Espriella y alza del salario mínimo",
+      "categoria": "economia",
+      "fecha": "2026-11-30",
+      "descripcion": "Un sondeo de Bloomberg Línea entre inversionistas muestra optimismo sobre el rumbo económico de Colombia bajo De la Espriella, pero anticipan dificultades para aprobar propuestas de la Ley de Rescate en el Congreso. Los analistas proyectan un incremento del salario mínimo de entre 8% y 9% para 2027.",
+      "evidencia": "Reportado por Bloomberg Linea",
+      "fuentes": [
+        {
+          "nombre": "Bloomberg Linea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inversores-confian-en-colombia-pero-auguran-trabas-al-paquete-economico-de-de-la-espriella/",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3667,
+      "titulo": "DIAN exime de impuesto a beneficiarios de subsidios estatales",
+      "categoria": "economia",
+      "fecha": "2026-11-30",
+      "descripcion": "La DIAN emitió una nueva norma que exime del pago de impuestos a las personas que reciben subsidios del Estado en Colombia, tras solicitudes de contribuyentes que cuestionaron que estos recursos fueran considerados ingreso gravable.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/personas-que-reciben-estos-subsidios-en-colombia-no-tendran-que-pagar-este-impuesto-con-nueva-norma-de-la-dian/",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "DIAN",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3666,
+      "titulo": "Gobierno descarta impuesto de renta para salarios desde $3,5 millones en la Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-11-30",
+      "descripcion": "El ministro de Hacienda, Miguel Gómez, confirmó que la propuesta de extender el impuesto de renta a personas que ganan desde $3,5 millones mensuales fue descartada de la Ley de Rescate que el gobierno De la Espriella tramita en el Congreso.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/no-habra-impuesto-de-renta-para-personas-que-ganen-3-5-millones-mensuales-4537095",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Miguel Gómez"
+      ],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3665,
+      "titulo": "Fiscalía desarticula red que creó 150 páginas falsas para pagos de SOAT y pico y placa",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "La Fiscalía General de la Nación identificó a seis presuntos integrantes de una red que creó cerca de 150 sitios web fraudulentos para estafar a ciudadanos que pagaban el SOAT y el pico y placa solidario en Bogotá. La estructura fue descubierta tras operativos de la Policía Nacional en Bogotá, Fusagasugá y Soacha.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/red-150-paginas-fraudulentas-soat-pago-pico-y-placa-fiscalia-JB44236953",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fiscalia General de la Nacion / Policia Nacional",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3664,
+      "titulo": "De la Espriella ordena más vigilancia en vías de Caquetá tras quema de bus",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "Tras un ataque en el que delincuentes en motocicleta interceptaron y quemaron un bus de la empresa Coomotor en la vía Florencia-Bogotá, en Puerto Rico, Caquetá, el presidente Abelardo de la Espriella ordenó reforzar la vigilancia en las carreteras del departamento.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/queman-bus-carretera-caqueta-abelardo-espriella-ordena-vigilancia-HB44237624",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Presidencia de la Republica / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3663,
+      "titulo": "Congresistas del Pacto Histórico generan incidente diplomático por viaje a Taiwán",
+      "categoria": "diplomaticos",
+      "fecha": "2026-11-30",
+      "descripcion": "Nueve congresistas colombianos, incluidos Agmeth Escaf y Mary Jurado del Pacto Histórico, viajaron a Taiwán generando un choque diplomático con China. El propio Gustavo Petro se pronunció sobre el viaje, calificándolo de 'error diplomático', mientras el partido emitió un comunicado de rechazo.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/congresistas-pacto-historico-viaje-taiwan-polemica-diplomatica-china-DH44259291",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Agmeth Escaf",
+        "Mary Jurado",
+        "Gustavo Petro"
+      ],
+      "entidad": "Congreso de la Republica / Pacto Historico",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02"
+    },
+    {
+      "id": 3662,
+      "titulo": "Universidad Nacional confirma que la senadora Isabel Zuleta no se graduó como historiadora",
+      "categoria": "mentiras",
+      "fecha": "2026-11-30",
+      "descripcion": "La Universidad Nacional confirmó, en respuesta a un derecho de petición, que la senadora del Pacto Histórico Isabel Zuleta no se graduó del pregrado de Historia en esa institución, pese a haber afirmado públicamente y en perfiles profesionales haber estudiado esa carrera.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/isabel-zuleta-no-se-graduo-historiadora-universidad-nacional-confirmo-EE44265625",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Isabel Zuleta"
+      ],
+      "entidad": "Universidad Nacional de Colombia / Congreso de la Republica",
+      "estado": "Comprobado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02"
+    },
+    {
+      "id": 3661,
+      "titulo": "Abogados denuncian a Gustavo Petro por llamado a 'golpe de Estado'",
+      "categoria": "abuso-poder",
+      "fecha": "2026-11-30",
+      "descripcion": "Un grupo de reconocidos abogados presentó una denuncia contra el expresidente Gustavo Petro por supuestamente llamar a un 'golpe de Estado', en medio de la tensión política tras el fin de su gobierno.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazFfcEpMLUQ1MXE0SjlaOWhDTWhrREpmNWJDLTk2QmFwb3EwXzlpOUxfYnU2RlNxTXA4bndNOUxwWU93NDNUUzhaSU12bHJLakIxVEFlMUVpZWk0UWFiTDh2aGxlVWc1aERhOWxud3pRd0pVdFAyOG8tM0hPRUk4VmNNQkhUWFRPU3l3dGJOOXF3ODRWdTFMSEJIalRSdWJIdFpVVFJtWjlkUElyVE5QcU9aWHRkMVduc2ZTampmQUFmMTNtQmZtMWYzRWhBZ2c?oc=5",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro"
+      ],
+      "entidad": "Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02"
+    },
+    {
+      "id": 3660,
+      "titulo": "Fiscalía impone medidas cautelares sobre 43 bienes de la banda 'Familia P' en Cúcuta",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "La Fiscalía General de la Nación impuso medidas cautelares sobre 43 bienes con presuntos nexos a la banda criminal 'Familia P' de Cúcuta, liderada por alias 'Porras', quien habría usado testaferros para ocultar su fortuna.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/golpe-a-la-familia-p-fiscalia-impuso-medidas-cautelares-sobre-43-bienes-que-tendrian-nexos-con-la-banda-de-cucuta-3605633",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Alias Porras"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3659,
+      "titulo": "Cartagena invertirá $60.000 millones para ampliar operación de cruceros",
+      "categoria": "obras",
+      "fecha": "2026-11-30",
+      "descripcion": "El Gobierno de De la Espriella definió una hoja de ruta de inversión de $60.000 millones en Cartagena para los próximos cinco años, buscando aumentar la llegada de cruceros a la ciudad.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/regiones/cartagena-invertira-60-000-millones-para-recibir-mas-cruceros-esta-es-la-meta-para-los-proximos-cinco-anos-507443",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Alcaldia de Cartagena",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3658,
+      "titulo": "Fondo Milagro reporta $15 billones movilizados para reconstrucción",
+      "categoria": "dineros",
+      "fecha": "2026-11-30",
+      "descripcion": "El gerente del Fondo Milagro indicó que la entidad ha reunido cerca de $15 billones en recursos e inversiones para la reconstrucción tras el terremoto, con una meta de alcanzar $58 billones en inversiones totales.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/fondo-milagro-reune-15-billones-para-la-reconstruccion-y-busca-llegar-a-58-billones-en-inversiones/",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "positivo"
+    },
+    {
+      "id": 3657,
+      "titulo": "Alcaldía de Cali y Tiendas Ara entregan ayudas a 3.000 familias damnificadas",
+      "categoria": "damnificados",
+      "fecha": "2026-12-01",
+      "descripcion": "La Alcaldía de Cali se alió con Tiendas Ara para entregar $2.160 millones en apoyos mensuales de $120.000 durante seis meses a 3.000 familias afectadas por el terremoto, redimibles en alimentos y productos de aseo.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/alcaldia-cali-ara-apoyo-terremoto-colombia/",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Alcaldia de Cali / Tiendas Ara",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "positivo"
+    },
+    {
+      "id": 3656,
+      "titulo": "Incautan diez toneladas de estaño al ELN en Vichada destinadas a Asia",
+      "categoria": "seguridad",
+      "fecha": "2026-12-01",
+      "descripcion": "Autoridades incautaron diez toneladas de estaño ilegal presuntamente controlado por el ELN en Vichada, mineral que tenía como destino mercados asiáticos, en un golpe a la financiación del grupo armado.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/florencia/articulo/gigantesca-incautacion-de-estano-al-eln-en-vichada-10-toneladas-que-iban-para-asia/202633/",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3655,
+      "titulo": "Imputan a alias Majiño por 20 homicidios de líderes indígenas en Nariño",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "La Fiscalía imputó cargos a Michael Taicus, alias Majiño, cabecilla de las disidencias de 'Mordisco', por su presunta responsabilidad en al menos 20 homicidios cometidos contra líderes indígenas en Nariño.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/imputaron-a-alias-majino-cabecilla-de-las-disidencias-de-mordisco-por-al-menos-20-homicidios-cometidos-en-narino-3605702",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Michael Taicus"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3654,
+      "titulo": "Director de Coljuegos renuncia tras polémica por inconsistencias en sus títulos académicos",
+      "categoria": "gabinete",
+      "fecha": "2026-11-30",
+      "descripcion": "Jaime Vives salió de la dirección de Coljuegos tras una polémica por posibles inconsistencias en sus títulos académicos. El ministro de Hacienda, Miguel Gómez, firmó el decreto que acepta su renuncia y nombró a José Andrés Caballero como encargado.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/oficial-jaime-vives-sale-de-la-direccion-de-coljuegos-tras-polemica-por-posibles-inconsistencias-en-los-titulos-3605572",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Jaime Vives",
+        "Miguel Gomez",
+        "Jose Andres Caballero"
+      ],
+      "entidad": "Ministerio de Hacienda / Coljuegos",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3653,
+      "titulo": "Contraloría alerta por $77 billones en obras inconclusas, incluye revisión de ayudas del sismo",
+      "categoria": "control",
+      "fecha": "2026-11-30",
+      "descripcion": "La Contraloría alertó sobre $77 billones en obras inconclusas en el país y anunció que para el 30 de diciembre entregará un balance que incluirá la revisión de las ayudas entregadas a los damnificados por el terremoto de agosto.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/contraloria-alerta-por-77-billones-en-obras-inconclusas-en-colombia",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Contraloria General de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3652,
+      "titulo": "Capturan en Pereira a español prófugo por homicidio en carreras ilegales",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "Agentes de la Dijín e Interpol capturaron en Cerritos, Pereira, a Francisco Martínez Soria, ciudadano español prófugo acusado de participar en carreras ilegales que dejaron una persona muerta en España, quien portaba documentos de identidad falsos.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/capturado-espanol-francisco-martinez-soria-pereira-homicidio-carreras-ilegales-GG44245838",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Francisco Martinez Soria"
+      ],
+      "entidad": "Policia Nacional (Dijin) / Interpol",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3651,
+      "titulo": "Ministro Cancino evalúa declararse impedido en caso de extradición de Carlos Caicedo",
+      "categoria": "transparencia",
+      "fecha": "2026-11-30",
+      "descripcion": "El ministro de Justicia, Iván Cancino, evalúa declararse impedido en el trámite de extradición de Carlos Caicedo, excandidato presidencial capturado en España, por haber sido su abogado antes de asumir el cargo. Propondrá apartarse ante el Consejo de Ministros.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/ivan-cancino-evalua-declararse-impedido-caso-carlos-caicedo-por-haber-sido-su-abogado-captura-espana-DH44251103",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Ivan Cancino",
+        "Carlos Caicedo"
+      ],
+      "entidad": "Ministerio de Justicia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3650,
+      "titulo": "Imponen medida de aseguramiento a capturados por secuestro en Éxito de Cartagena",
+      "categoria": "seguridad",
+      "fecha": "2026-11-30",
+      "descripcion": "Una jueza impuso medida de aseguramiento contra Juan Camilo Torres Manco y Jhon Albeiro Mejía Blandón, capturados tras la toma de rehenes en el Éxito de La Castellana, Cartagena. La Fiscalía reveló que el plan de secuestro fue concebido hace cinco años.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/secuestro-exito-medellin-capturados-planearon-crimen-hace-cinco-anos-JG44247428",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Juan Camilo Torres Manco",
+        "Jhon Albeiro Mejia Blandon"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3649,
+      "titulo": "Luis Felipe Henao detalla los recursos disponibles para la reconstrucción",
+      "categoria": "dineros",
+      "fecha": "2026-11-30",
+      "descripcion": "El funcionario Luis Felipe Henao explicó públicamente el monto y origen de los recursos con que cuenta el Gobierno para la reconstrucción tras el terremoto de agosto, detallando fuentes de financiación.",
+      "evidencia": "Reportado por La FM",
+      "fuentes": [
+        {
+          "nombre": "La FM",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZU9tR0R4bTA0eDFZeC01eEdJZjdocVlzQXkzaUpvcDc3SmhHOE5aUUhlNlhyVzlybVIxYUFmbUxjMUprMmZrQmJncHdtdmZEYTdKU3NVRkgzVi15VU5HaXFFSHZQbXhLNG05LUx6c19UZWRSd3Y0c01UdHRYc2xPODhfSkpqMXZSbnc1RkxId2hhUVloc2dGaTZNMmpMYjNQMWgtdWdmakw4c2U2eWxEX3hER0tNZldpRkhtVDdBc1RPYmFpdDhHd0Rn0gHKAUFVX3lxTE1OeDd6TVZtYmxvMGlLTHN6UDFCV09lbVl5MjY5NE92ZmpVLUNIaHpJQ2ZiSm8xbVg4WDV1dVRvUGJPbDRVNXRGVGtTN0ZvaFpiSkdyaHBrX3FHSVVGdk5zWXE3dG5kMnM0X1J3bHpYUVNlbUwxTzVfZHhqR2FuOTFjejUtSmZIVDZDaW90OC1QNy1zVVZGeXZsanZPTld4ZUlIOHBObUJCUUxoeVJ2WEpLX0UwNmNvWi01R2tEWGZmS1dyTGRWek1GbUE?oc=5",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Felipe Henao"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3648,
+      "titulo": "Contraloría pide informe al Gobierno sobre la reconstrucción tras el terremoto",
+      "categoria": "control",
+      "fecha": "2026-11-30",
+      "descripcion": "La Contraloría General solicitó al Gobierno Nacional un informe detallado sobre el avance de la reconstrucción tras el terremoto del 10 de agosto, como parte de su labor de seguimiento a la ejecución de recursos.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWwtRlI2TFk1SnFKWHAxTDdURmZWVDB5S2NzNHVXbnM1ZTR6dWtzZmJoWFEwcUkydi15NmlpRDkzRVUzRTlLVDJVUUxGR2NxYWZPemtyekhMQmhKRzF0OHJpTFRMVS1qN0lZM2dsX21mT0haU1IxSjRjSjNWREpobmUzOHBacGRqelBXbzF4bHRDOU9YNWJ1Z0VaWmRuQUgyMnI4S0hYR3k5OXVEZjhJTjhWTE1QR3I2RTFSeDBEYnVwd1lMTnpwWFJ3?oc=5",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Contraloria General de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3647,
+      "titulo": "Contraloría crea Centro de Inteligencia Artificial contra la corrupción en contratación pública",
+      "categoria": "transparencia",
+      "fecha": "2026-11-30",
+      "descripcion": "La Contraloría General anunció la creación de un Centro de Inteligencia Artificial para vigilar la contratación pública y proteger los recursos del Estado, iniciativa respaldada por el gobierno de De la Espriella.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/contraloria-anuncia-creacion-de-un-centro-de-inteligencia-artificial-para-combatir-la-corrupcion-en-contratacion-publica-3605692",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Contraloria General de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-01 01:02",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3646,
       "titulo": "Gobierno impulsa cuatro reformas para agilizar entrega rural de tierras",
       "categoria": "economia",
@@ -85040,8 +85627,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-11-30",
-    "total_casos": 3557,
+    "ultima_actualizacion": "2026-12-01",
+    "total_casos": 3582,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
