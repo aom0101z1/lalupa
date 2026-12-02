@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-11-30"
+    "ultima_actualizacion": "2026-12-02"
   },
   "lecturas": [
+    {
+      "id": 1028,
+      "titulo": "Cientificos de Princeton construyen una computadora con celulas cerebrales vivas que podria transformar la IA",
+      "resumen": "Investigadores de Princeton fusionaron decenas de miles de celulas cerebrales vivas con electronica microscopica para crear un sistema de computacion biologica en 3D. El dispositivo logro aprender a distinguir distintos patrones de senales electricas, demostrando el potencial de las neuronas vivas como hardware de computo.",
+      "por_que_leerlo": "Un adelanto real hacia computadoras hibridas bio-electronicas que podrian superar los limites energeticos de la IA actual.",
+      "seccion": "tecnologia",
+      "tags": [
+        "biocomputacion",
+        "inteligencia artificial",
+        "neurociencia",
+        "hardware"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 9,
+      "fecha": "2026-11-30",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1029,
+      "titulo": "Muere el legendario inversionista Warren Buffett a los 96 años",
+      "resumen": "Berkshire Hathaway confirmó el fallecimiento de Warren Buffett, considerado el inversionista más influyente del siglo XX, a los 96 años. La junta directiva y el equipo de liderazgo de la compañía expresaron sus condolencias a la familia Buffett.",
+      "por_que_leerlo": "Marca el fin de una era en la historia de la inversión en valor y vale la pena repasar su legado.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "inversion",
+        "warren buffett",
+        "berkshire hathaway",
+        "finanzas"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/atencion-fallece-el-legendario-inversionista-warren-buffett-a-los-96-anos/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 9,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1030,
+      "titulo": "Varda Space Industries fabrica medicamentos en microgravedad y los trae a la Tierra a 29.000 km/h",
+      "resumen": "El 20 de octubre la empresa estadounidense Varda Space Industries lanzo una capsula al espacio con un nuevo medicamento contra el cancer como carga util. Tras el proceso de fabricacion en microgravedad, la capsula regreso a la Tierra a unos 29.000 km/h.",
+      "por_que_leerlo": "Muestra como una startup esta convirtiendo la fabricacion en el espacio en un negocio real para la industria farmaceutica.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "space manufacturing",
+        "farmaceutica",
+        "startups",
+        "microgravedad"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1031,
+      "titulo": "Aranceles e impuestos encarecen las baterías de litio, pero el precio sigue 92% más bajo que en 2010",
+      "resumen": "Los precios de baterías de ion-litio subieron 5% este año por aranceles e impuestos, aunque acumulan una caída del 92% desde 2010, una tendencia que ha transformado los mercados de energía, vehículos eléctricos y almacenamiento a nivel mundial.",
+      "por_que_leerlo": "Da cifras concretas para entender hacia dónde va el costo de la energía y qué tan sostenible es la caída de precios de las baterías.",
+      "seccion": "tecnologia",
+      "tags": [
+        "baterias",
+        "energia",
+        "aranceles",
+        "mercados"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1032,
+      "titulo": "SpaceX planea lanzar US$19.000 millones en chips al espacio cada año para su constelación Starmind",
+      "resumen": "SpaceX y Nvidia revelaron la configuración de chips que usará la futura constelación satelital Starmind de Elon Musk, un plan que implicaría enviar al espacio cerca de 19.000 millones de dólares en semiconductores de inteligencia artificial por año.",
+      "por_que_leerlo": "Revela la escala real de la apuesta de Musk por mover el cómputo de IA fuera de la Tierra, con una cifra que pocos esperaban.",
+      "seccion": "tecnologia",
+      "tags": [
+        "spacex",
+        "nvidia",
+        "inteligencia artificial",
+        "espacio"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1033,
+      "titulo": "Cuánto cuesta pausar: la diferencia entre el caché de 5 minutos de Claude y el de 30 de GPT",
+      "resumen": "Un análisis compara el caché de prompts de Claude, que expira a los 5 minutos, con el de GPT, que dura 30, mostrando cómo las pausas en el uso de agentes de IA pueden disparar los costos si el caché expira antes de la siguiente consulta. El artículo detalla implicaciones prácticas para quienes construyen agentes o flujos con llamadas repetidas a estos modelos.",
+      "por_que_leerlo": "Entender esta diferencia puede ahorrarte dinero real si construyes productos o agentes con APIs de inteligencia artificial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "costos",
+        "apis",
+        "agentes"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1034,
+      "titulo": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran",
+      "resumen": "Según datos de Naciones Unidas, el éxodo migratorio venezolano, uno de los mayores de la historia reciente en Sudamérica con millones de personas desplazadas, se revirtió por primera vez en diez años: ahora hay más retornos que salidas. El cambio podría tener efectos demográficos y económicos significativos en los países de la región que han recibido a los migrantes.",
+      "por_que_leerlo": "Explica un giro demográfico inesperado que puede cambiar la economía y la política migratoria en toda América Latina.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "migración",
+        "venezuela",
+        "demografía",
+        "américa latina"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/magnet/mayor-exodo-historia-reciente-sudamerica-acaba-derrapar-primera-vez-decada-venezolanos-regresan-a-su-pais-que-emigran"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-02",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1035,
+      "titulo": "Pilares a escala nanometrica reducen la conduccion de calor hasta 10 veces sin bloquear su camino",
+      "resumen": "Investigadores de la Universidad de Jyvaskyla (Finlandia) demostraron que estructuras nanometricas pueden reducir hasta diez veces la conduccion de calor en un material incluso cuando no estan ubicadas directamente en la trayectoria del flujo termico, desafiando el sentido comun sobre como bloquear el calor.",
+      "por_que_leerlo": "Una pista contraintuitiva para disenar mejores aislantes y disipadores termicos en electronica y energia.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ingenieria",
+        "materiales",
+        "nanotecnologia",
+        "termica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-nanoscale-pillars-tenfold-blocking-path.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1036,
+      "titulo": "Analisis de craneos antiguos cuestiona decadas de teorias sobre la evolucion humana",
+      "resumen": "Un analisis extenso de craneos antiguos sugiere que la evolucion de cerebros mas grandes y rostros mas pequeños en los humanos fue mucho menos lineal de lo que se pensaba. Cambios evolutivos aleatorios, restricciones biologicas y saltos culturales habrian jugado un papel mayor al que se le atribuia.",
+      "por_que_leerlo": "Revisa una narrativa clasica sobre la evolucion humana con nueva evidencia fosil.",
+      "seccion": "ciencia",
+      "tags": [
+        "evolucion humana",
+        "paleoantropologia",
+        "craneos",
+        "evidencia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-11-30",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1037,
+      "titulo": "Un estudio calcula que una bomba nuclear en órbita dejaría inservibles el 98% de los satélites en una semana",
+      "resumen": "Científicos calcularon el efecto de una detonación nuclear a gran altitud en órbita y estimaron que la radiación resultante dejaría fuera de servicio al 98% de los satélites en órbita baja en cuestión de una semana por daño acumulado en su electrónica. El estudio llega en medio de la creciente militarización del espacio por parte de potencias como EE.UU., China y Rusia.",
+      "por_que_leerlo": "Dimensiona un riesgo real y poco discutido para la infraestructura satelital de la que dependen el GPS, internet y las comunicaciones globales.",
+      "seccion": "ciencia",
+      "tags": [
+        "espacio",
+        "seguridad",
+        "satélites",
+        "armas nucleares"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1038,
+      "titulo": "Jugadores de un videojuego ayudan a identificar bacterias ligadas a enfermedad inflamatoria intestinal",
+      "resumen": "Investigadores de UC San Diego usaron el minijuego Borderlands Science, integrado en un videojuego popular, para que millones de jugadores resolvieran rompecabezas que ayudaron a analizar datos de microbioma e identificar bacterias asociadas a la enfermedad inflamatoria intestinal. El proyecto de ciencia ciudadana aprovechó el tiempo de juego de millones de personas para acelerar un análisis que habría tomado años.",
+      "por_que_leerlo": "Muestra un ejemplo real de cómo la gamificación masiva puede acelerar la investigación científica seria.",
+      "seccion": "ciencia",
+      "tags": [
+        "ciencia ciudadana",
+        "microbioma",
+        "videojuegos",
+        "salud"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-01",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
+    {
+      "id": 1039,
+      "titulo": "Sin ajuste fiscal, Colombia podría tener un déficit del 9,4% del PIB en 2027",
+      "resumen": "Corficolombiana proyecta que, sin una reforma fiscal, el déficit del Gobierno colombiano podría superar el 9,4% del PIB en 2027 y que el 31,6% de los ingresos de la nación se destinarían al pago de la deuda. El análisis advierte sobre el riesgo creciente de insostenibilidad fiscal si no se aprueba la Ley de Rescate Fiscal.",
+      "por_que_leerlo": "Entender el riesgo fiscal de Colombia ayuda a anticipar movimientos en tasas de interés, tipo de cambio y costo de financiamiento para negocios.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fiscal",
+        "deuda publica",
+        "colombia",
+        "economia"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/economia/sin-ajuste-fiscal-colombia-llegaria-a-un-deficit-del-pib-de-9-4-para-2027-4538415"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-02",
+      "added_date": "2026-12-02 08:34",
+      "auto_generated": true
+    },
     {
       "id": 1017,
       "titulo": "Nuevas reglas chinas de exportación amenazan el acceso de EE.UU. a hardware de robótica",
