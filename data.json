@@ -221,6 +221,488 @@
   ],
   "casos": [
     {
+      "id": 3692,
+      "titulo": "Contraloría revela que las Farc solo han entregado el 17% del dinero y una de 722 propiedades pactadas",
+      "categoria": "recursos-publicos",
+      "fecha": "2026-12-01",
+      "descripcion": "Según un informe de la Contraloría General de la República, las antiguas Farc han entregado apenas el 17% del dinero en efectivo que reportaron como parte del Acuerdo de Paz, y de las 722 propiedades anunciadas para reparación de víctimas, solo una ha sido puesta a disposición del Estado. El hallazgo evidencia el bajo cumplimiento de los compromisos patrimoniales del proceso de paz impulsado durante el gobierno anterior.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/las-farc-solo-han-entregado-el-17-del-dinero-en-efectivo-que-reportaron-en-el-acuerdo-de-paz-segun-la-contraloria-3606038",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Contraloria General de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3691,
+      "titulo": "Gobierno comprará 120.000 fusiles y prepara Conpes contra guerra de drones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-01",
+      "descripcion": "El Ministerio de Defensa, a cargo de Jorge Mora, anunció la compra de 120.000 fusiles y la preparación de un documento Conpes para enfrentar la 'guerra de drones' en el marco del conflicto armado. El ministro también se refirió a las responsabilidades de 51 oficiales cuyos ascensos fueron aprobados recientemente por el Senado.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/gobierno-comprara-120-000-fusiles-y-prepara-un-conpes-para-enfrentar-la-guerra-de-drones-3606073",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Jorge Mora"
+      ],
+      "entidad": "Ministerio de Defensa",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3690,
+      "titulo": "Colombia y EE.UU. acuerdan fortalecer cooperación antinarcóticos e inversiones",
+      "categoria": "internacional",
+      "fecha": "2026-12-02",
+      "descripcion": "El Gobierno de Colombia y Estados Unidos acordaron fortalecer la cooperación en la lucha contra el narcotráfico y promover inversiones extranjeras, en el marco de la estrategia 'Milagro Week', que busca atraer capital mediante encuentros empresariales en centros financieros internacionales.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/eeuu-y-colombia-acuerdan-fortalecer-lucha-contra-narcotrafico-y-promocion-de-inversiones/",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Estados Unidos",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3689,
+      "titulo": "Fedemunicipios gestiona porte de armas para alcaldes en riesgo",
+      "categoria": "seguridad",
+      "fecha": "2026-12-01",
+      "descripcion": "La Federacion Colombiana de Municipios busca un acuerdo con Indumil para facilitar el acceso al porte de armas por parte de alcaldes en riesgo, en el marco de la medida del gobierno De la Espriella que en septiembre levanto la restriccion al porte de armas para funcionarios amenazados.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/alcaldes-en-riesgo-podran-portar-armas-para-protegerse-fedemunicipios/",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fedemunicipios / Indumil / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3688,
+      "titulo": "SIC investiga ocho contratos de Indumil por posible favorecimiento a Enaex",
+      "categoria": "contratos",
+      "fecha": "2026-12-01",
+      "descripcion": "La Superintendencia de Industria y Comercio abrio una indagacion sobre ocho contratos de Indumil para determinar si las condiciones de seleccion y entrega de equipos favorecieron a la empresa Enaex en el sector minero, evaluando si existio justificacion tecnica suficiente para dichas adjudicaciones.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/gobierno/sic-pone-la-lupa-sobre-ocho-contratos-de-indumil-para-establecer-si-favorecio-a-enaex-en-el-sector-de-la-mineria-507524",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Indumil / Superintendencia de Industria y Comercio",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3687,
+      "titulo": "Condenan a jefes del ELN a 16 anos de prision por reclutamiento de menores",
+      "categoria": "seguridad",
+      "fecha": "2026-12-01",
+      "descripcion": "El Juzgado Tercero Penal del Circuito Especializado de Popayan condeno en primera instancia a Nicolas Rodriguez Bautista (alias Gabino), Israel Ramirez Pineda (alias Pablo Beltran) y Eliecer Herlinto Chamorro Acosta (alias Antonio Garcia) a 16 anos de prision por reclutamiento ilicito de menores en Cauca, incluyendo el caso de un nino de 12 anos en Bolivar, Cauca.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/eln-gabino-pablo-beltran-antonio-garcia-condena-reclutamiento-menores-KL44292484",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Nicolas Rodriguez Bautista (alias Gabino)",
+        "Israel Ramirez Pineda (alias Pablo Beltran)",
+        "Eliecer Herlinto Chamorro Acosta (alias Antonio Garcia)"
+      ],
+      "entidad": "Rama Judicial / Juzgado Tercero Penal del Circuito Especializado de Popayan",
+      "estado": "Condenado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3686,
+      "titulo": "Fondo Milagro reporta ejecucion de $129,8 millones y cuentas pendientes",
+      "categoria": "dineros",
+      "fecha": "2026-11-30",
+      "descripcion": "El Fondo Milagro informo que ha ejecutado $129,8 millones de los recursos destinados a la reconstruccion tras el terremoto del 10 de agosto, mientras persisten cuentas pendientes por definir su destino, segun reporte de El Colombiano.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGhWRzI0azhpQ3gxTDhRTTA2aHVwZTdvRnlkeW41WE82VE03aHBJN1pCTTdjTmwtYlRvVjU4cmlTeG1aMWhDLVBMWkRHaVgtNEZOSUlfa2czR0xKRW5meW9mamdaZjV2aDQtRmNpLUttM3JHR282d2lia3g4MndVQi16em9GNEd5dWJ3S3BOdFVKd2Q0WVNUSHFyUUhyVkd6c0RrQlpCNWZPcW1PZ1p6WHJCVjhoc1M3MkllSFo4QdIBxAFBVV95cUxQMUs5UGt6RWJGa1A2ZWMtTXVhWWJiQzRkajlvai1OVm9tRnFJZHdtZkNMR2FMYVVXS2lldVE1TGl4eGI4UVZHa3dzSXZmNk1CeWVpYzg2MkJ5TFA3WlpwbkdRSXh6aUF2NjlUeDNVRERLU0FTMWxOaDhuT2ZyUnJMV1JyOW84OUp4S2JBX3JRM05MdDlPSlNxdnNIdXV6cWlZYWJMc0RtWDlydnJOWUhXbEl6LVdMSUpNTnhUZVdkc2ZnTzlR?oc=5",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3685,
+      "titulo": "Gobierno estudia mecanismo de prestamo forzoso de ciudadanos al Estado",
+      "categoria": "economia",
+      "fecha": "2026-12-01",
+      "descripcion": "En el marco del ajuste fiscal, se reporta que el Gobierno evalua una medida mediante la cual los colombianos tendrian que prestarle dinero al Estado, como mecanismo adicional de financiamiento de la Ley de Rescate.",
+      "evidencia": "Reportado por El Irreverente",
+      "fuentes": [
+        {
+          "nombre": "El Irreverente",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3RkMUNwSUhGZUNTdUNaRHZzZHJuMHQ0dlk0allwLTVKMGl6Wk5XRUYtMl9mX1Ztbm9Tbm0tMHRFZVRSSGpfM29WUjdxWG9feTl6X2REd0dQUDZoVE1INnFjR01lS1c0YWJpbmgtUGdOazlZd2lNdXYzMExBYjNueVU1OFQxZ21FU3lkRnBLeF9lbWpuaHYwNUVKYlF3d3FBWDBOb2JldE5aZw?oc=5",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3684,
+      "titulo": "Invias publica licitaciones por $3,2 billones en el gobierno De la Espriella",
+      "categoria": "obras",
+      "fecha": "2026-12-01",
+      "descripcion": "El Invias ha publicado durante el gobierno de De la Espriella un paquete de licitaciones que suma $3,2 billones, con 19 departamentos beneficiados. Las ofertas estaran abiertas hasta enero de 2027.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/infraestructura/el-paquete-de-licitaciones-que-ha-publicado-el-invias-durante-el-gobierno-de-de-la-espriella-suman-3-2-billones-507517",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Invias",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3683,
+      "titulo": "Gobierno lanza paquete de obras viales por $1,3 billones",
+      "categoria": "obras",
+      "fecha": "2026-12-01",
+      "descripcion": "El Gobierno De la Espriella publico en Secop II procesos de licitacion por mas de $1,3 billones para vias clave del pais, cuya adjudicacion se preve para el primer trimestre de 2027.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/el-paquete-obras-mas-13-billones-gobierno-de-la-espriella-lanzo-para-vias-clave-de-colombia/",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3682,
+      "titulo": "Universidad Nacional certifica que senadores Avella y Benavides no tienen titulo profesional",
+      "categoria": "mentiras",
+      "fecha": "2026-12-01",
+      "descripcion": "Un documento oficial de la Universidad Nacional, expedido el 27 de noviembre de 2026 en respuesta a un derecho de peticion del politologo Ricardo Esteban Ruiz Castro, certifica que el senador Avella perdio la calidad de estudiante por no renovar matricula y que el senador Benavides quedo en retiro academico desde el ano 2000, pese a haberse presentado publicamente con titulos profesionales.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/universidad-nacional-certifica-que-avella-y-benavides-no-tienen-titulo",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Avella",
+        "Benavides"
+      ],
+      "entidad": "Universidad Nacional de Colombia / Congreso de la Republica",
+      "estado": "Comprobado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3681,
+      "titulo": "MinHacienda admite faltante de $15 billones para completar ajuste fiscal",
+      "categoria": "economia",
+      "fecha": "2026-12-01",
+      "descripcion": "El Ministro de Hacienda reconocio que aun faltan $15 billones para completar la meta de $95 billones del ajuste fiscal, pese a los avances logrados con bancadas, coordinadores y ponentes del Congreso en la negociacion de la Ley de Rescate.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/economia/faltan-15-billones-para-completar-ajuste-fiscal-minhacienda",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3680,
+      "titulo": "Gobierno propone salario solidario para reducir brecha salarial de género",
+      "categoria": "economia",
+      "fecha": "2026-12-01",
+      "descripcion": "El Gobierno De la Espriella impulsa una iniciativa de 'salario solidario' orientada a que hombres y mujeres trabajen las mismas horas y reciban sueldos iguales, como parte de su agenda de política laboral y económica.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ1JFbEgzXzRkZTFiMzhpOW9nZi1zMnBGSnhydmIwVTh5YTZsaXNKZ011YjkxX3pQYTJLN29Ba241VXNFZ3Juc2U5clR2WFYzekFNZzVFVVU3djFSbkU3c1NEZlZYa2JzU0xHZGtsdU1NUWNFbU5ZQ0QtaUlOT2dDODVHVzB6WEppVk5ZbXlmRG9IQW9wYWpnZFZxTy1tOHJvU21weEFrLTUxcHF1MVpSTTJud2xwSXNlbmtpQ0xhckduZUljV2ppLVpmN3NXRTFYRFJNMjdJdkNVY2MxR3V6c0FIWVc2NklpQWNaUlhBVlVXMTVTQy13bkZQOWF5Y0lHa1EzU2N1R21NUmpaZm5sYnJtZmtKSFhnclFreEtPb9IBugJBVV95cUxNR0JKTHk0ME1sTnR6WExmU044bzB1Vnk4SEdldVBTQjFUUlhpbHRYSmpVTVF2X0lPYy1hby1pcTZWdkdnSXhFSzU2anBoVUs1TUFFeEJpeUF0Ynh1MGpQZGtwTV9jNW1OaXg2QzZLMjZSb3RGRkVWYWk0U0dvbHYxR1FRMjhLQWV6Qm9nQ0dlZlFsUGlwN2JpOEgwcHRfREhaTHRXQkRKdlFVNmNrdkQzZnh3VDZKVFN1UHhkVmt5cHVYOWtEZk40V3QxQ0ExSnVaT09oeXVRSHdBTE5sRGJyZ2JYQ3RUdzF0UG1lYm5LVlF6TWpuUm5HRFpvbng0VlRrblVxYXlrZVJYUTJkVzUtM2xoeGRZREJWWUd0VWV2aFBnSFY2ZUlCbnhrRFhPYUc4NmRsNUE0cF80Zw?oc=5",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3679,
+      "titulo": "Gobierno anuncia medida para incentivar turismo en Cartagena tras incidente en Éxito",
+      "categoria": "economia",
+      "fecha": "2026-12-01",
+      "descripcion": "El Gobierno De la Espriella presentó una primera medida orientada a incentivar el turismo en Cartagena luego del secuestro ocurrido en un supermercado Éxito de la ciudad, buscando contrarrestar el impacto reputacional del hecho.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYURsQlJROVRRSzBBT0VZeXdwT2luUHI0V3puWEphVTJnUmV5MWMtVmxKTDdsVDRjSWFtZURkNDJ3WFpnR05scnBMQnV2YWQ1RmJTU1Q5eTNEc09jc244Qkd0cDZpVUMxeVFERmRvU0JYbEtCenhPYWlsc2w0dzIyUFJycU9DZHQ4M2pLakx1WE05WjV4STJOd0NBVmZ2RzNsMFo0bzlQZko1cGdlZUlXdHpKYUh5d1drNXNibHNHTDVlckRTLVZLVklMc1hLMjNJVzlKaVNycG52d0IybGZybDJjb19RTzd5VzRINWh5OXZ4aFRHVzgtTmV2UlB5Q2VoTHNv?oc=5",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Alcaldia de Cartagena",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3678,
+      "titulo": "Ministerio de Vivienda convoca a mujeres buscadoras afectadas por el terremoto",
+      "categoria": "damnificados",
+      "fecha": "2026-12-01",
+      "descripcion": "El Ministerio de Vivienda citó a mujeres buscadoras y afectadas por el terremoto a una jornada informativa en Bogotá para explicar el procedimiento de acceso a subsidios de vivienda destinados a la reconstrucción.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/jep-colombia/ministerio-de-vivienda-convoca-a-mujeres-buscadoras-y-afectadas-por-el-terremoto-este-viernes-para-explicar-como-acceder-a-subsidios-de-vivienda-3606055",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Vivienda",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3677,
+      "titulo": "Denuncia penal en la Corte Suprema contra Isabel Zuleta por título académico",
+      "categoria": "mentiras",
+      "fecha": "2026-12-01",
+      "descripcion": "Santiago Suárez radicó una denuncia penal ante la Corte Suprema de Justicia y una queja ante la Procuraduría contra la senadora Isabel Zuleta, tras la confirmación de la Universidad Nacional de que no se graduó como historiadora pese a haberlo afirmado públicamente.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/congreso/radican-denuncia-penal-en-la-corte-suprema-contra-senadora-isabel-zuleta-por-polemica-con-titulo-de-la-u-nacional-presentaron-queja-a-procuraduria-3605999",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Isabel Zuleta",
+        "Santiago Suárez"
+      ],
+      "entidad": "Corte Suprema de Justicia / Procuraduria General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3676,
+      "titulo": "Procuraduría indaga ingreso de Deicy Jiménez a oficinas del Dapre",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-01",
+      "descripcion": "La Procuraduría abrió indagación previa contra un funcionario del Departamento Administrativo de la Presidencia (Dapre) y ordenó inspección a sus oficinas, tras videos revelados por El Reporte Coronell donde Deicy Jiménez responde preguntas sobre su presunta relación con Gustavo Petro dentro de la Casa de Nariño.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/procuraduria-investiga-interrogatorio-deicy-jimenez-casa-narino-AK44283366",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Deicy Jiménez",
+        "Gustavo Petro"
+      ],
+      "entidad": "Procuraduria General de la Nacion / Dapre",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3675,
+      "titulo": "Decreto delimita líneas de base de San Andrés y refuerza presencia naval",
+      "categoria": "internacional",
+      "fecha": "2026-12-01",
+      "descripcion": "El presidente Abelardo de la Espriella firmó un decreto que establece 174 puntos de base y las líneas de base del archipiélago de San Andrés, Providencia y Santa Catalina, acompañado de una orden para reforzar la presencia de la Armada Nacional en la zona, presentado como respuesta a una disputa de soberanía de varias décadas.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/san-andres-lineas-base-decreto-presencia-armada-MK44286648",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Armada Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3674,
+      "titulo": "Acusación formal contra primo de Verónica Alcocer por fraude procesal con diplomas",
+      "categoria": "mentiras",
+      "fecha": "2026-12-01",
+      "descripcion": "La Fiscalía radicó escrito de acusación formal contra Mario Fernández Alcocer, primo de la exprimera dama Verónica Alcocer, por presuntas inconsistencias en sus títulos de bachiller y abogado, incluyendo fechas de graduación de bachillerato que datan del 14 de febrero de 2014.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/mario-fernandez-alcocer-acusado-fraude-procesal-fiscalia-diplomas-BL44295040",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Mario Fernández Alcocer",
+        "Veronica Alcocer"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Juicio",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3673,
+      "titulo": "Laura Sarabia a juicio disciplinario por doble función pública como embajadora",
+      "categoria": "conflicto-interes",
+      "fecha": "2026-12-01",
+      "descripcion": "La Procuraduría formuló pliego de cargos contra Laura Sarabia, exembajadora en Reino Unido, por ejercer doble función pública entre el 14 de octubre de 2025 y el 18 de febrero de 2026, calificando la conducta como falta gravísima por desconocer el régimen de prohibiciones e incompatibilidades.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/laura-sarabia-juicio-disciplinario-procuraduria-FL44299972",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Laura Sarabia"
+      ],
+      "entidad": "Procuraduria General de la Nacion",
+      "estado": "Juicio",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
+      "id": 3672,
+      "titulo": "Deicy Jiménez amplía testimonio en caso de sexocontratos ante la Fiscalía",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-01",
+      "descripcion": "Deicy Jiménez se presentó ante la Fiscalía General de la Nación para ampliar su declaración sobre una presunta red de intercambio de favores sexuales por contratos públicos durante el gobierno de Gustavo Petro, buscando sustentar denuncias previas sobre irregularidades en asignación de contratos estatales.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/deicy-jimenez-amplia-testimonio-fiscalia-caso-sexocontratos-petro-NK44289949",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "personas_involucradas": [
+        "Deicy Jiménez"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-02 01:13"
+    },
+    {
       "id": 3671,
       "titulo": "Cancillería posesiona nuevos embajadores en Bolivia, Países Bajos e Israel",
       "categoria": "internacional",
@@ -85627,8 +86109,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-01",
-    "total_casos": 3582,
+    "ultima_actualizacion": "2026-12-02",
+    "total_casos": 3603,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
