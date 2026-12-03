@@ -221,6 +221,567 @@
   ],
   "casos": [
     {
+      "id": 3716,
+      "titulo": "Dapre revela video que desmentiría denuncia de Jessica González sobre presiones en interrogatorio",
+      "categoria": "mentiras",
+      "fecha": "2026-12-02",
+      "descripcion": "El director del Dapre, Carlos Ríos, presentó un video que desmentiría la denuncia de Jessica González, quien había alegado presiones y maltratos durante un interrogatorio y una requisa. El funcionario sugirió que el material evidenciaría un posible consumo de droga por parte de la denunciante, en el marco del escándalo de 'sexocontratos' del gobierno Petro.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/director-del-dapre-revela-video-que-desmentiria-a-jessica-gonzalez-sobre-supuestas-presiones-y-maltratos-durante-interrogatorio-consumo-de-droga-3606449",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Carlos Ríos",
+        "Jessica González"
+      ],
+      "entidad": "Dapre / Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Desmentido",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3715,
+      "titulo": "Ley de Rescate Fiscal mantiene tarifas de IVA para canasta familiar, medicina prepagada e internet",
+      "categoria": "economia",
+      "fecha": "2026-12-02",
+      "descripcion": "Los ponentes de la Ley de Rescate Fiscal acordaron mantener las tarifas actuales de IVA para la canasta familiar, la medicina prepagada y el servicio de internet. Sin embargo, la compra de productos tecnológicos sí tendría un incremento en el pago de este impuesto.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/congreso/que-productos-y-servicios-no-tendrian-cambios-en-el-iva-con-la-ley-de-rescate-fiscal-canasta-familiar-medicina-prepagada-e-internet-no-se-afectan-3606434",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3714,
+      "titulo": "Subsecretario de EE.UU. Segura visita Bogotá enfocado en economía y seguridad",
+      "categoria": "internacional",
+      "fecha": "2026-12-03",
+      "descripcion": "El subsecretario estadounidense Segura visitó Bogotá en una agenda centrada en economía y seguridad. Colombia se sumó al 'Escudo de las Américas' poco después de la llegada de Abelardo de la Espriella a la Presidencia el 7 de agosto, en uno de los gestos de realineamiento del país con Estados Unidos.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/economia-y-seguridad-centran-la-visita-del-subsecretario-estadounidense-segura-a-bogota/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Segura"
+      ],
+      "entidad": "Gobierno Nacional / Departamento de Estado de EE.UU.",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3713,
+      "titulo": "EE.UU. anuncia más de US$13,5 millones para modernizar la red eléctrica de Colombia",
+      "categoria": "internacional",
+      "fecha": "2026-12-02",
+      "descripcion": "El Gobierno de Estados Unidos anunció la intención de destinar más de US$13,5 millones para modernizar la red eléctrica de Colombia, como parte de una iniciativa para fortalecer la seguridad energética de ambos países y ampliar oportunidades económicas bilaterales.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/gobierno/estados-unidos-quiere-destinar-mas-de-us-13-5-millones-a-colombia-estos-son-los-sectores-que-se-beneficiarian-507609",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno de Estados Unidos / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3712,
+      "titulo": "Gobierno anuncia inversión de $5,4 billones para modernizar seis aeropuertos",
+      "categoria": "obras",
+      "fecha": "2026-12-02",
+      "descripcion": "El Gobierno Nacional anunció una inversión de $5,4 billones para la modernización de seis aeropuertos del país. El proyecto de mayor impacto se concentrará en el Aeropuerto Internacional José María Córdova de Rionegro, que presta servicio a Medellín y al departamento de Antioquia.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/gobierno-invertira-54-billones-para-modernizar-seis-aeropuertos",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Aerocivil",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3711,
+      "titulo": "Operativo militar logra sometimiento de siete disidentes y rescate de dos menores en Nariño",
+      "categoria": "seguridad",
+      "fecha": "2026-12-02",
+      "descripcion": "Una operación militar en Nariño permitió el sometimiento de siete disidentes de la estructura 30 'Jhonier Toro Arenas', perteneciente al Bloque Occidental Jacobo Arenas, y el rescate de dos menores de edad. Además se incautó material de guerra, equipos de comunicaciones e intendencia de la estructura armada.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/siete-disidentes-se-someten-y-dos-menores-son-rescatados-en-narino",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3710,
+      "titulo": "Operativo en centro penitenciario El Bosque reportado por De la Espriella",
+      "categoria": "seguridad",
+      "fecha": "2026-12-03",
+      "descripcion": "El presidente Abelardo de la Espriella informó los resultados de un operativo de seguridad realizado en el centro penitenciario El Bosque, en el marco de las medidas de control carcelario de su gobierno.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-informo-operativo-en-centro-penitenciario-el-bosque-esto-fue-lo-que-encontraron/202652/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Instituto Nacional Penitenciario y Carcelario (Inpec) / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3709,
+      "titulo": "Senador denuncia que 'harem de Petro' operó en varias regiones, países y ocho entidades",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-02",
+      "descripcion": "El senador Enrique Gómez afirmó que la red de contratos irregulares con mujeres cercanas a Gustavo Petro, conocida como 'sexocontratos' o 'harem de Petro', habría funcionado en varias regiones y países, y en al menos ocho entidades del Estado, ampliando el alcance del escándalo ya revelado por el Dapre.",
+      "evidencia": "Reportado por ELHERALDO.CO",
+      "fuentes": [
+        {
+          "nombre": "ELHERALDO.CO",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdER5WEY4Zll0QjFhYUc0ZGY5bzFyakJvYWV6dFIyalF5UWo3UHZHSWxJS0ZZcmdZMHVIMGJodWlURkZVN2RrTlhCcFpMTzBmUzdSNDZpTWNMS2ltVjZtcHN6OGtQQkMwcEltZnI5akF5cFVfUlBtQXhkYVdFWXAzQVg2RzhxRlFBa1AzTFUtZzY1V0JDVlM2NGt0eUM3a2N3RS00bUVTMXZFQUlCb1Q2QUI4T2Z1VVhCM2E5eXppTzExSDBYLTFLQmRMVmpZM3dWNml6U2VQMjJORzZHellhY3pMc3l5Y25HbEdEOHhuX19DcHF2SWJz?oc=5",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Enrique Gomez",
+        "Gustavo Petro"
+      ],
+      "entidad": "Congreso de la Republica / Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3708,
+      "titulo": "Chocó busca inversión internacional para reconstrucción económica tras el terremoto",
+      "categoria": "avances",
+      "fecha": "2026-12-02",
+      "descripcion": "Naciones Unidas y la CAF acompañarán a la gobernación de Chocó en la estructuración de proyectos, fortalecimiento institucional y búsqueda de financiación internacional para transformar la economía del departamento tras el terremoto del 10 de agosto de 2026.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/choco-busca-atraer-inversion-internacional-para-transformar-su-economia-tras-el-terremoto-3606352",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobernacion de Choco / Naciones Unidas / CAF",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "terremoto",
+      "region": "choco",
+      "signo": "positivo"
+    },
+    {
+      "id": 3707,
+      "titulo": "Registrador revela presuntos planes sistemáticos de la DNI en gobierno Petro para incidir en elecciones",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-02",
+      "descripcion": "El registrador Hernán Penagos calificó de 'inconcebible' que el Estado apostara al fracaso institucional, tras revelaciones de la Unidad Investigativa de El Tiempo sobre presuntos planes sistemáticos de la DNI durante el gobierno Petro para incidir en procesos electorales.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/partidos-politicos/registrador-hernan-penagos-sobre-presuntos-planes-de-la-dni-en-la-era-petro-para-incidir-en-elecciones-nunca-pense-que-existiera-algo-sistematico-3606426",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Hernán Penagos",
+        "Gustavo Petro"
+      ],
+      "entidad": "Direccion Nacional de Inteligencia (DNI) / Registraduria Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3706,
+      "titulo": "Ponencia de la Ley de Rescate Fiscal elimina impuesto al patrimonio",
+      "categoria": "economia",
+      "fecha": "2026-12-02",
+      "descripcion": "Gobierno y ponentes de la Camara llegaron a un acuerdo sobre la ponencia mayoritaria de la Ley de Rescate Fiscal, que elimina el impuesto al patrimonio y ajusta otros gravamenes, segun confirmo el Ministerio de Hacienda. El texto sera debatido en el Congreso con mensaje de urgencia como parte del ajuste fiscal del gobierno De la Espriella.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/tributaria-ponencia-elimina-impuesto-al-patrimonio-y-se-discutira-manana/",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3705,
+      "titulo": "Amarilo aportara 3.380 viviendas para reconstruccion de Pereira y Dosquebradas",
+      "categoria": "avances",
+      "fecha": "2026-12-02",
+      "descripcion": "La constructora Amarilo anuncio que aportara 3.380 viviendas y recursos adicionales para apoyar el nuevo Plan de Ordenamiento Territorial (POT) en el marco de la reconstruccion de Pereira y Dosquebradas tras el terremoto del 10 de agosto de 2026. El empresario señalo que el proceso debe involucrar a actores publicos y privados.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/amarilo-aportara-a-la-reconstruccion-de-pereira-y-dosquebradas-con-3-380-viviendas-y-recursos-para-nuevo-pot/",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Amarilo / Alcaldia de Pereira",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "positivo"
+    },
+    {
+      "id": 3704,
+      "titulo": "Milagro Week en Madrid cambia de fecha y De la Espriella busca inversion europea",
+      "categoria": "internacional",
+      "fecha": "2026-12-03",
+      "descripcion": "El Gobierno definio en Armenia la nueva fecha para la edicion europea del Milagro Week en Madrid, evento de promocion de inversion extranjera que sigue el formato usado en Nueva York. El presidente Abelardo de la Espriella se reunio con empresarios para promover inversion en el pais.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/milagro-week-en-europa-cambia-de-fecha/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3703,
+      "titulo": "De la Espriella ordena calificar servicios a policias tras atentado a peaje en Narino",
+      "categoria": "seguridad",
+      "fecha": "2026-12-03",
+      "descripcion": "Tras un atentado con explosivos contra un peaje en el departamento de Narino, el presidente Abelardo de la Espriella ordeno llamar a calificar servicios a los policias responsables de la seguridad de la zona, como medida disciplinaria dentro de su politica de seguridad.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXVqWlp5NVMwTUw4SE9IQXNqQ3FaNGNYVlhhTV96OHJsU0xFdjl0ZTVGbzlSXzRPMG5EVUJma2hrN09veEpXSDl2MzFwZjYzc1gyMW0yQkQxU0s4OXpLN0dGYUZPQXRZbUFqZ2JDMU01S3VlU1k4V3ZuZnY2YzB2WV9iY05FdFF1Qm9iLVcwbm91dlV3RnFqOS1WMzJxbk1CbFlyNUdLYm5mUEpOd0FNTGhzNXM1RUhWZjdjUE1VeGxIUU1GSDRScXphU1NmZ3J2dTM5LVlraEpJVHV5U2ZkZUR3cXF1dXPSAYICQVVfeXFMUFd3Mk9Oend3Ynl1T1hWT1A5M1VzT01veDNmMjE1MlRQSGFjMDZpRk5VZ2I3eGZiaDJGQVZEaGJPbUV4cXB3YmJ4YXQwTmR0ZnJzcHhseU9Db3FuMmtmSHdsVUo3RnVEdklXRm9BalpjVnUtTlVDTTlwM3U3ZnhoaHlLbmdXbG9JMURWS21qQ2pwVDBMdi1GbkQ2aDFFZDRfRHpjdWNxTlFzbzl6X1dja2g5SnFGd19NbE9LQ0U2amhHWmR4eDg5aXpNd1R6MEFWVlVvOVdhOHhabnp6X3AtMFUyT05Hb3hxVDllTXluOU1wcVZMWDhOU3c3ZFc1M0RNTlp3?oc=5",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Policia Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3702,
+      "titulo": "Gobierno expulsa a 64 extranjeros de Soacha con antecedentes de medidas correctivas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-02",
+      "descripcion": "El Gobierno de Abelardo de la Espriella, a través de Migración Colombia, expulsó a 64 ciudadanos extranjeros radicados en Soacha que en conjunto acumulaban 804 medidas correctivas por diversas faltas. La medida se enmarca en la política de seguridad y control migratorio del nuevo gobierno.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQM29TNXVNV3R6WjE3QWQ1M3ppUWRQWVBNVkFwczJqUFA0Q3hHTTNMZHl3anUySkRJemNtc091SS1ZM3RDWHJ1UklDOFI4YjFqUjdhM0QwLWhkSHJuWUNVcGhEQUdrTHY1MDRBeTJ2ajVmRXZPdGRTcXhFUFJzWTFweXM3dV9yTjc5V3lrYi1tU0xxWlNlX1NaQ1lGaEZYa2x2NnJVQkplMnZQbUktSi1yMkZZdlFlM09CREp2VEM0bzVobXNtcGZiN0k5Z0I1NVBmZGFkNjNTZGl5STBiTllBUUZJOUpRS1RnZXB3Ymx6aHhQQ0JncEYzVFJJTHlPT0nSAYQCQVVfeXFMTnVWNDVseVg3UVRVMElTSmZjQWljX3VpWm00UlI5amJDUHoxNnh2YmtCdkxQdDFkMU5JMTdmeG9mbXY4SnVuTXFsN2c4bEJQUjdQV0VVSlV1dE9mbHVoVnBJMjcyNDhaeGt1Um9nWkdWaHJTOUdHYjFjek8wVXlyRzR0WFBoTGtuNXg4ZGFjd1BmVlgyY1F1a0dZTU1JNU5ZTGM3R2pJRkxVOU5pa1p5QVB4bXRKSTNEOXZheHBXMGd6eV9VdTE1TjlZVUFMOFBJSTBqZ3FhOG9NRGNJWE9YdlhhYTYzTThSR3pySE1Yb1FIV2ViWWxHbGZhbEZUUEk0OWl4cDg?oc=5",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Migracion Colombia / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3701,
+      "titulo": "Gobierno incorpora nueva planta de abastecimiento de combustibles en Colombia",
+      "categoria": "economia",
+      "fecha": "2026-12-02",
+      "descripcion": "El Gobierno De la Espriella anuncio la incorporacion de una importante planta de abastecimiento de combustibles en el pais, medida que segun el Ejecutivo ayudara a mejorar sustancialmente el suministro de combustibles a nivel nacional.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-incorpora-importante-planta-de-abastecimiento-de-combustibles-en-colombia/",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3700,
+      "titulo": "Nuevo decreto de licenciamiento ambiental agiliza proyectos de Ecopetrol como Sirius",
+      "categoria": "economia",
+      "fecha": "2026-12-03",
+      "descripcion": "Ecopetrol destaco el impacto del Decreto 1851 de 2026, expedido por el Gobierno De la Espriella, que permite adelantar de forma paralela la evaluacion ambiental y la consulta previa en proyectos como Sirius, KGG y Pisingo, con el objetivo de agilizar el desarrollo de estos proyectos energeticos.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/ecopetrol-celebra-licencias-ambientales/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ecopetrol / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3699,
+      "titulo": "Gobierno reporta 188 extradiciones en 116 dias y operativos contra disidencias en Narino",
+      "categoria": "seguridad",
+      "fecha": "2026-12-03",
+      "descripcion": "El Gobierno nacional informo que ha realizado 188 extradiciones en los primeros 116 dias de la administracion de Abelardo de la Espriella, junto con resultados operativos contra las disidencias de las Farc en el departamento de Narino, en el marco de la politica de seguridad del nuevo gobierno.",
+      "evidencia": "Reportado por La FM",
+      "fuentes": [
+        {
+          "nombre": "La FM",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkZkLVBpb00ydGdFYUpqMFZ2X3lTQzdkc0NHeEE0Y3hHbkVXV0xpbl9WSVpKUHJGVDZCeE5SMkh4VEZDQ1F3N3I2NjFnZU1TLVBKMU1veGsyeUJJS0hUNV81QTViQWthaHRxNUV2R3Q5UXBpQ3hZVFp5THE1Y09wTzBwZUFKUzJmWm02emhURGXSAZABQVVfeXFMT0RBTERPdS1rcUpNR3EtN3JlX1k4a1B4Z1BYaTBCUWd0NTNlUGM4NkREZ2k2cHFVR2dSNGoyUzFPWGhsTXYyYVRhdXV3THZwcnEwYVVZcURlRzZfYU5WWUVOU1FSR045U2d3T0V4TzFKZmpxdWs4N1pIOUtscjFvdnI1ckJWeEFQdzZoU2dDc0FT?oc=5",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3698,
+      "titulo": "Gobierno De la Espriella prohibe la 'mermelada' en relacion de ministros con el Congreso",
+      "categoria": "transparencia",
+      "fecha": "2026-12-02",
+      "descripcion": "Mediante una circular, el Gobierno nacional fijo nuevas instrucciones para la relacion de sus funcionarios con el Congreso. El director del Dapre, Carlos Rios, pidio a ministros y directores de entidades coordinar la agenda legislativa y atender personalmente las citaciones de control politico, mientras el Ministerio del Interior liderara las relaciones politicas con el Legislativo, con apoyo del Dapre, buscando transparencia y eliminar practicas de 'mermelada' en el tramite legislativo.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/presidente-abelardo-pide-transparencia-ministros-relacion-congreso-mermelada-DG44350065",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Carlos Rios"
+      ],
+      "entidad": "Presidencia de la Republica / Dapre",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3697,
+      "titulo": "Tribunal confirma condena de 9 anos contra Carlos Caicedo por corrupcion en Santa Marta",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-02",
+      "descripcion": "La Sala Penal del Tribunal Superior de Bogota confirmo en segunda instancia la condena de nueve anos y siete meses de prision contra el exalcalde de Santa Marta y excandidato presidencial Carlos Eduardo Caicedo Omar, por irregularidades en un contrato de modernizacion de la red sanitaria de la capital del Magdalena. Las obras quedaron inconclusas y afectaron la prestacion de servicios de salud en la ciudad.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/carlos-caicedo-condenada-nueve-anos-corrupcion-santa-marta-EG44355652",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Carlos Eduardo Caicedo Omar"
+      ],
+      "entidad": "Rama Judicial / Tribunal Superior de Bogota",
+      "estado": "Condenado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3696,
+      "titulo": "Fiscalia acusa a Laura Sarabia por caso del poligrafo a Marelbys Meza",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-02",
+      "descripcion": "La Fiscalia General de la Nacion formulo acusacion contra la exembajadora Laura Sarabia por hechos relacionados con la practica de una prueba de poligrafo a su exempleada domestica Marelbys Meza durante su paso por el gobierno de Gustavo Petro. El proceso avanza en paralelo al llamado a juicio disciplinario de la Procuraduria por presunta violacion al regimen de incompatibilidades como embajadora en Reino Unido, constituyendo dos frentes judiciales distintos contra la exfuncionaria.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/laura-sarabia-juicio-poligrafo-marelbys-meza-incompatibilidad-cargos-BE44372434",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Laura Sarabia",
+        "Marelbys Meza"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Juicio",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3695,
+      "titulo": "Revocan nombramiento de Inti Asprilla como notario por no cumplir requisitos",
+      "categoria": "nepotismo",
+      "fecha": "2026-12-02",
+      "descripcion": "El Ministerio de Justicia, mediante decision firmada por el ministro Ivan Cancino, revoco el nombramiento de Inti Asprilla como notario segundo del circulo de Soacha, Cundinamarca. Asprilla habia sido designado en provisionalidad por el Decreto 1021 del 5 de agosto de 2026, expedido durante el gobierno Petro, pero tras revisar la documentacion se establecio que no acredito los requisitos legales ni la experiencia exigida para ejercer el cargo.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/revocan-nombramiento-inti-asprilla-notaria-por-no-cumplir-requisitos-HE44373523",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Inti Asprilla",
+        "Ivan Cancino"
+      ],
+      "entidad": "Ministerio de Justicia",
+      "estado": "Comprobado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3694,
+      "titulo": "'Lilo Chafardet', mujer capturada por hurto, habria viajado con Petro en avion presidencial",
+      "categoria": "conflicto-interes",
+      "fecha": "2026-12-03",
+      "descripcion": "Brigitte Lucy Colmenares Chafardet, conocida como 'Lilo Chafardet', fue mencionada por el director del Dapre, Carlos Rios, en el debate sobre 'sexocontratos' del gobierno Petro. Segun Rios, la mujer, capturada por hurto, recibio trato de invitada especial y habria viajado en el avion presidencial sin tener contratos ni vinculos formales con el Estado. En redes sociales circulan fotos suyas con fusiles. El caso se presento como evidencia adicional de la presunta red de favores durante la administracion anterior.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/quien-es-lilo-chafardet-mujer-capturada-por-hurto-que-habria-viajado-con-petro-y-posaba-con-fusiles-PL44384487",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Brigitte Lucy Colmenares Chafardet",
+        "Carlos Rios"
+      ],
+      "entidad": "Dapre / Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
+      "id": 3693,
+      "titulo": "Dapre revela escandalo de 'sexocontratos' en el gobierno Petro: 48 mujeres, 194 contratos y $8.028 millones",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-02",
+      "descripcion": "El director del Dapre, Carlos Rios, presento ante la Comision Primera del Senado un balance sobre una presunta red de favores sexuales a cambio de contratos durante el gobierno de Gustavo Petro. Segun Rios, 48 mujeres fueron vinculadas a 194 contratos en 57 entidades estatales, por un valor acumulado de $8.028 millones. El funcionario pidio investigar si se instrumentalizo a menores de edad, pues al menos tres de las mujeres tenian 18 anos al ingresar. El caso surgio tras denuncias previas de la exfuncionaria Deicy Jimenez sobre 'sexocontratos' en Palacio.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/carlos-rios-dapre-detalles-sexocontratos-petro-MG44357209",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Carlos Rios",
+        "Gustavo Petro"
+      ],
+      "entidad": "Dapre / Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-03 06:17"
+    },
+    {
       "id": 3692,
       "titulo": "Contraloría revela que las Farc solo han entregado el 17% del dinero y una de 722 propiedades pactadas",
       "categoria": "recursos-publicos",
@@ -86109,8 +86670,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-02",
-    "total_casos": 3603,
+    "ultima_actualizacion": "2026-12-03",
+    "total_casos": 3627,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
