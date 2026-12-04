@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-03"
+    "ultima_actualizacion": "2026-12-04"
   },
   "lecturas": [
+    {
+      "id": 1052,
+      "titulo": "Herramienta gratuita usa pistas evolutivas para verificar las predicciones de IA sobre proteinas",
+      "resumen": "CoEVFold es un nuevo conjunto de herramientas que analiza señales de coevolución genética para comprobar qué tan confiables son las predicciones de forma de proteínas que hacen sistemas como AlphaFold. El método ayuda a los investigadores a identificar qué partes de una predicción merecen confianza, algo que los modelos de IA no explican por sí solos.",
+      "por_que_leerlo": "Muestra una forma práctica de auditar modelos de IA científicos, útil para quien construye o evalúa herramientas con IA.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "biologia",
+        "proteinas",
+        "alphafold"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1053,
+      "titulo": "IA ayuda a hallar 16 nuevos coronavirus en murciélagos congelados de un museo",
+      "resumen": "Un equipo liderado por la Universidad de Cambridge usó inteligencia artificial para analizar especímenes de murciélagos de Angola y la República Democrática del Congo, hallando 16 variantes de coronavirus, varias en especies que no se sabía que los portaran. También detectaron tres secuencias de paramixovirus, familia viral que incluye patógenos letales para humanos.",
+      "por_que_leerlo": "Es un ejemplo concreto de cómo la IA acelera la vigilancia de enfermedades con potencial pandémico a partir de colecciones ya existentes.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "virus",
+        "salud",
+        "biodiversidad"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-coronaviruses-museum-frozen.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-04",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1054,
+      "titulo": "Estudio con 1,1 millones de personas halla más de mil variantes genéticas ligadas a la personalidad",
+      "resumen": "Una investigación genética masiva identificó más de 1.000 variantes del ADN asociadas a rasgos de personalidad, reflejadas tanto en cómo se perciben las personas a sí mismas como en cómo las ven los demás. Sin embargo, estas variantes explican solo una fracción pequeña de las diferencias de personalidad, lo que confirma el peso decisivo de las experiencias de vida.",
+      "por_que_leerlo": "Pone en perspectiva cuánto pesa realmente la genética frente al entorno a la hora de explicar quiénes somos.",
+      "seccion": "ciencia",
+      "tags": [
+        "genetica",
+        "personalidad",
+        "psicologia",
+        "adn"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1055,
+      "titulo": "Hallan dos tumbas reales mayas intactas en la selva de Guatemala",
+      "resumen": "Arqueólogos descubrieron dos tumbas reales mayas intactas en la selva guatemalteca, con ofrendas y restos bien conservados. El hallazgo podría resolver un debate de larga data sobre un período clave y poco entendido de la historia maya.",
+      "por_que_leerlo": "Ofrece evidencia arqueológica fresca que puede reescribir la cronología de una de las civilizaciones más estudiadas de América.",
+      "seccion": "ciencia",
+      "tags": [
+        "arqueologia",
+        "maya",
+        "guatemala",
+        "historia"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1056,
+      "titulo": "Bancos de EE.UU. compartieron números de seguro social de solicitantes con Reddit y X",
+      "resumen": "Investigadores hallaron que al menos un banco estadounidense incluía código de rastreo en sus formularios que enviaba el número de seguro social y datos personales de solicitantes de cuentas a Reddit, X y otras firmas de publicidad digital. El banco retiró el código tras ser confrontado, exponiendo fallas de seguridad en los procesos de apertura de cuentas en línea.",
+      "por_que_leerlo": "Es una alerta concreta sobre cómo los pixeles de rastreo pueden filtrar datos sensibles en procesos financieros, relevante para cualquier producto fintech.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "datos personales",
+        "bancos",
+        "privacidad"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1057,
+      "titulo": "Aikido cuadruplica su valoración a US$4.000 millones, la mayor ciberseguridad de Europa",
+      "resumen": "La startup europea de ciberseguridad Aikido alcanzó una valoración de US$4.000 millones, cuatro veces más que en su ronda anterior, tras multiplicar sus ingresos un 400% en solo 10 meses hasta cerca de US$100 millones. El salto la convierte en la startup de seguridad informática más valiosa de Europa.",
+      "por_que_leerlo": "Muestra cómo un crecimiento de ingresos extremo puede disparar la valoración de una startup en meses, una referencia útil para quien construye o invierte en negocios tecnológicos.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "ciberseguridad",
+        "valoracion",
+        "europa"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1058,
+      "titulo": "Un modelo de IA de 748.000 millones de parámetros corre en una sola RTX 4090",
+      "resumen": "Investigadores de Axel Labs ejecutaron sin modificaciones el modelo DeepSeek-v4.1-Flash, de 748.000 millones de parámetros, en una única tarjeta gráfica de consumo RTX 4090, tarea que normalmente requeriría clústeres de servidores especializados. El logro sugiere que modelos de gran escala podrían volverse accesibles para desarrolladores individuales.",
+      "por_que_leerlo": "Es una señal concreta de que la barrera de entrada para experimentar con modelos de IA gigantes se está reduciendo más rápido de lo esperado.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "gpu",
+        "deepseek",
+        "hardware"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1059,
+      "titulo": "Qué tan atrás están los modelos de IA de código abierto frente a los cerrados",
+      "resumen": "Un análisis del investigador Sebastian Raschka compara el desempeño de los modelos de IA de pesos abiertos contra los modelos propietarios líderes usando benchmarks recientes. El estudio concluye que la brecha se ha estrechado notablemente en el último año, aunque persisten diferencias en tareas específicas.",
+      "por_que_leerlo": "Ayuda a decidir con datos si conviene construir productos sobre un modelo abierto o pagar por uno propietario.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "modelos abiertos",
+        "benchmarks",
+        "codigo abierto"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 7,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1060,
+      "titulo": "El parque térmico de Colombia cuesta $1,8 billones mensuales para garantizar el suministro eléctrico",
+      "resumen": "Según Andeg, los costos de gas natural y combustibles líquidos para generación térmica en Colombia se han más que duplicado, mientras la CREG elevó nuevamente la meta de generación a 100 GWh diarios. El gasto mensual del parque térmico nacional ya asciende a $1,8 billones.",
+      "por_que_leerlo": "Cifras concretas para entender el costo real de la seguridad energética colombiana y su presión sobre las tarifas.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "energia",
+        "colombia",
+        "gas natural",
+        "electricidad"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/economia/parque-termico-nacional-cuesta-1-8-billones-mensuales-para-garantizar-el-suministro-de-energia-4540257"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-04",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1061,
+      "titulo": "Trii, fintech de inversiones colombiana, levanta US$9 millones en ronda Serie A",
+      "resumen": "La plataforma de inversiones Trii cerró una ronda Serie A por US$9 millones con nuevos inversionistas internacionales. Los recursos se destinarán a ampliar su operación en Colombia y otros mercados de América Latina donde ya opera.",
+      "por_que_leerlo": "Muestra que el capital de riesgo sigue apostando por fintech latinoamericanas pese a la cautela global del mercado.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fintech",
+        "inversion",
+        "startups",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/trii-consigue-us9-millones-en-nueva-ronda-y-prepara-su-expansion-en-colombia-y-america-latina/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1062,
+      "titulo": "Un físico descubre que una suposición de 50 años sobre sensores químicos estaba equivocada",
+      "resumen": "Mientras preparaba sus clases, el físico Farshid Jafarpour notó que una premisa que llevaba años enseñando sobre cómo los sensores miden concentraciones químicas era incorrecta. Verificó sus cálculos, los publicó semanas después, y sus resultados sugieren que los científicos han estado interpretando mal este tipo de mediciones durante décadas.",
+      "por_que_leerlo": "Es un recordatorio de que incluso los fundamentos 'obvios' de la ciencia pueden estar mal y vale la pena cuestionarlos.",
+      "seccion": "ciencia",
+      "tags": [
+        "fisica",
+        "sensores",
+        "medicion",
+        "ciencia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-04",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1063,
+      "titulo": "Al menos 30% de los municipios brasileños no tiene plan de contingencia ante desastres",
+      "resumen": "Una nueva evaluación revela que un tercio de los municipios de Brasil carece de cualquier plan de contingencia ante inundaciones, sequías o tormentas, y que el 37% no cuenta con sistema propio de alerta temprana para estos eventos. El hallazgo expone brechas serias en la preparación ante desastres de un país con alta exposición climática.",
+      "por_que_leerlo": "Da una medida concreta de cuán preparada está (o no) América Latina frente a desastres climáticos cada vez más frecuentes.",
+      "seccion": "ciencia",
+      "tags": [
+        "desastres naturales",
+        "brasil",
+        "alertas tempranas",
+        "clima"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-03",
+      "added_date": "2026-12-04 11:32",
+      "auto_generated": true
+    },
     {
       "id": 1040,
       "titulo": "Hallan un sistema de tres estrellas que desafía las teorías de evolución estelar",
