@@ -221,6 +221,791 @@
   ],
   "casos": [
     {
+      "id": 3749,
+      "titulo": "Consejo de Estado declara nulidad a rector apoyado por Juliana Guerrero",
+      "categoria": "nepotismo",
+      "fecha": "2026-12-03",
+      "descripcion": "El Consejo de Estado emitio una sentencia declarando la nulidad del nombramiento de un rector que conto con el respaldo de Juliana Guerrero, figura cercana al gobierno Petro senalada previamente en escandalos de nepotismo e irregularidades en nombramientos.",
+      "evidencia": "Reportado por Minuto60",
+      "fuentes": [
+        {
+          "nombre": "Minuto60",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTZWMUl6SmRDUEdsWHlfVlA4RXdBTzQwUlNDUVFJdVNKZmlKOXlQZXphR3ExMnhPRU1FdHlCYlBZS2w1TDc1ai1Nbjdhemh4MFd3UGdRUnhLblBPWmEyQnJuYi1JOHBURWFpanphQ3E0XzhZc0d2WllMZ3Jxa3E0MnlFTlN4elZtT1R5RTY3b1VlR2tDRktkR1BsRWlNb0VDeGlldzZ0MGJvUQ?oc=5",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Juliana Guerrero"
+      ],
+      "entidad": "Consejo de Estado",
+      "estado": "Comprobado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3748,
+      "titulo": "Rastro de narcotrafico vincula a Ruben Colmenares, acompanante de Petro en viaje a Venezuela",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-03",
+      "descripcion": "Una investigacion periodistica revela que Ruben Dario Colmenares, comerciante que acompano al expresidente Gustavo Petro en su viaje a Venezuela, esta vinculado a un local comercial en Hacienda Santa Barbara en Bogota relacionado con el narcotraficante Hernan Prada Cortes, generando dudas sobre los vinculos de personas cercanas a Petro durante su gobierno.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/el-rastro-de-narcotrafico-vinculado-a-ruben-colmenares-el-acompanante-de-petro-en-venezuela-y-hacienda-santa-barbara-de-bogota-3606741",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Ruben Dario Colmenares",
+        "Gustavo Petro",
+        "Hernan Prada Cortes"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3747,
+      "titulo": "Ley de Rescate Fiscal hunde impuesto a la cerveza y aprueba sobretasa de renta a grandes empresas",
+      "categoria": "economia",
+      "fecha": "2026-12-04",
+      "descripcion": "En el debate de la Ley de Rescate Fiscal se hundio el impuesto propuesto a la cerveza y se aprobo una sobretasa a la renta de cinco puntos para grandes empresas, tras una extensa discusion impulsada por el representante Alfredo Ape Cuello.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/congreso/comisiones-economicas-acogen-la-ponencia-mayoritaria-de-la-ley-de-rescate-fiscal-comienza-discusion-del-articulado-3606764",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Alfredo Ape Cuello"
+      ],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3746,
+      "titulo": "Carlos Alonso Lucio es nombrado presidente de Asocajas",
+      "categoria": "gabinete",
+      "fecha": "2026-12-03",
+      "descripcion": "Carlos Alonso Lucio, exintegrante del M-19 y excongresista cercano a Abelardo De la Espriella, fue nombrado nuevo presidente de Asocajas, consolidando su cercania con el circulo presidencial.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/carlos-alonso-lucio-el-perfil-del-nuevo-presidente-de-asocajas-que-paso-del-m-19-al-circulo-mas-cercano-de-abelardo-de-la-espriella-3606754",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Carlos Alonso Lucio"
+      ],
+      "entidad": "Asocajas",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3745,
+      "titulo": "Capturan en Colombia a jefe de banda ecuatoriana Los Tiguerones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "Autoridades colombianas detuvieron a alias Joel, uno de los maximos jefes de la banda ecuatoriana Los Tiguerones, gracias a un trabajo conjunto entre Policia, Fiscalia y autoridades de Ecuador.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/461894/",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Joel"
+      ],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3744,
+      "titulo": "De la Espriella defiende que reforma tributaria reduce impuestos a empresas por descuentos",
+      "categoria": "economia",
+      "fecha": "2026-12-03",
+      "descripcion": "El presidente De la Espriella aseguro que aunque la reforma tributaria sube la tarifa efectiva a empresas en 3,7 puntos porcentuales, los descuentos aplicados la reducen en 6,2 puntos, generando una disminucion neta de la carga tributaria.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/presidente-de-la-espriella-asegura-que-la-reforma-tributaria-reduce-impuestos-a-las-empresas-gracias-a-descuentos/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3743,
+      "titulo": "Reforma tributaria sube impuesto de renta al 15% para salarios sobre $5,3 millones",
+      "categoria": "economia",
+      "fecha": "2026-12-03",
+      "descripcion": "El ministro de Hacienda Miguel Gomez defendio ante el Congreso que la reforma tributaria llevara el impuesto de renta del 8% al 15% para asalariados que ganan mas de $5,3 millones mensuales, quienes aportarian cerca de $15.000 adicionales al mes.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/reforma-tributaria-ampliara-renta-al-15-de-trabajadores-con-altos-salarios",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Miguel Gomez"
+      ],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3742,
+      "titulo": "MinHacienda gira $120.850 millones para el Canal del Dique",
+      "categoria": "obras",
+      "fecha": "2026-12-03",
+      "descripcion": "El Ministerio de Hacienda giro $120.850 millones para avanzar en el proyecto del Canal del Dique, en coordinacion con la ANI y el Ministerio de Transporte para reprogramar vigencias futuras.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/minhacienda-giro-120850-millones-para-avanzar-en-el-canal-del-dique",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3741,
+      "titulo": "Defensoria reporta mas de 9.200 confinados y 4.200 desplazados en octubre",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-03",
+      "descripcion": "La Defensoria del Pueblo reporto que en octubre mas de 9.200 personas quedaron confinadas y 4.200 fueron desplazadas de forma masiva, con mayor afectacion en Bolivar, Cauca, Choco, Magdalena, Narino y Norte de Santander.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/mas-de-9200-personas-confinadas-y-4200-desplazadas-en-octubre-defensoria",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Defensoria del Pueblo",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3740,
+      "titulo": "Operativo evita atentado terrorista en Huila con explosivo improvisado",
+      "categoria": "seguridad",
+      "fecha": "2026-12-03",
+      "descripcion": "Autoridades capturaron a dos hombres en Huila tras verificar que portaban un dispositivo explosivo improvisado elaborado con un cilindro de gas de 20 libras, frustrando un posible atentado.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/evitan-posible-atentado-terrorista-tras-captura-de-dos-hombres-en-huila",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3739,
+      "titulo": "Ley de Rescate Fiscal mantiene rentas exentas para magistrados y profesores",
+      "categoria": "economia",
+      "fecha": "2026-12-03",
+      "descripcion": "El proyecto de Ley de Rescate Fiscal del gobierno De la Espriella mantiene beneficios tributarios de rentas exentas para magistrados, jueces, fiscales delegados, procuradores judiciales y profesores de universidades publicas, mientras propone elevar la carga impositiva a empresas y otros contribuyentes.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/ley-rescate-magistrados-profesores-renta-privilegios-impuestos-LF44419626",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3738,
+      "titulo": "Veronica Estrada, contratista de la DIAN, habria actuado para rematar titulos mineros",
+      "categoria": "contratos",
+      "fecha": "2026-12-03",
+      "descripcion": "El Colombiano conocio un documento reservado que revela como Luz Veronica Estrada Holguin, contratista de la DIAN entre marzo y septiembre de 2025, habria gestionado el remate de titulos mineros durante su vinculacion con la entidad, que termino de forma anticipada.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/exclusivo-concepto-veronica-estrada-pidio-contratista-dian-rematar-titulos-mineros-BH44430742",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Luz Veronica Estrada Holguin"
+      ],
+      "entidad": "DIAN",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3737,
+      "titulo": "Senadora Laura Cristina Ahumada no realizo trabajo de grado como socioploga",
+      "categoria": "mentiras",
+      "fecha": "2026-12-04",
+      "descripcion": "La Universidad Javeriana confirmo que la senadora del Pacto Historico Laura Cristina Ahumada Garcia, quien ocupo el puesto 5 de la lista cerrada del partido y se presentaba publicamente como socioploga, nunca realizo su trabajo de grado ni obtuvo el titulo que la acredite.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/universidad-javeriana-confirma-senadora-petrista-no-es-sociologa-GB44454442",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Laura Cristina Ahumada Garcia"
+      ],
+      "entidad": "Universidad Javeriana / Congreso de la Republica",
+      "estado": "Comprobado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3736,
+      "titulo": "Manizales recibira $18.000 millones para demoliciones tras el terremoto",
+      "categoria": "dineros",
+      "fecha": "2026-12-04",
+      "descripcion": "El Fondo Milagro y el gobierno nacional destinaran $18.000 millones para demoliciones en Manizales tras el terremoto, de los cuales $1.000 millones se asignaran especificamente para intervenir la Catedral de la ciudad.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdC1GVDdjRG5OVlpXaWMwUHY4TWQycXhhWlBIUkloNy14U3E5bnZ6dGlGSm1lallka1BvSTlwejBwSlc1dmNSa3BiRVVDdU9HZUdHNTg4aXA1WEZaTFNTRzZPNHFtZDgxUXJ2WDFTS2hGWmd4d2RCYXZTc3FmclBjVG54b2xfU0l0Z1hkRDVFWWF1LUpQQ1ZyNE92YXl1MzhKaVlXTEVHaEdOTWpSaVVSd2tJd25SZEJ4MlRZa2kwWlhzckowLU5yQVlEdU05WVRqTmEtWEp2T0FjXzlaY0Z3ZGdpdUd0QdIBgAJBVV95cUxOa3lmcEtxdlJfNTcxaUpBZzQwemx6cEIydlNOUkp0dEJDNHhYWlBQVHExWG52UGl4eHhBWTREbmNUT25LaDIwM0R4WGVIRDByb18yWVVUeVZfNUJQbU9yTk5tNE5DVFdyWkQtUkRmaUc0TkR0OVN4Mm1pRFZoU0tHT1FwVHRTV3ZLdE9VMXFMU2xwUmdSc01USzZsMC1fRGttdnpWQjJSZmJ1a1BqZ2pPM1RlM1lNVmJOdVByRThrSjNYVjZUa2tNSnkzUTJvMXgtUU4xTHdzMlRkNDBNNEwyX1hoMnYxY1RCeTlMd0J0czY2TVBmcTh5UDQ0YW5uM3ZO?oc=5",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro / Alcaldia de Manizales",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "terremoto",
+      "region": "otras",
+      "signo": "positivo"
+    },
+    {
+      "id": 3735,
+      "titulo": "De la Espriella reestructura la UNP con veteranos y reservistas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-02",
+      "descripcion": "El gobierno De la Espriella anuncio una reestructuracion de la Unidad Nacional de Proteccion (UNP), incorporando veteranos y reservistas militares a sus esquemas de seguridad.",
+      "evidencia": "Reportado por EL PAÍS",
+      "fuentes": [
+        {
+          "nombre": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdGZGbkMtcGlNOVFnMFl2dGdUVVduRTlxbjFZVThyZ01QSnl6S0pqSmptRUxWTDI3Tnp2UkxubS1jTS0xQ1pELWVONDhRTDJScmNpTXJyNFJUaDlfWkl2MVI3X1dzVUR3cWlma1JtLWNXSFJ0U1dWOEppZmJSWnRFRGtXY2kzVG1fRVZaLUFiTmlwTGczX2JpVlBSc3BnZGd2ampKNzVyYkJQWmJudlhBYzZXWE1iWXlyd3FjU3FmOWEzT3Y0UmtjSGZnUUFiX2xKNHk2Z3VRR3VqODJxajZxZnBIYUTSAfgBQVVfeXFMUGdKMW1aeXB0SFFDWjhIQ2FpcnBvczhvYUNXbXVxY0NuOFptVnZneTA4NjlMSzVkcHM3MFdqekxCUjUxc1hWSTIwcS1VWUNvRFdjMWxWSmdtQmVqVzVCU254amd3NTNIcWdYLWdLellqUXhqR1VfQkZRTC1mT21NenpTRWl0b2l1SmtMd1NfbWZmSFVoZExaVDVZWGdQV3hWSFhqTDBXNHhyOGhzb1hPeGU1NnlUdmFybkZ4VmRocDRCN29BYVRxQ2Q0cHNnNjF5cXl6TFpaamx2Z1hwRTF1MGlLelhIQnhOVFFueFJZenhQOVNrc3IteVg?oc=5",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Unidad Nacional de Proteccion (UNP) / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3734,
+      "titulo": "Juez avala solicitud de defensa de Veronica Alcocer para obtener registros de vuelo a Caracas",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-03",
+      "descripcion": "Un juez autorizo a la defensa de Veronica Alcocer obtener los registros de un vuelo a Caracas, en el marco de las investigaciones sobre sus actividades durante el gobierno Petro.",
+      "evidencia": "Reportado por Blu Radio",
+      "fuentes": [
+        {
+          "nombre": "Blu Radio",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY2ZiZEtvYkg2bmVrUGdTWWh6NTFmUm1kRXRfeVRfOXBBVlZzNUNRMXFMeGw4SEhjMHBlY05aUTVhN2l6WjhRTWdnazhQUHprNnZtUkY0YnExckxaREVrdGJya3NjcTM0eXl4dTBpZk5qYjd3MjN3ZVY4U0tIRF9VN3NhOVJEQ21PLTVOZDZ2RG1tc3REVEhnM3JWaGNjeXBXaGc1ZFlKWlMtR1NEMkhCTTBmVzJKLWJCRUUybGxVQ0pWbUNkVmdRZXU5U0Rhd9IB2wFBVV95cUxOOGhaRTZHdWJZcVVVNG5GWG9yTXJGWHFHSzRlQ1VyNGNXd0Z5dnBDMzlDVjZIeG40aXlnZ3BGSGJ5ZFQ0eVBuYzZTMFRaLU9sb0xwbVJ3WENnbXhmdXRXd1EwRTdOWHVGRDBwcGRBVnp4dTJfbTlmdU92NFVQMHdzU2Q2M1JaUUdkSFpqQUpOb2FKSmg0WmpFWFhIMXQ5SGViaTJKaDBVR3ctNnJiOEttT0JQR0kwdnZfMDVUdHpTelFZbU9LeUVucXcySDdQd2NrMlVsLXFuRzRBNjQ?oc=5",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Veronica Alcocer"
+      ],
+      "entidad": "Rama Judicial",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3733,
+      "titulo": "De La Espriella y Nuñez Feijoo acuerdan fortalecer lazos bilaterales entre Colombia y España",
+      "categoria": "internacional",
+      "fecha": "2026-12-03",
+      "descripcion": "El presidente Abelardo de la Espriella sostuvo un dialogo oficial con Alberto Nuñez Feijoo en el que acordaron fortalecer los lazos bilaterales entre Colombia y España, y el mandatario colombiano extendio una invitacion a Feijoo para visitar la sede presidencial alterna en Barranquilla una vez asuma la Presidencia del Gobierno español.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/de-la-espriella-y-nunez-feijoo-acuerdan-fortalecer-lazos-bilaterales",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Alberto Nuñez Feijoo"
+      ],
+      "entidad": "Presidencia de la Republica / Gobierno de España",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3732,
+      "titulo": "Gobierno incluye articulo sobre aportes de salud en la Ley de Rescate Fiscal",
+      "categoria": "economia",
+      "fecha": "2026-12-03",
+      "descripcion": "El Gobierno Nacional confirmo que incluira un articulo relacionado con los aportes de salud en el proyecto de Ley de Rescate Fiscal que sera presentado ante el Congreso, buscando enfrentar parte de la crisis financiera del sector heredada del gobierno anterior, sin que esto constituya una reforma estructural a la salud.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/ana-maria-vesga-confirma-que-habra-nuevo-articulo-en-ley-de-rescate-fiscal-LF44363989",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Ana Maria Vesga"
+      ],
+      "entidad": "Ministerio de Hacienda / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3731,
+      "titulo": "Damnificados en Caldas reclaman respuestas pese a anuncio de recursos para demoliciones y vivienda",
+      "categoria": "damnificados",
+      "fecha": "2026-12-04",
+      "descripcion": "Autoridades anunciaron recursos destinados a demoliciones y construccion de vivienda en Caldas tras el terremoto del 10 de agosto, pero damnificados denuncian que las respuestas concretas y la ejecucion de las ayudas no han llegado a la poblacion afectada, generando reclamos sobre la gestion de la emergencia en el departamento.",
+      "evidencia": "Reportado por La Patria",
+      "fuentes": [
+        {
+          "nombre": "La Patria",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnUzLU1pei10MmFBZ1ZJTW9zaTh4Q3h4SUhta0R4UnlWTFpNYlVaT1U1OGdBYUJzX2dWM21jRG9nVHQzb3RjUC1xcUxGZnZxZzFXWEh3cUd2Q1lDYlNTVVBHMEE5eEZ3SkRjbmNQM190MTI1OU0xNUNlMkNYYmhHWlMydjVqbElXdzVHWHNtV2lCbVgxWHhLQk1vWnBPTjFqa1VVZFJXVGlYWkk1cjFWZDQ4QS1OTWdTb3A4?oc=5",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobernacion de Caldas / Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "terremoto",
+      "region": "otras",
+      "signo": "negativo"
+    },
+    {
+      "id": 3730,
+      "titulo": "CNE abre indagatoria a Cifras y Conceptos por encuesta sobre el Gobierno De la Espriella",
+      "categoria": "opinion-publica",
+      "fecha": "2026-12-03",
+      "descripcion": "El Consejo Nacional Electoral (CNE) abrio una indagatoria contra la firma encuestadora Cifras y Conceptos por una encuesta sobre la gestion y aprobacion del Gobierno De la Espriella, en medio de cuestionamientos sobre la metodologia o difusion del sondeo.",
+      "evidencia": "Reportado por El Espectador",
+      "fuentes": [
+        {
+          "nombre": "El Espectador",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObW5DUTUwaEJSM0Mzek8zYkVwNUZZRGlkWG9ZWWIzajYteTFJY0dOVTJpQ0J6WHRhRGNXdjF0dVExcmw1MldSM2kwUTZHdGlTMGpzY1lueGtmVE96ZHdkUnNacFphM3FmdENzdGxqQnFLSHBxNWI5Nnh1V2lMZW9DN2FGZkZRUTNUQWpmdXRyc0NSYnM3OEljOTJFTE5aakxKMTNNTXcyNDhDcG0yZ0VxdnJBWlF1OWtPN3JURXdfODJ0d9IB1gFBVV95cUxNYWNxYUR1V00wdUJoSjZ5UlZnRWpLaU9wVjczbEdCbDJ4UFh1RXRzYlJ4M3pfOVN3ZUdwOHdWUjJNQTNaNWJTamZfY25WcUtXMUp6WTAtQWdzZE5HcEhVX1lFZlRTc1VFeGREWk1qTEpWVTdfUWp1LXRQT2NqTVRrNmdadWt6eDlEZUZLQzdMWExmYlN5OFI1NlZnZVJSQ1BqYkYtcHdPZnJzb01pc2l3b3J3VDR1ZThqQVpmb0NzODBuVFo0bWpZVUkwMm96aVp6UmtmMGdB?oc=5",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Consejo Nacional Electoral (CNE) / Cifras y Conceptos",
+      "estado": "En investigacion",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3729,
+      "titulo": "Eva Ferrer entrega documentos a fiscales de EE.UU. sobre compras de lujo de Veronica Alcocer",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-03",
+      "descripcion": "Eva Ferrer entrego a fiscales federales de Estados Unidos documentos que evidenciarian compras de lujo realizadas por la exprimera dama Veronica Alcocer, en el marco de investigaciones internacionales sobre presunto uso irregular de recursos y bienes de alto valor durante el gobierno Petro.",
+      "evidencia": "Reportado por El País",
+      "fuentes": [
+        {
+          "nombre": "El País",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXdqVEpZMHJYanpSeUxDNTBLS0RjT2FyLVJGbVlnWGNMRksyNkNJX1JVU0JjZEhxTE1xcVh6UXdUWkJpQ1dQZ1pDUHNaQUYxQ0RJM1JxLVJDUjJnZ1dodlNibkVuX1ctLXlCU0F6LTV5WjRRYmZPWDJseEhHUEI5aUJXdFZVa0hkeUxvX1F1NUo4S0lza05mQ2U3b00yYm9UaE5JWElFdmJOaW5zN21UcXdNZ3M1c01jWGZTV3B3eURGTXFyMGdFSjBoVHBDZ9IB0wFBVV95cUxQRHNkcUszSDUwS0liV2syUGZxQUtESXdkeFQ1WEkzck5Fal9IanRiZzMyNWMwbGlEWURzX2xmM1Q4SWYxSXVJdml3NVdlemZyMkZKeldqS2tKQTFjWEt5M2EyZGV3NjBPYTc5ejFPczlGNUR4bjYzU3pyMjF6ak1wZ18xQXhOb0JqM3ZNeU1XMTNzQ1pvTl9LVXFQc0x1cWxIdEZKam1PN0l2Wm5LWjZJOU5vVFloemFSckRfMUNfbU4zU0hTRW5pRmd1SFY3b1FKY1BB?oc=5",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Veronica Alcocer",
+        "Eva Ferrer"
+      ],
+      "entidad": "Fiscalia de Estados Unidos",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3728,
+      "titulo": "Alias Jimmy Martinez entrega informacion sobre Ivan Mordisco tras su captura",
+      "categoria": "seguridad",
+      "fecha": "2026-12-03",
+      "descripcion": "El cabecilla del Bloque Amazonas, alias Jimmy Martinez, capturado cuando adelantaba acercamientos con el Ejercito, estaria revelando a las autoridades informacion clave sobre el paradero y operaciones de alias Ivan Mordisco, tras varias entrevistas de inteligencia.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-informacion-clave-que-alias-jimmy-martinez-estaria-revelando-a-las-autoridades-sobre-ivan-mordisco-3606732",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Jimmy Martinez",
+        "Ivan Mordisco"
+      ],
+      "entidad": "Ejercito Nacional / Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3727,
+      "titulo": "Operacion Exito: capturados por toma de rehenes en tienda son trasladados a La Combita",
+      "categoria": "seguridad",
+      "fecha": "2026-12-03",
+      "descripcion": "El presidente Abelardo de la Espriella confirmo el traslado a la carcel de La Combita de los capturados en la toma de rehenes de un establecimiento Exito, despues de que un juez legalizara sus capturas.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/toma-de-rehenes-en-el-exito-trasladan-a-capturados-a-la-combita/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Inpec",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3726,
+      "titulo": "Abren investigacion contra Petro por cartas de Leyva y el pacto de Valledupar",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-03",
+      "descripcion": "Se abrio un expediente de investigacion contra Gustavo Petro a partir de una denuncia del exministro de Justicia Wilson Ruiz, quien pidio indagar las afirmaciones hechas por Alvaro Leyva sobre un presunto pacto de Valledupar durante el gobierno Petro.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/abren-investigacion-contra-petro-por-cartas-de-leyva-y-el-pacto-de-valledupar",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Alvaro Leyva",
+        "Wilson Ruiz"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3725,
+      "titulo": "Operacion Agata deja 143 capturados y golpea a 16 organizaciones criminales",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "El presidente Abelardo de la Espriella reporto que la Operacion Agata dejo 143 capturados, afecto a 16 organizaciones criminales, con bajas, bienes incautados y material de guerra decomisado en operativos recientes.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/operacion-agata-deja-143-capturados-y-golpea-16-organizaciones-criminales",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Policia Nacional / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3724,
+      "titulo": "Ministerio de Justicia anuncia 9.000 nuevos cupos carcelarios en 11 departamentos",
+      "categoria": "obras",
+      "fecha": "2026-12-04",
+      "descripcion": "El Ministro de Justicia anuncio la creacion de 9.000 nuevos cupos carcelarios en 11 departamentos; la carcel de Riohacha entrara en servicio en 15 dias, con infraestructuras avanzadas tambien en Magdalena, Risaralda y Valle del Cauca.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/ministro-de-justicia-anuncia-9-mil-nuevos-carcelarios-en-11-departamentos",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Justicia / Inpec",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3723,
+      "titulo": "Denuncian a Gobernador de Risaralda por uso de recursos publicos para favorecer precandidato a Alcaldia de Pereira",
+      "categoria": "gestion-local",
+      "fecha": "2026-12-02",
+      "descripcion": "La Red de Veedurias de Colombia denuncio que el Gobernador de Risaralda estaria utilizando recursos publicos para favorecer a un precandidato a la Alcaldia de Pereira, en medio del proceso de gestion de la reconstruccion tras el terremoto en la region.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbzIyRXJGS0JmanFIbUFkeVFLd05aQVMxS3lVZ3JKeHdvMVNkaTNNVHJaaGpVVWJWcll6M2laZWp6UVJBZHF1UkQwc2hETWtGalFGdTFmOThlRmFaMmlPdnFOZWJiWlZ2RVdjdHlxdGxudlZHaU5ZaWZpZFRtNlpydlRDRjlBNHlqanZVT0RkN2xKZXNoNmVpT0xJWDVPd0FLcXlIbVZoX01XSl9PYmt4SHVzU1ZWMERjWU5PWURONFVBbTQ5SmpQdmxQSEpLbVVBaXRZRzNuN3VwcUgyR05KVWg0aTVmVWwzanlXRW5xU1BrQjFjZXA3dUx4Q053d0pSaUhVcW5FMmtRMHRuNTN6dFNwdFEwRjg5MDF5Y1I3TDlETDJ30gG_AkFVX3lxTE1KaWkwOGFwY19RazhKOVhTQnR6bnM1ZVRwZWRsdG45X0JTWnVmZE9XWXJQNlhvR0FIN2V2MkN0TDU4bXBWakJxcGNJOXUtUHZrSWYxbzFqdzBOU21vUy1wZ0FtQUhZU3p2NGJ4bmZPY3U0LV9hZlRDOVExQkFXZjNPWWd4ZG5DbW9NUHE5RE91TWFIYUt4aWFTMUNIaTRoeExyalRkcXN6bk9PYnFrb0d3RHNmUVRWWnRCcFpwczc2NURlMjJTZUt2SGIzOU9nYkpvQWExUS1BUUttU3pIUXBuSG9DRU4yNmFfZk5zejFoaUcxeDRVcDB5R21BV25XSE1vdUdwVGJ1MWNtTHRfZEs0QUdMYTZzSmdHR2ExcG5vSzJxZ3ZRQU14c3d2bk9ueDlQd1FMSHl3Y0hTR1ZKZ2M?oc=5",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "personas_involucradas": [
+        "Gobernador de Risaralda"
+      ],
+      "entidad": "Gobernacion de Risaralda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "negativo"
+    },
+    {
+      "id": 3722,
+      "titulo": "Caldas acuerda financiar hasta 1.374 viviendas tras el sismo",
+      "categoria": "avances",
+      "fecha": "2026-12-04",
+      "descripcion": "La Gobernacion de Caldas y el Fondo Milagro anunciaron un acuerdo de inversion conjunta para financiar hasta 1.374 viviendas, ademas de acciones para recuperar colegios en 12 municipios y preservar el Paisaje Cultural Cafetero; damnificados piden que los compromisos se traduzcan en obras concretas.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/caldas-busca-acelerar-la-reconstruccion-tras-el-sismo-anuncian-un-acuerdo-para-financiar-hasta-1-374-viviendas/",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobernacion de Caldas / Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "terremoto",
+      "region": "otras",
+      "signo": "positivo"
+    },
+    {
+      "id": 3721,
+      "titulo": "De la Espriella anuncia recorte de $24 billones al Estado",
+      "categoria": "economia",
+      "fecha": "2026-12-03",
+      "descripcion": "El presidente Abelardo de la Espriella anuncio un recorte burocratico de $24 billones, equivalente a cerca del 1% del PIB, mediante reduccion de nomina estatal en 20%, eliminacion de contratos de prestacion de servicios y recorte de transferencias y fondos especiales.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/de-la-espriella-anuncia-recorte-de-24-billones-al-estado-IA44449032",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3720,
+      "titulo": "Directiva Presidencial exige revision previa de contratos estatales superiores a $3.501 millones",
+      "categoria": "transparencia",
+      "fecha": "2026-12-03",
+      "descripcion": "Mediante la Directiva Presidencial 09, firmada el 1 de diciembre, el gobierno De la Espriella ordeno a los ministros informar al Dapre antes de avanzar en contratos que superen los $3.501 millones, como parte de su politica de austeridad en el gasto publico.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/directiva-dapre-revision-contratos-austeridad-BE44409668",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Dapre / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3719,
+      "titulo": "Davivienda y FNC destinan $25.000 millones para viviendas cafeteras tras el terremoto",
+      "categoria": "dineros",
+      "fecha": "2026-12-03",
+      "descripcion": "Davivienda anunció la destinación de $25.000 millones, via Obras por Impuestos, para reconstruir mas de 120 viviendas rurales cafeteras en alianza con la Federacion Nacional de Cafeteros, primera fase bajo el Decreto 1381 del gobierno De la Espriella tras el terremoto del 10 de agosto.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/davivienda-y-fnc-destinaran-25000-millones-reconstruccion-mas-120-casas-cafeteras-terremoto-colombia-OF44419733",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Davivienda / Federacion Nacional de Cafeteros (FNC)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35",
+      "seccion": "terremoto",
+      "region": "otras",
+      "signo": "positivo"
+    },
+    {
+      "id": 3718,
+      "titulo": "Deicy Jiménez revela identidad de quienes la interrogaron en Casa de Nariño",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-03",
+      "descripcion": "Deicy Jiménez confirmó que fue interrogada en una oficina de la Casa de Nariño por Carlos Ríos Puerta, director del Dapre, junto a un coronel y otros funcionarios identificados como Raúl Hernán Muriel y el general Luis Enrique Méndez, en relación con el caso de los 'sexocontratos' del gobierno Petro.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/deicy-jimenez-confirma-carlos-rios-coronel-raul-hernan-muriel-y-general-luis-enrique-mendez-la-interrogaron-en-casa-narino-DA44440993",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Deicy Jiménez",
+        "Carlos Ríos Puerta",
+        "Raúl Hernán Muriel",
+        "Luis Enrique Méndez"
+      ],
+      "entidad": "Dapre / Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
+      "id": 3717,
+      "titulo": "Deicy Jiménez señala a Benedetti como cómplice de los 'sexocontratos'",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-03",
+      "descripcion": "Deicy Jiménez declaró públicamente que Armando Benedetti habría sido 'cómplice' de los presuntos sexocontratos del gobierno Petro y reveló quién habría conseguido apartamentos para el expresidente, ampliando el escándalo que ya involucra a 48 mujeres y $8.028 millones en contratos segun el Dapre.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/deicy-jimenez-senala-a-armando-benedetti-de-conocer-hechos-denunciados-contra-petro-NH44435585",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "personas_involucradas": [
+        "Deicy Jiménez",
+        "Armando Benedetti",
+        "Gustavo Petro"
+      ],
+      "entidad": "Dapre / Presidencia de la Republica (Gobierno Petro)",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 07:35"
+    },
+    {
       "id": 3716,
       "titulo": "Dapre revela video que desmentiría denuncia de Jessica González sobre presiones en interrogatorio",
       "categoria": "mentiras",
@@ -86670,8 +87455,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-03",
-    "total_casos": 3627,
+    "ultima_actualizacion": "2026-12-04",
+    "total_casos": 3660,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
