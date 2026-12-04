@@ -221,6 +221,335 @@
   ],
   "casos": [
     {
+      "id": 3763,
+      "titulo": "Nombramiento de nueva directora de la Uspec, entidad que administra recursos carcelarios",
+      "categoria": "gabinete",
+      "fecha": "2026-12-04",
+      "descripcion": "Celia Maria Soto Noguera fue designada como nueva directora de la Unidad de Servicios Penitenciarios y Carcelarios (Uspec), entidad encargada de administrar los recursos del sistema penitenciario colombiano, en el marco de la reestructuracion del gabinete del gobierno De la Espriella.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/primicia-celia-maria-soto-noguera-es-la-nueva-directora-de-la-uspec-entidad-que-administra-el-dinero-para-las-carceles-3606960",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Celia Maria Soto Noguera"
+      ],
+      "entidad": "Uspec",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3762,
+      "titulo": "De la Espriella ordena a la Policia fortalecer inteligencia contra ataques con drones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "El presidente Abelardo De la Espriella ordeno a la Policia Nacional fortalecer las acciones de inteligencia para anticiparse a ataques con drones contra la fuerza publica, exigiendo a los comandantes tomar medidas para proteger a las tropas. El mandatario anuncio que buscara presupuesto para un escudo antidrones nacional.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/04/de-la-espriella-ordeno-a-la-policia-fortalecer-las-acciones-de-inteligencia-para-anticiparse-a-ataques-con-drones-deben-cuidar-a-sus-hombres/",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Policia Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3761,
+      "titulo": "Juzgado rechaza tutela de Petro contra Tarazona por señalamientos sobre atentado",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-04",
+      "descripcion": "Un juzgado declaró improcedente la tutela presentada por el expresidente Gustavo Petro contra Tarazona, con la que buscaba proteger su derecho al buen nombre, la honra y la dignidad tras declaraciones en las que Tarazona lo señaló de tener conocimiento previo de un atentado que causó la muerte de un dirigente político.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/juzgado-declaro-improcedente-tutela-de-gustavo-petro-contra-tarazona",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Tarazona"
+      ],
+      "entidad": "Rama Judicial",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21"
+    },
+    {
+      "id": 3760,
+      "titulo": "Feria de arte en Bogotá recauda fondos para reconstrucción de escuela en Chocó",
+      "categoria": "avances",
+      "fecha": "2026-12-04",
+      "descripcion": "Más de 20 artistas se unieron para una feria en Bogotá los días 11 y 12 de diciembre, con obras entre $200.000 y $2 millones, cuyo objetivo es recaudar fondos para apoyar la recuperación de una escuela afectada por el terremoto en Chocó.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/ocio/mas-de-20-artistas-se-unen-para-apoyar-la-recuperacion-de-una-escuela-en-choco-4541049",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Sector privado / Comunidad artistica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "terremoto",
+      "region": "choco",
+      "signo": "positivo"
+    },
+    {
+      "id": 3759,
+      "titulo": "Gobierno anuncia plan de alivio financiero y renovación de 80.000 hectáreas para caficultores",
+      "categoria": "economia",
+      "fecha": "2026-12-04",
+      "descripcion": "En el cierre del 95 Congreso Nacional de Cafeteros, el presidente Abelardo de la Espriella anunció un paquete de medidas para el sector cafetero: normalización de cartera vencida para pequeños y medianos productores, nuevas líneas de crédito con tasas subsidiadas, renovación de 80.000 hectáreas de café y acciones de seguridad en zonas productoras.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnlxc0N0dElnN0lVMnU1ZVRXQzZ3aUZkNjNsQVNvaEZ2d21GNVpYUU9kekpEc2VORTBwRWJBd1FlOThnVjQ4NGd4NGtvcHZOaUp4aEpndGpNUmRzV0RFRXZtRXZjb3B6WTBvOHRLWW1xYVVrUFZaMnlRV0MtdHV6ZVdOV1VEcng2QzkzVTJzU3VzQTk2NG1Zc3RIdjBlVGt1eEVER3huRzVPdW1XbXg3NHVVMzRMdkotaGfSAb8BQVVfeXFMTnV5aGhHSm96RjVDSHNwdFlGRTJzT2RmQXdRdG13eEJkSzExTkZpeFA5U2JqUFFZVGY2S25rbGhRYlFqS1VnQ3NOUlk5a1FNZGlkN25fYjFPdUhkN3prTVZqSVg4RFloSXpGcnRaQkxrakVuaFRrN3RhbUFUSkU5bU5vdWhVYll0em9ncTNkTGpJSnlZQ1RwY3JGN0MyNVZ6ZEYyemdObDlsWHlNZG9aUTNhNG5yT0FwSHVCYUtDd3c?oc=5",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Federacion Nacional de Cafeteros",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3758,
+      "titulo": "Productores de Risaralda buscan nuevos mercados tras perdidas por el terremoto",
+      "categoria": "avances",
+      "fecha": "2026-12-04",
+      "descripcion": "Asociaciones rurales de Risaralda participaron en un encuentro nacional orientado a conectar la produccion campesina con nuevas oportunidades de mercado, como respuesta a las perdidas economicas causadas por el terremoto del 10 de agosto.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/productores-de-risaralda-buscan-nuevos-mercados-tras-las-perdidas-por-el-terremoto/",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobernacion de Risaralda / Asociaciones rurales",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "positivo"
+    },
+    {
+      "id": 3757,
+      "titulo": "Insubsistencia de subgerente de ENTerritorio por presunto soborno",
+      "categoria": "transparencia",
+      "fecha": "2026-12-04",
+      "descripcion": "El presidente De la Espriella declaro insubsistente a Leonardo Andrade, subgerente administrativo de ENTerritorio, tras detectarse que pedia comisiones para el pago de facturas. El mandatario afirmo contar con agentes encubiertos desplegados en entidades estatales y solicito a la Fiscalia proceder conforme a derecho.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/de-la-espriella-declara-insubsistente-a-subgerente-de-enterritorio-por-presuntos-sobornos-4540684",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Leonardo Andrade",
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "ENTerritorio / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3756,
+      "titulo": "Gobierno busca eliminar el 50% de los contratos OPS",
+      "categoria": "transparencia",
+      "fecha": "2026-12-04",
+      "descripcion": "El presidente De la Espriella anuncio la intencion de reducir a la mitad los contratos de prestacion de servicios (OPS) en el Estado, una medida de austeridad administrativa que afectaria a miles de contratistas publicos.",
+      "evidencia": "Reportado por Minuto60",
+      "fuentes": [
+        {
+          "nombre": "Minuto60",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXFMbVNVRDBDNGZTQUZlUkZzbUlRbVJjb2xzQXNIVzZXbFZJR2VNTlFwUUxtZDBJY0l2NG53cklMS01xOXBZNWkya28zMVBrWldROGlCa2F3RDh2dHVlWGNwMHRxOG1lLVRYNVZUVDBtRXFCZmNVNWhVdVlVd2JtU0FkMHRTSjZjeTdHSVE1T3ZRZw?oc=5",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3755,
+      "titulo": "Expulsión de 52 extranjeros con antecedentes en Cartagena",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "El Gobierno De la Espriella expulsó de Cartagena a 52 extranjeros que acumulaban 275 medidas correctivas, en el marco de la politica migratoria de seguridad del nuevo gobierno.",
+      "evidencia": "Reportado por La FM",
+      "fuentes": [
+        {
+          "nombre": "La FM",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzRUXzVVWWxKamVWb0EzQ2JVQjdpa2lINVd3TjlnYWNrVzdiQWx2dmJKVVAzREZlUXY4aGRkQVFDMHdMc090d2sxWHlSSjIwS1FRMEJqb1d4MFRRanB2SS00eDNqRHpKR0o1N3BXU0E0MmhxbFNMbGF1M3pIM25JOUduMy1hT2JhUmtTdUlXeTRHUnlyOGZhTlh3SHlKZktYT2NCczZJWlJOM2FJQXBMdmh2NlZHN0NxUWxla0Fn0gG-AUFVX3lxTFBTOXo1OGhPa0plUGRKVEwtRVkxTjJULUxjT0pCczNRLUJPdUs2d2stMVlzOEhwcHZZN3RxTVZYOHlVYXl3dVR3Vkh1dEVzOHZPT1JQdHhhekNLbVNhUGM2VElLazcwd1JON2VHcnFMWXAtRjFrNTZXVDcwRHBNbHNMS0Z6Q0pjSFZhVTA2LWYyMXhMeTN6R3Fnb1htNUxOUV9oMTNoS1lTN2dwLWMzdTBrNDhYXzBmOUI0YlJyWVE?oc=5",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Migracion Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3754,
+      "titulo": "Eliminación del SOAT de motos impulsada por Petro se caería con la Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-04",
+      "descripcion": "Como resultado de los ajustes a la Ley de Rescate Fiscal del Gobierno De la Espriella, se revertiría la medida sobre el SOAT de motos adoptada durante el Gobierno Petro, afectando el esquema de aseguramiento vehicular vigente.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdmJ4M25NeW5nUmtOcTdRb2pkenc1SnJmYW1kZUR1cHFjdUw1V2JTZEwwRGRQTjFFdGg1VkFJenpLNHNrbjZ2YWlFVU9OT2RVT21UbEtGY3V4MnJ3TTdhZWFLNkQzOEZBUGFQM1hpTGxodU9XZVplNEUwUkk4aE5TRnI4VzRCbXNwMzZtaTBPUU5LN2lvQmpfYUtZZWxkdklYVXo5TDBZcmtYTXhnaF9JRmotTjkySFlmd2xST2wtN21GTmx6MkFFV0hMY3JPaV9wZ05ORUcwblJ2RGVXSGJ0U2hNeUNWZmsxUm5DZVdmZEtBRmswOGNnYVRfOF9FWnRQal9aUlVRcTcwZEZHeTR1c3pJQ0FXUdIBmwJBVV95cUxNdHNqZTlFZ1htRld3dF80TjV3Wk9JVUlzOXY4blpGRU85S3Q2eDVWVWQ5eU9fbl84dFlfZlZMZnZwNU5fT1A1SldLNy11NjNZS0RiYXIyMWZlTEVMSGk4UlNWODMyZGdnVGxBWm1oWklJeUE3MGN3UEtxb19KWWU3NC1HS0FMWl9zTFFDXzh3ZzBjZjVtb0tES3pKaEJNN1YzSTE1RVNjaklfcVF6RzBhX1hjcTk5b1hJUUc5WlJNZVdKYkpSN1haZEhsTzBVU3A2d29ucnVLS3puTWtRZUM0T3FfVmhtNTZlYmlWbmZMekZGZEhhOG9UTjRpbHV3UVhRMUZhTVVJY0hubEFWZVNHUldfaEttQjBUNkww?oc=5",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3753,
+      "titulo": "Capturan a cinco presuntos financiadores del ELN requeridos por Estados Unidos en Cauca",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "El 4 de diciembre de 2026 un operativo en Popayán y Almaguer, Cauca, resultó en la captura de cinco presuntos financiadores del ELN acusados de narcotráfico y requeridos por una corte federal de Florida, Estados Unidos.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/04/cinco-presuntos-financiadores-del-eln-requeridos-por-estados-unidos-fueron-capturados-en-cauca-son-acusados-de-narcotrafico/",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional / Fiscalia de Estados Unidos",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3752,
+      "titulo": "Gobierno reporta 213 extranjeros expulsados en dos semanas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "El Gobierno De la Espriella, a través de Migración Colombia y la Policía, presentó un balance de 213 extranjeros expulsados en dos semanas mediante operativos que incluyen requisas, capturas y traslados, en una estrategia de control migratorio reforzada.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-donald-trump-extranjeros-venezolanos-deportados-IC44467359",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Migracion Colombia / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3751,
+      "titulo": "Nuevos impuestos a OnlyFans, Airbnb y mascotas en primer debate de la Ley de Rescate Fiscal",
+      "categoria": "economia",
+      "fecha": "2026-12-04",
+      "descripcion": "En el primer debate de la Ley de Rescate Fiscal en las comisiones económicas del Congreso se aprobaron 15 artículos nuevos con aval del Ministerio de Hacienda, que incluyen impuestos a negocios digitales, turismo, creadores de contenido en plataformas como OnlyFans, Airbnb y propietarios de mascotas.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/reforma-tributaria-onlyfans-airbnb-mascotas-nuevos-impuestos-GC44466426",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3750,
+      "titulo": "Operación Firmeza: capturan a disidentes de las Farc por atentados en Cali y peaje Estambul",
+      "categoria": "seguridad",
+      "fecha": "2026-12-04",
+      "descripcion": "El presidente De la Espriella anunció la captura de dos integrantes del frente Jaime Martínez de las disidencias de las Farc y la aprehensión de un tercero, señalados de participar en siete acciones terroristas en Cali y el peaje Estambul en Palmira. El operativo, denominado Operación Firmeza, permitió incautar explosivos, armas, municiones y equipos de comunicación, y evitó seis atentados adicionales planeados contra la Fuerza Pública.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/capturan-integrantes-disidencias-atentados-cali-peaje-estambul-CC44467764",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Policia Nacional / Ejercito Nacional",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-04 20:21",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3749,
       "titulo": "Consejo de Estado declara nulidad a rector apoyado por Juliana Guerrero",
       "categoria": "nepotismo",
@@ -87456,7 +87785,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-04",
-    "total_casos": 3660,
+    "total_casos": 3674,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
