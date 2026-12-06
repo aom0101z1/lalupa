@@ -221,6 +221,52 @@
   ],
   "casos": [
     {
+      "id": 3822,
+      "titulo": "DIAN anuncia reducción del gasto y devolución de excedentes a la Nación",
+      "categoria": "economia",
+      "fecha": "2026-12-06",
+      "descripcion": "La DIAN anunció una reducción del gasto público por $375.892 millones y la devolución de excedentes presupuestales a la Nación, como parte de las medidas de ajuste fiscal del gobierno De la Espriella.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/dian-anuncia-reduccion-del-gasto-por-375892-millones-y-devolucion-de-excedentes-a-la-nacion/202635/",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "DIAN",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 05:48",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3821,
+      "titulo": "De la Espriella pide carcel para Juliana Guerrero por caso de sexocontratos",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-06",
+      "descripcion": "El presidente Abelardo De la Espriella pidio carcel para Juliana Guerrero, señalada en el caso de 'sexocontratos' del gobierno Petro, al compararla con el condenado contratista Emilio Tapia, emblema de corrupcion en Colombia. La declaracion se suma a las denuncias previas sobre la permanencia de Guerrero en la Casa de Nariño y su presunta relacion con contratos irregulares durante el gobierno saliente.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-pide-carcel-para-juliana-guerrero-es-la-nueva-emilio-tapia/202613/",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [
+        "Juliana Guerrero",
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Fiscalia General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-06 05:48"
+    },
+    {
       "id": 3820,
       "titulo": "Ejército frustra atentado con drones en Caquetá destruyendo 31 artefactos explosivos",
       "categoria": "seguridad",
@@ -89104,8 +89150,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-05",
-    "total_casos": 3731,
+    "ultima_actualizacion": "2026-12-06",
+    "total_casos": 3733,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
