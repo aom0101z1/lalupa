@@ -221,6 +221,232 @@
   ],
   "casos": [
     {
+      "id": 3843,
+      "titulo": "Ceera exige mesa de seguridad tras ataques a centrales hidroeléctricas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-06",
+      "descripcion": "El gremio Ceera solicitó al Gobierno Nacional convocar una mesa urgente de seguridad luego de registrarse nuevos ataques contra centrales hidroeléctricas en el país. El gremio advirtió que los atentados pueden comprometer la continuidad del servicio y la confiabilidad del sistema eléctrico nacional.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/ceera-pide-mesa-urgente-de-seguridad-tras-nuevos-ataques-contra-centrales-hidroelectricas-4541903",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ceera / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3842,
+      "titulo": "Juliana Guerrero condenada a 3 años de carcel por diplomas falsos, sale libre por preacuerdo",
+      "categoria": "mentiras",
+      "fecha": "2026-12-06",
+      "descripcion": "Juliana Guerrero fue condenada a 3 años de prision por el escandalo de sus diplomas academicos falsos, pero permanece en libertad tras un preacuerdo con la Fiscalia que le concedio la suspension condicional de la ejecucion de la pena. El articulo señala que podria terminar en prision por otras causas en curso.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/por-que-juliana-guerrero-esta-libre-si-la-condenaron-a-3-anos-de-carcel-por-sus-diplomas-falsos-3607398",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [
+        "Juliana Guerrero"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Condenado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57"
+    },
+    {
+      "id": 3841,
+      "titulo": "Isabel Zuleta niega haber usado títulos académicos que no posee",
+      "categoria": "mentiras",
+      "fecha": "2026-12-06",
+      "descripcion": "La senadora del Pacto Histórico Isabel Cristina Zuleta respondió a críticas sobre su formación académica, negando haber presentado diplomas inexistentes o alterado su hoja de vida ante entidades. Afirmó que abandonar una carrera o posgrado es una decisión personal y que nadie puede obligarla a terminar estudios, en medio de cuestionamientos sobre su perfil académico.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/06/isabel-zuleta-respondio-a-criticas-por-su-formacion-academica-y-nego-haber-usado-titulos-que-no-posee-nadie-puede-obligarnos-a-terminar-estudios/",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [
+        "Isabel Cristina Zuleta"
+      ],
+      "entidad": "Congreso de la Republica / Senado (Pacto Historico)",
+      "estado": "Desmentido",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57"
+    },
+    {
+      "id": 3840,
+      "titulo": "Ejercito captura a alias Jhon Efer",
+      "categoria": "seguridad",
+      "fecha": "2026-12-06",
+      "descripcion": "El Ejercito Nacional difundio un video de la captura de alias Jhon Efer, sorprendido durmiendo en pijama durante el operativo, como parte de los resultados de seguridad reportados por el gobierno De la Espriella.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/sorprendido-en-pijama-mientras-dormia-ejercito-enseno-video-de-como-fue-la-captura-de-alias-jhon-efer/202613/",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [
+        "alias Jhon Efer"
+      ],
+      "entidad": "Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3839,
+      "titulo": "Reforma tributaria elevaria el IVA a celulares y afectaria a hogares de bajos ingresos",
+      "categoria": "economia",
+      "fecha": "2026-12-06",
+      "descripcion": "La iniciativa del Ministerio de Hacienda, aprobada en primer debate dentro de la Ley de Rescate Fiscal, eliminaria las exclusiones vigentes de IVA para equipos celulares de hasta 22 y 50 unidades de valor tributario (UVT), lo que encareceria estos dispositivos y afectaria principalmente a estudiantes y hogares de menores ingresos, segun analisis citados.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/06/los-celulares-saldrian-mas-caros-con-el-iva-que-cobraria-el-gobierno-dicen-por-que-los-estudiantes-y-hogares-de-menores-ingresos-se-verian-afectados/",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3838,
+      "titulo": "Gobierno defiende contrato con RTVC ante cuestionamientos",
+      "categoria": "transparencia",
+      "fecha": "2026-12-05",
+      "descripcion": "El Gobierno Nacional salio a defender un contrato suscrito con RTVC, argumentando entre otras razones que la entidad no cubrira agenda internacional debido a que el presidente decidio no salir del pais, en respuesta a cuestionamientos sobre el alcance y justificacion del contrato.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/gobierno-defiende-contrato-con-rtvc/",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / RTVC",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3837,
+      "titulo": "Contraloria alerta por $520.000 millones en contrato de Puntos Solidarios con Findeter",
+      "categoria": "contratos",
+      "fecha": "2026-12-06",
+      "descripcion": "La Contraloria General de la Republica encendio una alerta por la ejecucion de $520.000 millones de pesos del programa Puntos Solidarios, recursos publicos manejados mediante un contrato con Findeter destinados a construir infraestructura comunitaria para comercializacion de alimentos, acopio campesino y comedores comunitarios en varios municipios del pais.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/contraloria-prende-alarma-por-520000-millones-de-puntos-solidarios",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Contraloria General de la Republica / Findeter",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57"
+    },
+    {
+      "id": 3836,
+      "titulo": "De la Espriella ordena intensificar ofensiva militar en Risaralda tras ataque con drones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-06",
+      "descripcion": "Tras el ataque con explosivos lanzados desde un dron contra la Subestación de Policía de Santa Cecilia, en Pueblo Rico (Risaralda), que dejó cinco uniformados heridos, el presidente Abelardo de la Espriella ordenó el 5 de diciembre intensificar las operaciones militares y policiales en el occidente del departamento, con instrucción directa de someter o dar de baja a los responsables del ataque atribuido a estructuras del ELN.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/de-la-espriella-presidente-conflicto-atentado-risaralda-dron-explosivos-eln-LH44521309",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Ejercito Nacional / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3835,
+      "titulo": "Procuraduria revela hallazgos en procesos contractuales del gobierno Petro",
+      "categoria": "contratos",
+      "fecha": "2026-12-05",
+      "descripcion": "La Procuraduria General de la Nacion dio a conocer hallazgos encontrados en procesos contractuales adelantados durante el gobierno anterior (Petro), en el marco de sus funciones de vigilancia y control disciplinario sobre la contratacion publica.",
+      "evidencia": "Reportado por El País – Cali",
+      "fuentes": [
+        {
+          "nombre": "El País – Cali",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnRQM3dqWjhmZHdSTXlpLThMX3pTMGZVWTFTMjFJaFRpUFNTd0tUelQwdHlnMkl3aF9DMzJ6cjdMeFR4TnZ5WXJzcXhMQnRvWVMwbWxReVZyc2NjLWpaaDZJMWNhZ1c0clJQSG4yUUozLUItWFE4dE9pRUNha1dhNzZiQmlDZWstMVBTMXVSNWJCUlprZVpKWENja0dTd1pvbWN0eGFlLWhXV0RrMFRFeGdSc1lBTFBjMGJUOE9tdUV0dHZEdm5hOWNuNnFmV2Mtbmc?oc=5",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Procuraduria General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57"
+    },
+    {
+      "id": 3834,
+      "titulo": "Gobierno reporta balance de 100 dias: 59.839 capturas y 433 toneladas de droga incautadas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-06",
+      "descripcion": "El presidente Abelardo de la Espriella reporto en el balance de sus primeros 100 dias de gobierno un total de 59.839 capturas y cerca de 433 toneladas de droga incautadas a nivel nacional, como parte de la ofensiva contra el narcotrafico y grupos armados.",
+      "evidencia": "Reportado por Diario La Libertad",
+      "fuentes": [
+        {
+          "nombre": "Diario La Libertad",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGNTNGh0SG53NkVUZ3haMjV2V2g2VDl3eF85NjFhS181UnJaWVlCUnQ5d1N6WU9FcnAwVktNNlNKNTcwUGhrSzJZN19RVzJtR1o3b1dBUWFaSEl5aDJwM1VDZDI3WTBRM213V0hfMTBwQlJIeDhkamJobk5sSVVtd2RBLVA2YjViWWlsTGhfTDlEX2M3cW1xWGlKM0Joekp6OURETG16Ulh3R3lNdm5XV3FrQU5FTkVhOFNiQmlZeFZTYkIwSTRzRFFIZ0JzNG1KU20zTUJ6SlQ1QmgwTGc?oc=5",
+          "fecha": "2026-12-06"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Policia Nacional / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-06 23:57",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3833,
       "titulo": "Oficina de senadora Isabel Cristina Zuleta tramitó visita carcelaria a pareja de 'Pichi' bajo figura de 'entrevista humanitaria'",
       "categoria": "abuso-poder",
@@ -89412,7 +89638,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-06",
-    "total_casos": 3744,
+    "total_casos": 3754,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
