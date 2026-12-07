@@ -6,7 +6,95 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:05:47 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:03:03 -0000</lastBuildDate>
+    <item>
+      <title>Anything, startup de vibe coding, cierra su constructor de apps con IA un año despues de valer US$100 millones</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <guid isPermaLink="false">lalupa-lectura-1112</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La startup Anything, que permitia crear aplicaciones con IA mediante lenguaje natural, cerro su producto apenas un año despues de alcanzar una valoracion de US$100 millones, y ahora recomienda a sus clientes migrar a su rival Replit. El caso ilustra lo rapido que puede colapsar una startup de IA generativa pese a una valoracion alta reciente. Por que leerlo: Es una leccion rapida sobre que tan fragil puede ser una valoracion alta en el boom actual de startups de IA generativa. (TechCrunch, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Los 'malos olores' de diseno en interfaces con modelos de lenguaje y como evitarlos</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">lalupa-lectura-1113</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Una guia muy discutida en Hacker News (mas de 800 puntos) recopila patrones de diseno defectuosos comunes en productos construidos sobre modelos de lenguaje, como ocultar errores detras de respuestas genericas o no dar control real al usuario sobre el contexto de la conversacion. El documento propone alternativas concretas para cada problema identificado. Por que leerlo: Checklist practico para quien construye productos con IA y quiere evitar errores de diseno ya mapeados por la comunidad. (Hacker News, 6 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Wall Street operará 23 horas al día: qué significa para los inversionistas latinoamericanos</title>
+      <link>https://www.bloomberglinea.com/mercados/wall-street-operara-23-horas-al-dia-como-impactara-a-los-inversionistas-de-america-latina/</link>
+      <guid isPermaLink="false">lalupa-lectura-1114</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La ampliación del horario de negociación en las bolsas estadounidenses a casi 24 horas abre nuevas ventanas para operar activos desde América Latina, buscando captar mayor flujo de capital internacional fuera del horario tradicional de Nueva York. Persisten retos de liquidez y regulación para los inversionistas de la región. Por que leerlo: Te permite anticipar cómo aprovechar nuevas oportunidades de trading con el cambio en los horarios bursátiles de EE.UU. (Bloomberg Linea, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>La IA que redacta informes policiales no ahorra tiempo y puede introducir errores graves</title>
+      <link>https://phys.org/news/2026-12-ai-police-doesnt-errors.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1115</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un reporte de ABC News de Australia muestra que una herramienta de IA para redactar informes policiales inventó que una persona había hecho amenazas de muerte contra una mujer, algo que ella negó explícitamente en el video de la cámara corporal. El error solo se detectó porque un oficial probó la herramienta revisando un caso anterior, y varios estudios muestran que estas herramientas no reducen el tiempo de trabajo como se prometía. Por que leerlo: Muestra con un caso real por que revisar la salida de una IA no basta para evitar errores graves al automatizar tareas criticas. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>La cancelacion de Steam Next Fest deja a desarrolladores independientes al borde de la quiebra</title>
+      <link>https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/</link>
+      <guid isPermaLink="false">lalupa-lectura-1116</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Steam cancelo su proxima edicion de Next Fest, una vitrina clave para que estudios indie de videojuegos consigan listas de deseados y atencion antes de lanzar. Varios desarrolladores afirman que esperar cuatro meses mas no es viable porque estan al borde de la insolvencia, lo que expone su dependencia total de la agenda de una sola plataforma. Por que leerlo: Es un recordatorio concreto de los riesgos de construir un negocio dependiente por completo de las decisiones de una plataforma externa. (Ars Technica, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>La NSA evalua restringir el uso de IA en investigacion criptografica</title>
+      <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
+      <guid isPermaLink="false">lalupa-lectura-1117</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>La Agencia de Seguridad Nacional de EE.UU. estudia imponer restricciones al uso de inteligencia artificial en trabajos de criptografia, segun un reporte de Reuters. La discusion surge en medio de la creciente capacidad de los modelos de IA para analizar y potencialmente vulnerar sistemas criptograficos existentes. Por que leerlo: Entender hacia donde se mueve la regulacion de IA y seguridad informatica antes de que afecte las herramientas que ya usas. (Hacker News, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Doce anos despues, Mt. Gox sigue sin terminar de pagar a sus acreedores</title>
+      <link>https://blog.everstrike.io/mt-gox-repayment-timeline/</link>
+      <guid isPermaLink="false">lalupa-lectura-1118</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Mas de una decada despues de su colapso en 2014, el exchange de bitcoin Mt. Gox todavia no completa el reembolso a los acreedores afectados, segun un repaso detallado de la cronologia del proceso de liquidacion. El caso ilustra cuanto puede extenderse una resolucion legal cuando hay miles de millones de dolares y multiples disputas de por medio. Por que leerlo: Una leccion sobre los riesgos de custodia en cripto y los tiempos reales de un proceso de liquidacion cuando algo sale mal. (Hacker News, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Dormir con luz encendida mantiene el corazon en modo de estres toda la noche</title>
+      <link>https://www.xataka.com/medicina-y-salud/dormir-luz-deja-corazon-modo-estres-durante-toda-noche-asi-cambia-su-estructura-fisica-anos</link>
+      <guid isPermaLink="false">lalupa-lectura-1119</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Investigaciones citadas muestran que dejar luces encendidas durante el sueno -television, farolas o luces piloto- impide que el sistema cardiovascular entre en su fase real de descanso, generando con los anos cambios estructurales en el corazon. El efecto va mas alla de la simple sensacion de haber dormido mal. Por que leerlo: Un dato de salud respaldado por evidencia que puede llevarte a corregir un habito nocturno simple y barato. (Xataka, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Galicia planea generar mas energia eolica con 86% menos aerogeneradores</title>
+      <link>https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores</link>
+      <guid isPermaLink="false">lalupa-lectura-1120</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>La Xunta de Galicia proyecta sustituir mas de mil molinos antiguos por turbinas modernas de mucha mayor potencia, logrando mas generacion electrica total con una fraccion de las maquinas instaladas hace cuarenta anos. El plan refleja el salto tecnologico en eficiencia de los aerogeneradores en las ultimas decadas. Por que leerlo: Muestra en cifras concretas como la mejora tecnologica en energia eolica multiplica la eficiencia sin multiplicar la infraestructura. (Xataka, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Amazon quiere triplicar el consumo electrico de Aragon con centros de datos, pero solo tiene asegurado el 18%</title>
+      <link>https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18</link>
+      <guid isPermaLink="false">lalupa-lectura-1121</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>El gobierno de Aragon aprobo tres nuevos campus de centros de datos de Amazon Web Services, consolidando la region como el principal hub de AWS en el sur de Europa. Sin embargo, Amazon apenas tiene garantizado el 17,6% de la conexion electrica que necesitaria para operar esos centros a plena capacidad. Por que leerlo: Un caso concreto del choque entre la demanda energetica de la IA y la capacidad real de las redes electricas. (Xataka, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Startup de salud en Colombia ofrece consultas médicas desde $12.000 con 50.000 suscriptores</title>
+      <link>https://www.valoraanalitik.com/nueva-alternativa-de-consultas-medicas-en-colombia-ofrece-tarifas-desde-12-000/</link>
+      <guid isPermaLink="false">lalupa-lectura-1122</guid>
+      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Un nuevo servicio de salud en Colombia combina suscripción mensual, consultas presenciales y telemedicina con tarifas desde $12.000 al mes. Ya acumula 50.000 suscriptores y opera en Bogotá y municipios cercanos. Por que leerlo: Muestra un modelo de negocio de suscripción aplicado a un sector regulado como la salud, que puede inspirar nuevas ideas de emprendimiento. (Valora Analitik, 3 min, interes 7/10)</description>
+    </item>
     <item>
       <title>Nueva teoria de EPFL predice el umbral que estabiliza el plasma en la fusion nuclear</title>
       <link>https://www.sciencedaily.com/releases/2026/12/261202080914.htm</link>
@@ -398,94 +486,6 @@
       <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
       <category>Tecnología</category>
       <description>CoEVFold es un nuevo conjunto de herramientas que analiza señales de coevolución genética para comprobar qué tan confiables son las predicciones de forma de proteínas que hacen sistemas como AlphaFold. El método ayuda a los investigadores a identificar qué partes de una predicción merecen confianza, algo que los modelos de IA no explican por sí solos. Por que leerlo: Muestra una forma práctica de auditar modelos de IA científicos, útil para quien construye o evalúa herramientas con IA. (Phys.org, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>IA ayuda a hallar 16 nuevos coronavirus en murciélagos congelados de un museo</title>
-      <link>https://phys.org/news/2026-12-ai-coronaviruses-museum-frozen.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1053</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Un equipo liderado por la Universidad de Cambridge usó inteligencia artificial para analizar especímenes de murciélagos de Angola y la República Democrática del Congo, hallando 16 variantes de coronavirus, varias en especies que no se sabía que los portaran. También detectaron tres secuencias de paramixovirus, familia viral que incluye patógenos letales para humanos. Por que leerlo: Es un ejemplo concreto de cómo la IA acelera la vigilancia de enfermedades con potencial pandémico a partir de colecciones ya existentes. (Phys.org, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Estudio con 1,1 millones de personas halla más de mil variantes genéticas ligadas a la personalidad</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261129061052.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1054</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Una investigación genética masiva identificó más de 1.000 variantes del ADN asociadas a rasgos de personalidad, reflejadas tanto en cómo se perciben las personas a sí mismas como en cómo las ven los demás. Sin embargo, estas variantes explican solo una fracción pequeña de las diferencias de personalidad, lo que confirma el peso decisivo de las experiencias de vida. Por que leerlo: Pone en perspectiva cuánto pesa realmente la genética frente al entorno a la hora de explicar quiénes somos. (ScienceDaily, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Hallan dos tumbas reales mayas intactas en la selva de Guatemala</title>
-      <link>https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/</link>
-      <guid isPermaLink="false">lalupa-lectura-1055</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Arqueólogos descubrieron dos tumbas reales mayas intactas en la selva guatemalteca, con ofrendas y restos bien conservados. El hallazgo podría resolver un debate de larga data sobre un período clave y poco entendido de la historia maya. Por que leerlo: Ofrece evidencia arqueológica fresca que puede reescribir la cronología de una de las civilizaciones más estudiadas de América. (Ars Technica, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Bancos de EE.UU. compartieron números de seguro social de solicitantes con Reddit y X</title>
-      <link>https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/</link>
-      <guid isPermaLink="false">lalupa-lectura-1056</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Investigadores hallaron que al menos un banco estadounidense incluía código de rastreo en sus formularios que enviaba el número de seguro social y datos personales de solicitantes de cuentas a Reddit, X y otras firmas de publicidad digital. El banco retiró el código tras ser confrontado, exponiendo fallas de seguridad en los procesos de apertura de cuentas en línea. Por que leerlo: Es una alerta concreta sobre cómo los pixeles de rastreo pueden filtrar datos sensibles en procesos financieros, relevante para cualquier producto fintech. (TechCrunch, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Aikido cuadruplica su valoración a US$4.000 millones, la mayor ciberseguridad de Europa</title>
-      <link>https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</link>
-      <guid isPermaLink="false">lalupa-lectura-1057</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La startup europea de ciberseguridad Aikido alcanzó una valoración de US$4.000 millones, cuatro veces más que en su ronda anterior, tras multiplicar sus ingresos un 400% en solo 10 meses hasta cerca de US$100 millones. El salto la convierte en la startup de seguridad informática más valiosa de Europa. Por que leerlo: Muestra cómo un crecimiento de ingresos extremo puede disparar la valoración de una startup en meses, una referencia útil para quien construye o invierte en negocios tecnológicos. (TechCrunch, 3 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Un modelo de IA de 748.000 millones de parámetros corre en una sola RTX 4090</title>
-      <link>https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</link>
-      <guid isPermaLink="false">lalupa-lectura-1058</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Investigadores de Axel Labs ejecutaron sin modificaciones el modelo DeepSeek-v4.1-Flash, de 748.000 millones de parámetros, en una única tarjeta gráfica de consumo RTX 4090, tarea que normalmente requeriría clústeres de servidores especializados. El logro sugiere que modelos de gran escala podrían volverse accesibles para desarrolladores individuales. Por que leerlo: Es una señal concreta de que la barrera de entrada para experimentar con modelos de IA gigantes se está reduciendo más rápido de lo esperado. (Hacker News, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Qué tan atrás están los modelos de IA de código abierto frente a los cerrados</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1059</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un análisis del investigador Sebastian Raschka compara el desempeño de los modelos de IA de pesos abiertos contra los modelos propietarios líderes usando benchmarks recientes. El estudio concluye que la brecha se ha estrechado notablemente en el último año, aunque persisten diferencias en tareas específicas. Por que leerlo: Ayuda a decidir con datos si conviene construir productos sobre un modelo abierto o pagar por uno propietario. (Hacker News, 7 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>El parque térmico de Colombia cuesta $1,8 billones mensuales para garantizar el suministro eléctrico</title>
-      <link>https://www.larepublica.co/economia/parque-termico-nacional-cuesta-1-8-billones-mensuales-para-garantizar-el-suministro-de-energia-4540257</link>
-      <guid isPermaLink="false">lalupa-lectura-1060</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Según Andeg, los costos de gas natural y combustibles líquidos para generación térmica en Colombia se han más que duplicado, mientras la CREG elevó nuevamente la meta de generación a 100 GWh diarios. El gasto mensual del parque térmico nacional ya asciende a $1,8 billones. Por que leerlo: Cifras concretas para entender el costo real de la seguridad energética colombiana y su presión sobre las tarifas. (La Republica, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Trii, fintech de inversiones colombiana, levanta US$9 millones en ronda Serie A</title>
-      <link>https://www.valoraanalitik.com/trii-consigue-us9-millones-en-nueva-ronda-y-prepara-su-expansion-en-colombia-y-america-latina/</link>
-      <guid isPermaLink="false">lalupa-lectura-1061</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La plataforma de inversiones Trii cerró una ronda Serie A por US$9 millones con nuevos inversionistas internacionales. Los recursos se destinarán a ampliar su operación en Colombia y otros mercados de América Latina donde ya opera. Por que leerlo: Muestra que el capital de riesgo sigue apostando por fintech latinoamericanas pese a la cautela global del mercado. (Valora Analitik, 3 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Un físico descubre que una suposición de 50 años sobre sensores químicos estaba equivocada</title>
-      <link>https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1062</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Mientras preparaba sus clases, el físico Farshid Jafarpour notó que una premisa que llevaba años enseñando sobre cómo los sensores miden concentraciones químicas era incorrecta. Verificó sus cálculos, los publicó semanas después, y sus resultados sugieren que los científicos han estado interpretando mal este tipo de mediciones durante décadas. Por que leerlo: Es un recordatorio de que incluso los fundamentos 'obvios' de la ciencia pueden estar mal y vale la pena cuestionarlos. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Al menos 30% de los municipios brasileños no tiene plan de contingencia ante desastres</title>
-      <link>https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1063</guid>
-      <pubDate>Fri, 04 Dec 2026 11:32:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Una nueva evaluación revela que un tercio de los municipios de Brasil carece de cualquier plan de contingencia ante inundaciones, sequías o tormentas, y que el 37% no cuenta con sistema propio de alerta temprana para estos eventos. El hallazgo expone brechas serias en la preparación ante desastres de un país con alta exposición climática. Por que leerlo: Da una medida concreta de cuán preparada está (o no) América Latina frente a desastres climáticos cada vez más frecuentes. (Phys.org, 3 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>

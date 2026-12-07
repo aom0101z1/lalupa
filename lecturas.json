@@ -23,9 +23,262 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-06"
+    "ultima_actualizacion": "2026-12-07"
   },
   "lecturas": [
+    {
+      "id": 1112,
+      "titulo": "Anything, startup de vibe coding, cierra su constructor de apps con IA un año despues de valer US$100 millones",
+      "resumen": "La startup Anything, que permitia crear aplicaciones con IA mediante lenguaje natural, cerro su producto apenas un año despues de alcanzar una valoracion de US$100 millones, y ahora recomienda a sus clientes migrar a su rival Replit. El caso ilustra lo rapido que puede colapsar una startup de IA generativa pese a una valoracion alta reciente.",
+      "por_que_leerlo": "Es una leccion rapida sobre que tan fragil puede ser una valoracion alta en el boom actual de startups de IA generativa.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "inteligencia artificial",
+        "vibe coding",
+        "valoracion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1113,
+      "titulo": "Los 'malos olores' de diseno en interfaces con modelos de lenguaje y como evitarlos",
+      "resumen": "Una guia muy discutida en Hacker News (mas de 800 puntos) recopila patrones de diseno defectuosos comunes en productos construidos sobre modelos de lenguaje, como ocultar errores detras de respuestas genericas o no dar control real al usuario sobre el contexto de la conversacion. El documento propone alternativas concretas para cada problema identificado.",
+      "por_que_leerlo": "Checklist practico para quien construye productos con IA y quiere evitar errores de diseno ya mapeados por la comunidad.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ia",
+        "diseno de producto",
+        "ux",
+        "llm"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1114,
+      "titulo": "Wall Street operará 23 horas al día: qué significa para los inversionistas latinoamericanos",
+      "resumen": "La ampliación del horario de negociación en las bolsas estadounidenses a casi 24 horas abre nuevas ventanas para operar activos desde América Latina, buscando captar mayor flujo de capital internacional fuera del horario tradicional de Nueva York. Persisten retos de liquidez y regulación para los inversionistas de la región.",
+      "por_que_leerlo": "Te permite anticipar cómo aprovechar nuevas oportunidades de trading con el cambio en los horarios bursátiles de EE.UU.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "bolsa",
+        "inversion",
+        "mercados",
+        "wall street"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/mercados/wall-street-operara-23-horas-al-dia-como-impactara-a-los-inversionistas-de-america-latina/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-05",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1115,
+      "titulo": "La IA que redacta informes policiales no ahorra tiempo y puede introducir errores graves",
+      "resumen": "Un reporte de ABC News de Australia muestra que una herramienta de IA para redactar informes policiales inventó que una persona había hecho amenazas de muerte contra una mujer, algo que ella negó explícitamente en el video de la cámara corporal. El error solo se detectó porque un oficial probó la herramienta revisando un caso anterior, y varios estudios muestran que estas herramientas no reducen el tiempo de trabajo como se prometía.",
+      "por_que_leerlo": "Muestra con un caso real por que revisar la salida de una IA no basta para evitar errores graves al automatizar tareas criticas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "seguridad",
+        "errores ia",
+        "automatizacion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1116,
+      "titulo": "La cancelacion de Steam Next Fest deja a desarrolladores independientes al borde de la quiebra",
+      "resumen": "Steam cancelo su proxima edicion de Next Fest, una vitrina clave para que estudios indie de videojuegos consigan listas de deseados y atencion antes de lanzar. Varios desarrolladores afirman que esperar cuatro meses mas no es viable porque estan al borde de la insolvencia, lo que expone su dependencia total de la agenda de una sola plataforma.",
+      "por_que_leerlo": "Es un recordatorio concreto de los riesgos de construir un negocio dependiente por completo de las decisiones de una plataforma externa.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "videojuegos",
+        "plataformas",
+        "riesgo de negocio"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1117,
+      "titulo": "La NSA evalua restringir el uso de IA en investigacion criptografica",
+      "resumen": "La Agencia de Seguridad Nacional de EE.UU. estudia imponer restricciones al uso de inteligencia artificial en trabajos de criptografia, segun un reporte de Reuters. La discusion surge en medio de la creciente capacidad de los modelos de IA para analizar y potencialmente vulnerar sistemas criptograficos existentes.",
+      "por_que_leerlo": "Entender hacia donde se mueve la regulacion de IA y seguridad informatica antes de que afecte las herramientas que ya usas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "criptografia",
+        "seguridad nacional",
+        "regulacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1118,
+      "titulo": "Doce anos despues, Mt. Gox sigue sin terminar de pagar a sus acreedores",
+      "resumen": "Mas de una decada despues de su colapso en 2014, el exchange de bitcoin Mt. Gox todavia no completa el reembolso a los acreedores afectados, segun un repaso detallado de la cronologia del proceso de liquidacion. El caso ilustra cuanto puede extenderse una resolucion legal cuando hay miles de millones de dolares y multiples disputas de por medio.",
+      "por_que_leerlo": "Una leccion sobre los riesgos de custodia en cripto y los tiempos reales de un proceso de liquidacion cuando algo sale mal.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "bitcoin",
+        "mt gox",
+        "criptomonedas",
+        "finanzas"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1119,
+      "titulo": "Dormir con luz encendida mantiene el corazon en modo de estres toda la noche",
+      "resumen": "Investigaciones citadas muestran que dejar luces encendidas durante el sueno -television, farolas o luces piloto- impide que el sistema cardiovascular entre en su fase real de descanso, generando con los anos cambios estructurales en el corazon. El efecto va mas alla de la simple sensacion de haber dormido mal.",
+      "por_que_leerlo": "Un dato de salud respaldado por evidencia que puede llevarte a corregir un habito nocturno simple y barato.",
+      "seccion": "ciencia",
+      "tags": [
+        "salud",
+        "sueno",
+        "corazon",
+        "medicina"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/medicina-y-salud/dormir-luz-deja-corazon-modo-estres-durante-toda-noche-asi-cambia-su-estructura-fisica-anos"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1120,
+      "titulo": "Galicia planea generar mas energia eolica con 86% menos aerogeneradores",
+      "resumen": "La Xunta de Galicia proyecta sustituir mas de mil molinos antiguos por turbinas modernas de mucha mayor potencia, logrando mas generacion electrica total con una fraccion de las maquinas instaladas hace cuarenta anos. El plan refleja el salto tecnologico en eficiencia de los aerogeneradores en las ultimas decadas.",
+      "por_que_leerlo": "Muestra en cifras concretas como la mejora tecnologica en energia eolica multiplica la eficiencia sin multiplicar la infraestructura.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energia eolica",
+        "renovables",
+        "ingenieria",
+        "espana"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1121,
+      "titulo": "Amazon quiere triplicar el consumo electrico de Aragon con centros de datos, pero solo tiene asegurado el 18%",
+      "resumen": "El gobierno de Aragon aprobo tres nuevos campus de centros de datos de Amazon Web Services, consolidando la region como el principal hub de AWS en el sur de Europa. Sin embargo, Amazon apenas tiene garantizado el 17,6% de la conexion electrica que necesitaria para operar esos centros a plena capacidad.",
+      "por_que_leerlo": "Un caso concreto del choque entre la demanda energetica de la IA y la capacidad real de las redes electricas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "centros de datos",
+        "energia",
+        "amazon",
+        "infraestructura"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1122,
+      "titulo": "Startup de salud en Colombia ofrece consultas médicas desde $12.000 con 50.000 suscriptores",
+      "resumen": "Un nuevo servicio de salud en Colombia combina suscripción mensual, consultas presenciales y telemedicina con tarifas desde $12.000 al mes. Ya acumula 50.000 suscriptores y opera en Bogotá y municipios cercanos.",
+      "por_que_leerlo": "Muestra un modelo de negocio de suscripción aplicado a un sector regulado como la salud, que puede inspirar nuevas ideas de emprendimiento.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "salud",
+        "suscripcion",
+        "colombia",
+        "modelo de negocio"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/nueva-alternativa-de-consultas-medicas-en-colombia-ofrece-tarifas-desde-12-000/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-06",
+      "added_date": "2026-12-07 04:03",
+      "auto_generated": true
+    },
     {
       "id": 1100,
       "titulo": "Nueva teoria de EPFL predice el umbral que estabiliza el plasma en la fusion nuclear",
