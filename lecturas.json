@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-08"
+    "ultima_actualizacion": "2026-12-09"
   },
   "lecturas": [
+    {
+      "id": 1147,
+      "titulo": "Una sola ecuacion termodinamica conecta fluidos, gravedad newtoniana y la mecanica cuantica",
+      "resumen": "Investigadores hungaros demostraron que las ecuaciones de los fluidos comunes, las nubes de gas autogravitantes y la ecuacion de Schrodinger de la mecanica cuantica pueden derivarse de un mismo marco basado en la segunda ley de la termodinamica. El hallazgo, publicado en Physics of Fluids, unifica teorias que hasta ahora se consideraban independientes.",
+      "por_que_leerlo": "Muestra como un principio fisico basico podria tender un puente inesperado entre la fisica clasica y la cuantica.",
+      "seccion": "ciencia",
+      "tags": [
+        "termodinamica",
+        "fisica cuantica",
+        "gravedad",
+        "fluidos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1148,
+      "titulo": "Astronomos resuelven un misterio solar de 50 anos sobre el calentamiento de la corona",
+      "resumen": "Cientificos descubrieron que ondas de sonido ocultas ayudan a explicar por que la atmosfera exterior del Sol se calienta mas lejos de su superficie. Estas ondas actuarian junto con ondas magneticas como un cohete de dos etapas, calentando y lanzando el viento solar al espacio a velocidades extraordinarias.",
+      "por_que_leerlo": "Explica por fin un enigma solar de medio siglo que afecta la comprension del viento solar y el clima espacial.",
+      "seccion": "ciencia",
+      "tags": [
+        "sol",
+        "fisica solar",
+        "viento solar",
+        "astrofisica"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1149,
+      "titulo": "Mecka, startup de datos para robots con IA, levanta US$126 millones a solo dos meses de su ronda anterior",
+      "resumen": "Mecka vende datos a laboratorios de inteligencia artificial para entrenar modelos que controlan robots, y acaba de cerrar una ronda de US$126 millones que la valora en US$1.400 millones, apenas dos meses después de su levantamiento previo.",
+      "por_que_leerlo": "Es un ejemplo concreto de la velocidad de inversión que está recibiendo la IA aplicada a robótica, útil para entender hacia dónde va el capital de riesgo.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "robotica",
+        "inteligencia artificial",
+        "financiamiento"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1150,
+      "titulo": "COMAC de China suma más de 200 pedidos y reta el duopolio de Airbus y Boeing",
+      "resumen": "Airbus y Boeing concentran cerca del 80% de la flota comercial mundial en servicio, con un dominio aún mayor en aviones de pasillo único como el A320 y el 737. El fabricante chino COMAC acaba de sumar más de 200 pedidos nuevos, consolidando años de esfuerzo estatal por romper ese duopolio.",
+      "por_que_leerlo": "Entender cómo un nuevo jugador estatal chino busca romper un duopolio de décadas da pistas sobre cómo cambian las dinámicas competitivas en industrias de alta barrera de entrada.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "aviacion",
+        "china",
+        "competencia",
+        "industria"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/movilidad/china-lleva-anos-intentando-plantar-cara-a-airbus-boeing-comac-acaba-sumar-200-pedidos"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1151,
+      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+      "resumen": "Hace 66 millones de años, el impacto de un asteroide de diez kilómetros en Yucatán bloqueó la fotosíntesis global y eliminó al 75% de las especies terrestres y marinas en cuestión de semanas. Un nuevo análisis sitúa el ritmo actual de destrucción de la biosfera causado por la humanidad como el segundo más rápido jamás registrado, solo detrás de ese evento.",
+      "por_que_leerlo": "Pone en perspectiva con datos duros qué tan acelerado es el impacto humano sobre los ecosistemas comparado con la mayor catástrofe natural conocida.",
+      "seccion": "ciencia",
+      "tags": [
+        "extincion",
+        "biodiversidad",
+        "cambio climatico",
+        "evidencia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1152,
+      "titulo": "Hace 42.000 años, navegantes cruzaron 133 km de mar abierto llevando marsupiales vivos",
+      "resumen": "Más de 900 fragmentos de hueso hallados en una isla remota de Indonesia muestran que grupos humanos transportaron marsupiales salvajes en embarcaciones a través de 133 kilómetros de mar abierto hace 42.000 años. El hallazgo adelanta miles de años la fecha en que se creía que los humanos comenzaron a trasladar animales por mar, práctica que hasta ahora se asociaba a sociedades agrícolas del Neolítico.",
+      "por_que_leerlo": "Reescribe lo que se sabía sobre las capacidades náuticas y la planificación logística de los humanos prehistóricos, con evidencia física concreta.",
+      "seccion": "ciencia",
+      "tags": [
+        "arqueologia",
+        "evolucion humana",
+        "navegacion",
+        "indonesia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/ecologia-y-naturaleza/hace-42-000-anos-unos-navegantes-cruzaron-133-kilometros-mar-abierto-cargados-marsupiales-salvajes-tenian-buen-motivo"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1153,
+      "titulo": "Datos de deforestación exigidos por la UE abren acceso a crédito para cafeteros en Honduras",
+      "resumen": "Para exportar café libre de deforestación a la Unión Europea, pequeños productores hondureños comenzaron a generar datos de trazabilidad de sus fincas que antes no existían. Ese mismo registro se está usando ahora como respaldo crediticio ante los bancos, algo que antes era imposible por falta de historial formal.",
+      "por_que_leerlo": "Muestra cómo una exigencia regulatoria se convirtió en una herramienta financiera inesperada para pequeños productores de América Latina.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "agricultura",
+        "credito",
+        "trazabilidad",
+        "cafe"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/2026/12/09/los-datos-que-exige-europa-para-frenar-la-deforestacion-abren-credito-a-pequenos-cafetaleros-en-honduras/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1154,
+      "titulo": "Una mision nuclear con Starship podria traer muestras de Encelado en menos de 20 anos",
+      "resumen": "Un equipo liderado por Steven Oleson, del Glenn Research Center de la NASA, propuso la mision SERENE para traer muestras de Encelado usando propulsion electrica nuclear, respondiendo al llamado de la encuesta decenal de retornar muestras de esta luna de Saturno. El concepto usa tecnologia avanzada para acortar drasticamente los tiempos de una mision que normalmente tomaria decadas.",
+      "por_que_leerlo": "Presenta un plan concreto de ingenieria espacial para resolver en dos decadas lo que antes pareceria imposible.",
+      "seccion": "ciencia",
+      "tags": [
+        "encelado",
+        "nasa",
+        "propulsion nuclear",
+        "starship"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-nuclear-powered-starship-mission-pieces.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1155,
+      "titulo": "Google lanza Nano Banana 3, su nuevo modelo de IA para edición de imágenes por capas",
+      "resumen": "El nuevo modelo de Google, disponible ya en todo el ecosistema Gemini, soporta transparencia y capas al estilo de un editor profesional, diferencia mejor los objetos de una imagen y permite ediciones sostenidas en múltiples turnos de conversación.",
+      "por_que_leerlo": "Si construyes herramientas con IA que generan o editan imágenes, esta es la referencia técnica más nueva disponible para integrar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ia generativa",
+        "edicion de imagenes",
+        "google",
+        "herramientas"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1156,
+      "titulo": "Anthropic prohíbe usar Claude para investigar vulnerabilidades en algoritmos de cifrado ampliamente usados",
+      "resumen": "Anthropic introdujo barreras técnicas en Claude para impedir que los usuarios lo utilicen para buscar formas de romper algoritmos de cifrado estándar en la industria.",
+      "por_que_leerlo": "Muestra cómo las empresas de IA están poniendo límites concretos al uso de sus modelos en temas de seguridad informática sensibles.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ia",
+        "seguridad",
+        "cifrado",
+        "anthropic"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 2,
+      "interes_score": 7,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1157,
+      "titulo": "EE.UU. acusa a tres hombres de desviar GPUs de Nvidia para venderlas ilegalmente a Megaspeed",
+      "resumen": "Las autoridades estadounidenses presentaron cargos por violar la Ley de Reforma de Control de Exportaciones, conspiración para contrabandear bienes y conspiración para defraudar al gobierno de EE.UU. mediante el desvío de chips de Nvidia.",
+      "por_que_leerlo": "Es un caso concreto de cómo se está aplicando en la práctica el control de exportación de chips de IA, un tema clave para el futuro del hardware de inteligencia artificial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "nvidia",
+        "exportacion de chips",
+        "semiconductores",
+        "seguridad nacional"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1158,
+      "titulo": "TeamViewer pide actualizar de inmediato tras falla que permite tomar control remoto de los equipos",
+      "resumen": "El fabricante del software de acceso remoto implementó cambios del lado del servidor para mitigar la falla, pero insiste en que los usuarios actualicen su software para evitar que hackers tomen control de sus dispositivos.",
+      "por_que_leerlo": "Si usas TeamViewer para soporte remoto en tu negocio, esta es una acción inmediata y concreta que deberías tomar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "vulnerabilidad",
+        "software",
+        "actualizacion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 2,
+      "interes_score": 7,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-09 07:32",
+      "auto_generated": true
+    },
     {
       "id": 1135,
       "titulo": "Matematico Alpoge afirma haber demostrado la conjetura ABC y otras conjeturas abiertas",
