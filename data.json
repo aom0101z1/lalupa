@@ -221,6 +221,409 @@
   ],
   "casos": [
     {
+      "id": 3911,
+      "titulo": "Policía incauta 256 kilogramos de pólvora en zona rural de Líbano, Tolima",
+      "categoria": "seguridad",
+      "fecha": "2026-12-09",
+      "descripcion": "La Policía Nacional incautó cerca de 256 kilogramos de pólvora en una zona rural del municipio de Líbano, Tolima, material que según las autoridades estaba avaluado en aproximadamente 50 millones de pesos, en el marco de los controles de seguridad del nuevo gobierno.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/incautan-cerca-de-256-kilogramos-de-polvora-en-zona-rural-de-libano-tolima-3608154",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3910,
+      "titulo": "Gobierno reporta balance de entrega de medicamentos y financiación en plan de choque para la salud",
+      "categoria": "economia",
+      "fecha": "2026-12-09",
+      "descripcion": "El Gobierno Nacional presentó un balance sobre su plan de choque para el sector salud, detallando la entrega de medicamentos, las dificultades financieras de las instituciones prestadoras de servicios de salud (IPS) y los recursos destinados a garantizar la continuidad de tratamientos a los pacientes en el país.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/gobierno-colombiano-reporta-entrega-de-medicamentos-y-financiacion-del-sistema-de-salud/",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Ministerio de Salud",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3909,
+      "titulo": "De la Espriella anuncia que el SOAT de motos no subirá con la reforma tributaria",
+      "categoria": "economia",
+      "fecha": "2026-12-09",
+      "descripcion": "El presidente Abelardo De la Espriella anunció una medida dentro de la reforma tributaria para evitar que el precio del SOAT de las motocicletas en Colombia se incremente, pese a que inicialmente se preveía un alza significativa por los cambios fiscales en discusión en el Congreso.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/soat-de-las-motos-en-colombia-ya-no-saldra-mas-caro-de-la-espriella-anuncia-medida-con-la-reforma-tributaria/",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3908,
+      "titulo": "Colombia y Bélgica exploran cooperación en defensa y comercio exterior",
+      "categoria": "internacional",
+      "fecha": "2026-12-09",
+      "descripcion": "El ministro de Relaciones Exteriores de Colombia, Omar Bula Escobar, sostuvo un encuentro bilateral con el ministro de Defensa y encargado de Comercio Exterior de Bélgica, Theo Francken, para identificar oportunidades de cooperación en defensa y comercio exterior entre ambos países.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/colombia-y-belgica-exploran-cooperacion-en-defensa-y-comercio-exterior",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Omar Bula Escobar",
+        "Theo Francken"
+      ],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3907,
+      "titulo": "Mindefensa y cúpula militar coordinan ofensiva antidrogas en Washington",
+      "categoria": "internacional",
+      "fecha": "2026-12-09",
+      "descripcion": "El ministro de Defensa, general (r) Jorge Mora, junto al comandante general de las Fuerzas Militares, general Erik Rodríguez, y el director de la Policía, general Jesús Alejandro Barrera, realizaron su primera visita oficial conjunta a Washington para coordinar con Estados Unidos acciones contra el narcotráfico y el crimen transnacional.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/cupula-militar-y-mindefensa-articulan-en-washington-ofensiva-antidrogas",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Jorge Mora",
+        "Erik Rodriguez",
+        "Jesus Alejandro Barrera"
+      ],
+      "entidad": "Ministerio de Defensa",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3906,
+      "titulo": "Aseguradoras han pagado $2,5 billones a afectados por el terremoto",
+      "categoria": "dineros",
+      "fecha": "2026-12-09",
+      "descripcion": "La industria aseguradora ha desembolsado $2,5 billones a afectados por el terremoto del 10 de agosto en los primeros cuatro meses tras el sismo. Entre el 25 de noviembre y el 3 de diciembre se pagaron $479.000 millones adicionales, un incremento de 23,6% frente al reporte anterior.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/finanzas/aseguradoras-pagaron-2-5-billones-a-afectados-por-terremoto-en-cuatro-meses-4543297",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fasecolda / Aseguradoras",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "positivo"
+    },
+    {
+      "id": 3905,
+      "titulo": "De la Espriella anuncia retiro de esquemas de seguridad de la UNP y cancela el de León Valencia",
+      "categoria": "transparencia",
+      "fecha": "2026-12-09",
+      "descripcion": "El presidente Abelardo de la Espriella anunció que removerá varios esquemas de seguridad de la Unidad Nacional de Protección (UNP) por considerarlos 'para satisfacer vanidades'. Confirmó la cancelación del esquema del analista León Valencia, tras un señalamiento del político José Miguel Santamaría sobre los costos de dicho esquema.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/de-la-espriella-retirar-esquemas-seguridad-caso-leon-valencia-JH44613280",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Leon Valencia",
+        "Jose Miguel Santamaria"
+      ],
+      "entidad": "Presidencia de la Republica / Unidad Nacional de Proteccion (UNP)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3904,
+      "titulo": "Interpol emite circular roja contra la exfiscal Angélica Monsalve",
+      "categoria": "sanciones",
+      "fecha": "2026-12-09",
+      "descripcion": "La Interpol emitió una circular roja (orden de búsqueda y captura internacional) contra la exfiscal Angélica Monsalve, en el marco de procesos judiciales en su contra. El hecho fue revelado por la Fiscalía General de la Nación.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/esta-es-la-circular-roja-de-interpol-contra-la-exfiscal-angelica-monsalve/202650/",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Angelica Monsalve"
+      ],
+      "entidad": "Fiscalia General de la Nacion / Interpol",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00"
+    },
+    {
+      "id": 3903,
+      "titulo": "Investigan explosión en Pasto durante visita del presidente De la Espriella",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-09",
+      "descripcion": "Autoridades investigan una explosión ocurrida en Pasto, Nariño, coincidiendo con una visita oficial del presidente Abelardo de la Espriella a la ciudad. Aún no se reportan detalles sobre víctimas ni responsables.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/investigan-explosion-en-pasto-narino-en-medio-de-visita-del-presidente-abelardo-de-la-espriella/202657/",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3902,
+      "titulo": "Procuraduría ordena revisión de títulos académicos de todos los funcionarios públicos",
+      "categoria": "transparencia",
+      "fecha": "2026-12-09",
+      "descripcion": "La Procuraduría General de la Nación expidió la Directiva 022, con carácter preventivo, que ordena a todas las entidades públicas revisar los títulos académicos de sus funcionarios. Las entidades tendrán 30 días para presentar un plan de acción, en respuesta a los casos de diplomas falsos detectados en el gobierno anterior.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/procuraduria-pide-revisar-los-titulos-de-todos-los-funcionarios/",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Procuraduria General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3901,
+      "titulo": "Fuerza Aérea bombardea objetivo narcoterrorista de alto valor en Valdivia, Antioquia",
+      "categoria": "seguridad",
+      "fecha": "2026-12-09",
+      "descripcion": "El presidente Abelardo de la Espriella anunció que autorizó un bombardeo de la Fuerza Aérea Colombiana contra un objetivo calificado como 'narcoterrorista de alto valor' en el municipio de Valdivia, Antioquia, en el marco de la ofensiva militar del Gobierno contra grupos armados.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/abelardo-de-la-espriella-anuncia-bombardeo-en-antioquia-MG44608455",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Fuerza Aerea Colombiana",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3900,
+      "titulo": "Fiscalía imputará a cinco personas de la campaña de Iván Cepeda por presunto engaño al CNE en consulta del Pacto Histórico",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-09",
+      "descripcion": "La Fiscalía General de la Nación anunció que imputará cargos a cinco personas vinculadas a la campaña de Iván Cepeda en la consulta del Pacto Histórico, entre ellas gerente y contadora, por presunto engaño al Consejo Nacional Electoral en el reporte de gastos e ingresos de la campaña.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/fiscalia-gerente-contadora-ivan-cepeda-consulta-pacto-historico-EE44627672",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Ivan Cepeda"
+      ],
+      "entidad": "Fiscalia General de la Nacion / Consejo Nacional Electoral",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00"
+    },
+    {
+      "id": 3899,
+      "titulo": "Gobierno sube 12,1% el valor que gira a las EPS por afiliado (UPC) para 2027",
+      "categoria": "economia",
+      "fecha": "2026-12-09",
+      "descripcion": "El Ministerio de Salud, liderado por la ministra Ana Maria Vesga, publico un proyecto de resolucion que aumenta 12,1% la Unidad de Pago por Capitacion (UPC) que el Estado reconoce a las EPS por cada afiliado en 2027, en medio del diagnostico de crisis del sistema de salud heredado del gobierno Petro.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/gobierno-subira-upc-dinero-eps-que-significa-para-sistema-de-salud-HH44610142",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Ana Maria Vesga"
+      ],
+      "entidad": "Ministerio de Salud",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3898,
+      "titulo": "Veedor de la Procuraduria Jaime Luis Lacouture renuncia tras escandalo de su escolta con dinero y propaganda electoral",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-09",
+      "descripcion": "Jaime Luis Lacouture, cuyo escolta fue capturado en marzo transportando dinero en efectivo y propaganda electoral durante las elecciones al Congreso, renuncio el 9 de diciembre como veedor de la Procuraduria. La renuncia fue dirigida al procurador Gregorio Eljach.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/jaime-luis-lacouture-renuncia-veedor-procuraduria-caso-escolta-FH44611444",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Jaime Luis Lacouture",
+        "Gregorio Eljach"
+      ],
+      "entidad": "Procuraduria General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00"
+    },
+    {
+      "id": 3897,
+      "titulo": "Gobierno y transportadores acuerdan revisar formula del diesel y aplazan alza",
+      "categoria": "economia",
+      "fecha": "2026-12-09",
+      "descripcion": "Tras la polemica por el desmonte del subsidio al diesel, el Gobierno Nacional y gremios transportadores acordaron el 9 de diciembre instalar mesas tecnicas para revisar la formula de precio del ACPM y las cuentas del Fondo de Estabilizacion de Precios de los Combustibles (FEPC), aplazando el alza.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/precio-diesel-colombia-gobierno-transportadores-formula-alza-acpm-OE44627797",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Gremios de transportadores",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3896,
+      "titulo": "Comerciantes de Cali reconstruyen negocios con recursos propios tras el terremoto",
+      "categoria": "damnificados",
+      "fecha": "2026-12-09",
+      "descripcion": "Comerciantes afectados por el terremoto de agosto en Cali estan reconstruyendo sus negocios con recursos propios, ante la falta de ayudas efectivas por parte de las autoridades, segun reporte de Blu Radio.",
+      "evidencia": "Reportado por Blu Radio",
+      "fuentes": [
+        {
+          "nombre": "Blu Radio",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREh6Slh6YnpITzlCMlFyd2NVd0UwRUxhMENaY29ZbEdqR3o0UDFTWEpFczdtNWVES05manoxSXpYbnBrRnFWQll5LWR5VERHVGd5azNtSW1hT1p1R1JtLXZvbTdmcDIxcVpTVmNrMVg2dnlqVllFZ2w1UlpmRFVIdWxET3ptVmpEcmU2OGlLc0J5ZGhabnoyZ1M2WWtReXE3WXpOdlBYS3RoaFZfNXZYcFhUZG1Xd2FZaFE1emptY1lMMmVWZ1BHREVDc1hHaDJiRVdOT3ZvVGl3eXpJOFHSAesBQVVfeXFMTWdOLU9JV2xLY0pMeXZmSFlIOGlmRV84RDd6X05FUFQzZE5Db2U0UjF1dUZuQmVpWXRUeFJibU85TkRCUHQzWURmamNVOTJheTlOTjdvOWgwS0VtdUtMYjVhN1BDMnJyQ0hLM3RUQXBYdUJWUXA1ajlpdUEwNk92dVR2UkF5QWNpUnNVMjlQeUFZNmthbnZHQU9BXzFCMm1UaW9sNnlTa2ZiZVNrT2tGNnd5dHo1TmtWaFlyS2FHcVUyVGhEcGxmQXRQZkh4RW5nMlpEMmVJSXNNOUFQQXdNdDF2cEVsMW9VbUpWUQ?oc=5",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Comerciantes de Cali",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "negativo"
+    },
+    {
+      "id": 3895,
+      "titulo": "Gobierno desmonta plan de eliminar subsidios a Soat y diesel en reforma tributaria",
+      "categoria": "economia",
+      "fecha": "2026-12-09",
+      "descripcion": "El presidente Abelardo de la Espriella anuncio que su gobierno no eliminara los subsidios al diesel ni al Soat dentro de la Ley de Rescate Economico, saliendole al paso a amenazas de paro. Segun analisis, esto incrementaria el hueco fiscal en $14,5 billones para 2029 en adelante.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/tributaria-gobierno-desmonta-eliminacion-de-subsidios-a-soat-y-diesel/",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-09 20:00",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3894,
       "titulo": "Cancillería abre investigación disciplinaria contra exfuncionario de embajada en EE.UU. por uso indebido de bienes",
       "categoria": "diplomaticos",
@@ -90816,7 +91219,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-09",
-    "total_casos": 3805,
+    "total_casos": 3822,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
