@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-09"
+    "ultima_actualizacion": "2026-12-10"
   },
   "lecturas": [
+    {
+      "id": 1159,
+      "titulo": "Una IA ayuda a resolver parcialmente el problema del milenio de Yang-Mills",
+      "resumen": "Investigadores lograron avances significativos en el problema de Yang-Mills, uno de los siete problemas del milenio de las matematicas, con ayuda de inteligencia artificial que acelera la verificacion de demostraciones complejas. El hallazgo revive un area de la fisica matematica que llevaba anos estancada y obliga a los investigadores a cambiar su forma de trabajar.",
+      "por_que_leerlo": "Muestra como la IA ya empieza a acelerar las fronteras mas duras de las matematicas puras, no solo tareas rutinarias.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "matematicas",
+        "fisica teorica",
+        "yang-mills"
+      ],
+      "fuente": {
+        "nombre": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 9,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1160,
+      "titulo": "Chandra confirma el par de agujeros negros supermasivos mas cercano jamas visto",
+      "resumen": "El observatorio de rayos X Chandra de la NASA detecto dos agujeros negros supermasivos separados por apenas 570 anos luz, la menor distancia registrada entre un par confirmado en el universo temprano. El hallazgo corresponde a una epoca en que el universo tenia unos 2.000 millones de anos y ofrece pistas directas sobre como se fusionan las galaxias.",
+      "por_que_leerlo": "Es evidencia directa y medible de como chocan las galaxias mas antiguas del universo.",
+      "seccion": "ciencia",
+      "tags": [
+        "astronomia",
+        "agujeros negros",
+        "nasa",
+        "chandra"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1161,
+      "titulo": "Cientificos hallan el 'interruptor de apagado' natural de la inflamacion en el cuerpo",
+      "resumen": "Investigadores del University College London descubrieron que unas moleculas derivadas de grasas, llamadas epoxi-oxilipinas, actuan como freno natural del sistema inmune y evitan la acumulacion excesiva de celulas inflamatorias. El hallazgo abre la puerta a tratamientos mas seguros para artritis, enfermedades cardiacas y otras condiciones cronicas.",
+      "por_que_leerlo": "Explica un mecanismo biologico concreto que podria traducirse en mejores tratamientos para enfermedades cronicas muy comunes.",
+      "seccion": "ciencia",
+      "tags": [
+        "medicina",
+        "inflamacion",
+        "biologia",
+        "salud"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-08",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1162,
+      "titulo": "El 'efecto Jevons' de la IA empieza a mostrar grietas, segun nuevo estudio",
+      "resumen": "Datos de Citadel Securities y la plataforma de gastos corporativos Ramp sugieren que la paradoja de Jevons -la idea de que abaratar el computo dispara aun mas su consumo- esta perdiendo fuerza como justificacion del boom de infraestructura de IA. El hallazgo pone en duda uno de los supuestos clave detras de las inversiones multimillonarias en centros de datos.",
+      "por_que_leerlo": "Ayuda a entender si la narrativa que justifica el gasto masivo en infraestructura de IA sigue siendo solida o empieza a resquebrajarse.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "ia",
+        "economia",
+        "inversion",
+        "infraestructura"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1163,
+      "titulo": "Exa, buscador para agentes de IA, levanta US$500 millones y triplica su valoracion a US$7.000 millones en 7 meses",
+      "resumen": "Tras captar US$750 millones en siete meses, Exa busca convertirse en el motor de busqueda de referencia para agentes de inteligencia artificial, con la ambicion declarada de 'organizar toda la informacion del mundo', similar a la mision original de Google.",
+      "por_que_leerlo": "Muestra la velocidad vertiginosa con que se inflan las valoraciones en startups de infraestructura para IA agentica.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "ia",
+        "financiamiento",
+        "busqueda"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1164,
+      "titulo": "La CIA crea una unidad secreta para apoyar a Anthropic, OpenAI, Google y Meta frente a China",
+      "resumen": "La CIA establecio una unidad dedicada a compartir inteligencia con los grandes laboratorios de IA estadounidenses, rompiendo la regla no escrita de que el espionaje exterior solo sirve a fines gubernamentales. La medida refleja que Washington ya trata a estas empresas como activos de seguridad nacional, al mismo nivel que la industria armamentistica.",
+      "por_que_leerlo": "Revela como la geopolitica empieza a moldear directamente la carrera de la inteligencia artificial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "geopolitica",
+        "seguridad nacional",
+        "china"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1165,
+      "titulo": "Un apagon electrico evitado en Europa reabre el debate entre nucleares y renovables",
+      "resumen": "A comienzos de diciembre, un desajuste entre la demanda electrica prevista y la caida de generacion renovable por niebla desato panico en los mercados electricos de Francia, Alemania y buena parte del continente. El episodio pone en evidencia posturas opuestas: Francia confia en su parque nuclear y Alemania en sus renovables, y ninguno resulto totalmente a prueba de fallos.",
+      "por_que_leerlo": "Da evidencia concreta de los riesgos reales de un sistema electrico mixto, clave para entender la energia que sostendra la economia digital.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energia",
+        "electricidad",
+        "nuclear",
+        "renovables"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1166,
+      "titulo": "Documentos judiciales afirman que el CEO de Anthropic aprobo piratear 5 millones de libros",
+      "resumen": "Segun filtraciones de una demanda por derechos de autor, Dario Amodei autorizo personalmente el uso de torrents para descargar 5 millones de libros de LibGen con el fin de entrenar los modelos de Anthropic. El caso se suma a la ola de litigios contra las grandes empresas de IA por como obtienen sus datos de entrenamiento.",
+      "por_que_leerlo": "Expone el riesgo legal y reputacional que enfrentan las companias de IA por el origen de sus datos de entrenamiento.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "anthropic",
+        "derechos de autor",
+        "datos de entrenamiento"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://twitter.com/i/trending/2130681329087906197"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1167,
+      "titulo": "Startups de Bogota duplicaron el capital levantado a US$349 millones en el primer semestre de 2026",
+      "resumen": "Segun Invest in Bogota, las startups de la capital colombiana captaron US$349 millones en el primer semestre de 2026, mas del doble que un ano atras, y la ciudad concentro el 88% de todo el capital de riesgo levantado por startups en Colombia.",
+      "por_que_leerlo": "Muestra hacia donde fluye el capital de riesgo en Colombia y que ciudad domina el ecosistema emprendedor.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "venture capital",
+        "bogota",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/startups-bogota-captaron-349-millones-2026/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1168,
+      "titulo": "Que pasa cuando una tienda online deja que te quedes con el producto devuelto",
+      "resumen": "Un estudio analiza los 'reembolsos sin devolucion', la practica de plataformas de ecommerce de devolver el dinero sin pedir que el producto regrese, y la compara frente a exigir la devolucion fisica. Los resultados muestran en que casos esta estrategia reduce friccion y mejora la satisfaccion del cliente sin disparar las perdidas del negocio.",
+      "por_que_leerlo": "Da datos concretos para disenar una politica de devoluciones que no sacrifique ni la experiencia del cliente ni el margen del negocio.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "ecommerce",
+        "logistica",
+        "negocios",
+        "finanzas"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-holidays-explores-pros-cons-returnless.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1169,
+      "titulo": "El telescopio Webb revela que los gigantes gaseosos se formaron devorando asteroides",
+      "resumen": "Observaciones del telescopio espacial James Webb muestran que siete exoplanetas gigantes gaseosos adquirieron la mayoria de sus elementos pesados al devorar objetos rocosos similares a asteroides durante su formacion. Las huellas quimicas en sus atmosferas permiten reconstruir los viajes dramaticos que estos planetas hicieron a traves de sus sistemas hace miles de millones de anos.",
+      "por_que_leerlo": "Cambia la imagen clasica de como se forman los planetas gigantes y lo hace con evidencia espectroscopica directa.",
+      "seccion": "ciencia",
+      "tags": [
+        "exoplanetas",
+        "astronomia",
+        "james webb",
+        "formacion planetaria"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1170,
+      "titulo": "Nuevo metodo de transferencia acerca el grafeno a la fabricacion electronica a gran escala",
+      "resumen": "Investigadores de Chalmers y la Universidad de Gotemburgo desarrollaron una tecnica para transferir laminas de grafeno de alta calidad a componentes electronicos sin danar sus propiedades, superando uno de los principales obstaculos para producirlo a gran escala. El avance acerca al grafeno a su uso practico en electronica y tecnologias cuanticas.",
+      "por_que_leerlo": "Es un paso tecnico concreto hacia chips y dispositivos cuanticos basados en grafeno, un material prometedor que llevaba anos sin escalar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "grafeno",
+        "electronica",
+        "nanotecnologia",
+        "semiconductores"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-10 01:21",
+      "auto_generated": true
+    },
     {
       "id": 1147,
       "titulo": "Una sola ecuacion termodinamica conecta fluidos, gravedad newtoniana y la mecanica cuantica",
