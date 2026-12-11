@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-10"
+    "ultima_actualizacion": "2026-12-11"
   },
   "lecturas": [
+    {
+      "id": 1171,
+      "titulo": "Una vulnerabilidad critica de Windows ya es explotada en masa por docenas de atacantes",
+      "resumen": "Un fallo critico en Windows, bautizado NemesIIS, esta siendo explotado activamente por decenas de grupos de hackers distintos. Miles de organizaciones ya fueron comprometidas y muchas ni siquiera lo saben porque el ataque no deja rastros evidentes.",
+      "por_que_leerlo": "Si administras servidores Windows, esta es una alerta que debes atender hoy mismo antes de que te toque a ti.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "windows",
+        "vulnerabilidad",
+        "hacking"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 9,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1172,
+      "titulo": "IA analiza 400.000 publicaciones de Reddit y descubre efectos secundarios ocultos de Ozempic",
+      "resumen": "Investigadores usaron inteligencia artificial para analizar mas de 400.000 publicaciones de Reddit sobre usuarios de Ozempic, Wegovy, Mounjaro y Zepbound, hallando sintomas como irregularidades menstruales, escalofrios, sofocos y fatiga que podrian estar subrepresentados en los ensayos clinicos oficiales.",
+      "por_que_leerlo": "Muestra como el analisis de datos de redes sociales con IA puede detectar senales de seguridad farmaceutica que los ensayos clinicos tradicionales pasan por alto.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "salud",
+        "farmacovigilancia",
+        "ozempic"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1173,
+      "titulo": "Cientificos explican por que un terremoto puede desencadenar otro a miles de kilometros de distancia",
+      "resumen": "Nuevas simulaciones muestran que las ondas sismicas que atraviesan una falla pueden aumentar la presion de fluidos dentro de la roca, debilitandola gradualmente sin causar una ruptura inmediata. Esta vulnerabilidad puede persistir mucho despues de que las ondas se disipan, lo que explicaria sismos retrasados y aparentemente desconectados entre si.",
+      "por_que_leerlo": "Resuelve un misterio geologico de larga data con un mecanismo fisico concreto respaldado por simulaciones.",
+      "seccion": "ciencia",
+      "tags": [
+        "terremotos",
+        "geologia",
+        "fallas sismicas",
+        "simulaciones"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1174,
+      "titulo": "Rocket Money paga US$27,5 millones por impedir que sus usuarios cancelaran sus propias suscripciones",
+      "resumen": "La app que promete ayudar a cancelar suscripciones no deseadas obligaba a sus propios usuarios a navegar hasta 15 pantallas para darse de baja, segun la FTC. La compania acepto pagar US$27,5 millones para cerrar el caso sin admitir responsabilidad.",
+      "por_que_leerlo": "Una leccion clara de como el diseno 'oscuro' en productos digitales puede volverse contra la reputacion y el bolsillo de una startup.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "etica de negocio",
+        "suscripciones",
+        "regulacion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1175,
+      "titulo": "Sistemas de inmigracion de varios paises exponian pasaportes y datos de viaje de millones de personas",
+      "resumen": "Un investigador de seguridad encontro que los sistemas de inmigracion de varios paises estaban expuestos en internet, filtrando registros con pasaportes y datos de viaje de millones de personas. Las fallas ya fueron corregidas tras ser reportadas.",
+      "por_que_leerlo": "Un recordatorio concreto de cuan fragiles pueden ser los sistemas gubernamentales que manejan datos sensibles, util para quien construye o evalua seguridad en productos digitales.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "datos personales",
+        "gobierno",
+        "filtracion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1176,
+      "titulo": "GitLab envia sin querer una inyeccion de prompt maliciosa a todas sus instancias",
+      "resumen": "Un fallo en GitLab provoco que una inyeccion de prompt se distribuyera automaticamente a todas las instancias de la plataforma, afectando a los asistentes de IA integrados. El incidente expone los riesgos de seguridad que surgen cuando las herramientas de desarrollo incorporan agentes de IA con permisos amplios.",
+      "por_que_leerlo": "Un caso real que muestra por que la seguridad de los agentes de IA en herramientas de desarrollo todavia tiene huecos criticos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "inteligencia artificial",
+        "gitlab",
+        "inyeccion de prompt"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1177,
+      "titulo": "China presenta una maquina de inspeccion por rayos X con precision de 0,1 nanometros, el tamano de un atomo de hidrogeno",
+      "resumen": "La Academia China de Ciencias completo un proyecto estrategico de cinco anos y presento un equipo de inspeccion por rayos X capaz de medir con una precision de ±0,1 nanometros. El logro, validado en el sincrotron de Shanghai, podria tener aplicaciones clave en semiconductores e ingenieria de precision.",
+      "por_que_leerlo": "Un avance de ingenieria con cifras concretas que anticipa mejoras en la fabricacion de chips y materiales a escala atomica.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ingenieria",
+        "china",
+        "semiconductores",
+        "nanotecnologia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/componentes/academia-china-ciencias-acaba-presentar-maquina-inspeccion-rayos-x-precision-0-1-nm-tamano-solo-atomo-hidrogeno"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1178,
+      "titulo": "Agentes de IA para comprar en linea podrian cambiar como las empresas ganan y retienen clientes",
+      "resumen": "Investigadores analizan como los agentes de compras con inteligencia artificial podrian reemplazar el proceso manual de comparar tiendas, resenas y precios: bastaria con decirle al agente el presupuesto y las necesidades para que haga la busqueda y la decision de compra. El estudio plantea implicaciones directas para como deben competir los negocios cuando el cliente ya no navega directamente sus sitios web.",
+      "por_que_leerlo": "Anticipa un cambio en las reglas del comercio electronico que todo negocio digital debera enfrentar pronto.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "agentes de ia",
+        "comercio electronico",
+        "negocios"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-powered-businesses-customers.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1179,
+      "titulo": "Descubren el primer 'planeta que desaparece', inclinado por la gravedad de un vecino invisible",
+      "resumen": "Astronomos hallaron un planeta gigante y abrasador cuya orbita esta siendo inclinada dramaticamente por la gravedad de un cuerpo vecino aun no detectado. El planeta dejara de ser visible mediante transitos durante decadas, lo que ofrece pistas sobre como se forman y migran los planetas gigantes.",
+      "por_que_leerlo": "Es un hallazgo que desafia la forma estandar de detectar exoplanetas y revela dinamicas orbitales poco comunes.",
+      "seccion": "ciencia",
+      "tags": [
+        "exoplanetas",
+        "astronomia",
+        "orbitas",
+        "descubrimiento"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1180,
+      "titulo": "Espirulina modificada con luz se convierte en fuente de vitamina B12 comparable a la carne",
+      "resumen": "Cientificos lograron, manipulando las condiciones de luz, transformar la espirulina en una fuente sostenible de vitamina B12 biologicamente activa que rivaliza con la carne de res. El avance podria ayudar a combatir una deficiencia nutricional que afecta a mas de mil millones de personas, reduciendo la dependencia de carne y lacteos.",
+      "por_que_leerlo": "Presenta una solucion concreta y escalable a un problema nutricional global respaldada por evidencia cientifica.",
+      "seccion": "ciencia",
+      "tags": [
+        "nutricion",
+        "espirulina",
+        "vitamina b12",
+        "alimentos"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1181,
+      "titulo": "Hallan en la Fosa de las Marianas las erupciones volcanicas submarinas explosivas mas profundas registradas",
+      "resumen": "Una expedicion con un submarino robotico descubrio evidencia de erupciones volcanicas explosivas en el punto mas profundo del oceano, en una zona donde las condiciones se consideraban generalmente desfavorables para la formacion de magma. El hallazgo rompe supuestos previos sobre donde puede ocurrir actividad volcanica submarina.",
+      "por_que_leerlo": "Cambia lo que se creia sobre los limites fisicos del vulcanismo en las profundidades oceanicas.",
+      "seccion": "ciencia",
+      "tags": [
+        "vulcanismo",
+        "oceanografia",
+        "fosa de las marianas",
+        "geologia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-09",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
+    {
+      "id": 1182,
+      "titulo": "Eric Schmidt compro una empresa de cohetes casi en quiebra y hoy tiene un respaldo de pedidos de US$7.000 millones",
+      "resumen": "Relativity Space estuvo al borde del colapso antes de que Eric Schmidt tomara el control de la compania. Hoy acumula un backlog de contratos por US$7.000 millones, en medio de una demanda global de capacidad de lanzamiento que supera la oferta disponible.",
+      "por_que_leerlo": "Una historia de rescate corporativo que muestra como el capital y el liderazgo correcto pueden revivir un negocio al borde de la quiebra.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "espacio",
+        "startups",
+        "inversion",
+        "turnaround"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-10",
+      "added_date": "2026-12-11 04:12",
+      "auto_generated": true
+    },
     {
       "id": 1159,
       "titulo": "Una IA ayuda a resolver parcialmente el problema del milenio de Yang-Mills",

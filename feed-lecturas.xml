@@ -6,7 +6,103 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:21:38 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:12:43 -0000</lastBuildDate>
+    <item>
+      <title>Una vulnerabilidad critica de Windows ya es explotada en masa por docenas de atacantes</title>
+      <link>https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/</link>
+      <guid isPermaLink="false">lalupa-lectura-1171</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un fallo critico en Windows, bautizado NemesIIS, esta siendo explotado activamente por decenas de grupos de hackers distintos. Miles de organizaciones ya fueron comprometidas y muchas ni siquiera lo saben porque el ataque no deja rastros evidentes. Por que leerlo: Si administras servidores Windows, esta es una alerta que debes atender hoy mismo antes de que te toque a ti. (Ars Technica, 5 min, interes 9/10)</description>
+    </item>
+    <item>
+      <title>IA analiza 400.000 publicaciones de Reddit y descubre efectos secundarios ocultos de Ozempic</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261209015451.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1172</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Investigadores usaron inteligencia artificial para analizar mas de 400.000 publicaciones de Reddit sobre usuarios de Ozempic, Wegovy, Mounjaro y Zepbound, hallando sintomas como irregularidades menstruales, escalofrios, sofocos y fatiga que podrian estar subrepresentados en los ensayos clinicos oficiales. Por que leerlo: Muestra como el analisis de datos de redes sociales con IA puede detectar senales de seguridad farmaceutica que los ensayos clinicos tradicionales pasan por alto. (ScienceDaily, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Cientificos explican por que un terremoto puede desencadenar otro a miles de kilometros de distancia</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261208005146.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1173</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Nuevas simulaciones muestran que las ondas sismicas que atraviesan una falla pueden aumentar la presion de fluidos dentro de la roca, debilitandola gradualmente sin causar una ruptura inmediata. Esta vulnerabilidad puede persistir mucho despues de que las ondas se disipan, lo que explicaria sismos retrasados y aparentemente desconectados entre si. Por que leerlo: Resuelve un misterio geologico de larga data con un mecanismo fisico concreto respaldado por simulaciones. (ScienceDaily, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Rocket Money paga US$27,5 millones por impedir que sus usuarios cancelaran sus propias suscripciones</title>
+      <link>https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/</link>
+      <guid isPermaLink="false">lalupa-lectura-1174</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La app que promete ayudar a cancelar suscripciones no deseadas obligaba a sus propios usuarios a navegar hasta 15 pantallas para darse de baja, segun la FTC. La compania acepto pagar US$27,5 millones para cerrar el caso sin admitir responsabilidad. Por que leerlo: Una leccion clara de como el diseno 'oscuro' en productos digitales puede volverse contra la reputacion y el bolsillo de una startup. (TechCrunch, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Sistemas de inmigracion de varios paises exponian pasaportes y datos de viaje de millones de personas</title>
+      <link>https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/</link>
+      <guid isPermaLink="false">lalupa-lectura-1175</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un investigador de seguridad encontro que los sistemas de inmigracion de varios paises estaban expuestos en internet, filtrando registros con pasaportes y datos de viaje de millones de personas. Las fallas ya fueron corregidas tras ser reportadas. Por que leerlo: Un recordatorio concreto de cuan fragiles pueden ser los sistemas gubernamentales que manejan datos sensibles, util para quien construye o evalua seguridad en productos digitales. (TechCrunch, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>GitLab envia sin querer una inyeccion de prompt maliciosa a todas sus instancias</title>
+      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
+      <guid isPermaLink="false">lalupa-lectura-1176</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un fallo en GitLab provoco que una inyeccion de prompt se distribuyera automaticamente a todas las instancias de la plataforma, afectando a los asistentes de IA integrados. El incidente expone los riesgos de seguridad que surgen cuando las herramientas de desarrollo incorporan agentes de IA con permisos amplios. Por que leerlo: Un caso real que muestra por que la seguridad de los agentes de IA en herramientas de desarrollo todavia tiene huecos criticos. (Hacker News, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>China presenta una maquina de inspeccion por rayos X con precision de 0,1 nanometros, el tamano de un atomo de hidrogeno</title>
+      <link>https://www.xataka.com/componentes/academia-china-ciencias-acaba-presentar-maquina-inspeccion-rayos-x-precision-0-1-nm-tamano-solo-atomo-hidrogeno</link>
+      <guid isPermaLink="false">lalupa-lectura-1177</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>La Academia China de Ciencias completo un proyecto estrategico de cinco anos y presento un equipo de inspeccion por rayos X capaz de medir con una precision de ±0,1 nanometros. El logro, validado en el sincrotron de Shanghai, podria tener aplicaciones clave en semiconductores e ingenieria de precision. Por que leerlo: Un avance de ingenieria con cifras concretas que anticipa mejoras en la fabricacion de chips y materiales a escala atomica. (Xataka, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Agentes de IA para comprar en linea podrian cambiar como las empresas ganan y retienen clientes</title>
+      <link>https://phys.org/news/2026-12-ai-powered-businesses-customers.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1178</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Investigadores analizan como los agentes de compras con inteligencia artificial podrian reemplazar el proceso manual de comparar tiendas, resenas y precios: bastaria con decirle al agente el presupuesto y las necesidades para que haga la busqueda y la decision de compra. El estudio plantea implicaciones directas para como deben competir los negocios cuando el cliente ya no navega directamente sus sitios web. Por que leerlo: Anticipa un cambio en las reglas del comercio electronico que todo negocio digital debera enfrentar pronto. (Phys.org, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Descubren el primer 'planeta que desaparece', inclinado por la gravedad de un vecino invisible</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261209060225.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1179</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Astronomos hallaron un planeta gigante y abrasador cuya orbita esta siendo inclinada dramaticamente por la gravedad de un cuerpo vecino aun no detectado. El planeta dejara de ser visible mediante transitos durante decadas, lo que ofrece pistas sobre como se forman y migran los planetas gigantes. Por que leerlo: Es un hallazgo que desafia la forma estandar de detectar exoplanetas y revela dinamicas orbitales poco comunes. (ScienceDaily, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Espirulina modificada con luz se convierte en fuente de vitamina B12 comparable a la carne</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261209014632.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1180</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Cientificos lograron, manipulando las condiciones de luz, transformar la espirulina en una fuente sostenible de vitamina B12 biologicamente activa que rivaliza con la carne de res. El avance podria ayudar a combatir una deficiencia nutricional que afecta a mas de mil millones de personas, reduciendo la dependencia de carne y lacteos. Por que leerlo: Presenta una solucion concreta y escalable a un problema nutricional global respaldada por evidencia cientifica. (ScienceDaily, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Hallan en la Fosa de las Marianas las erupciones volcanicas submarinas explosivas mas profundas registradas</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261208005148.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1181</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Una expedicion con un submarino robotico descubrio evidencia de erupciones volcanicas explosivas en el punto mas profundo del oceano, en una zona donde las condiciones se consideraban generalmente desfavorables para la formacion de magma. El hallazgo rompe supuestos previos sobre donde puede ocurrir actividad volcanica submarina. Por que leerlo: Cambia lo que se creia sobre los limites fisicos del vulcanismo en las profundidades oceanicas. (ScienceDaily, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Eric Schmidt compro una empresa de cohetes casi en quiebra y hoy tiene un respaldo de pedidos de US$7.000 millones</title>
+      <link>https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/</link>
+      <guid isPermaLink="false">lalupa-lectura-1182</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Relativity Space estuvo al borde del colapso antes de que Eric Schmidt tomara el control de la compania. Hoy acumula un backlog de contratos por US$7.000 millones, en medio de una demanda global de capacidad de lanzamiento que supera la oferta disponible. Por que leerlo: Una historia de rescate corporativo que muestra como el capital y el liderazgo correcto pueden revivir un negocio al borde de la quiebra. (Ars Technica, 5 min, interes 7/10)</description>
+    </item>
     <item>
       <title>Una IA ayuda a resolver parcialmente el problema del milenio de Yang-Mills</title>
       <link>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</link>
@@ -390,102 +486,6 @@
       <pubDate>Tue, 08 Dec 2026 00:22:00 -0000</pubDate>
       <category>Emprendimiento</category>
       <description>Trump Media and Technology Group pidio prestados US$450 millones a Coinbase y Blockchain.com respaldados por su reserva de bitcoin. La fuerte caida del precio de la criptomoneda activo una llamada de margen que obliga a la empresa a aportar mas capital o liquidar posiciones. Por que leerlo: Es un caso real de como una caida de precio en cripto puede forzar a una empresa cotizada a cubrir margen de un dia para otro. (TechCrunch, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Anything, startup de vibe coding, cierra su constructor de apps con IA un año despues de valer US$100 millones</title>
-      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
-      <guid isPermaLink="false">lalupa-lectura-1112</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La startup Anything, que permitia crear aplicaciones con IA mediante lenguaje natural, cerro su producto apenas un año despues de alcanzar una valoracion de US$100 millones, y ahora recomienda a sus clientes migrar a su rival Replit. El caso ilustra lo rapido que puede colapsar una startup de IA generativa pese a una valoracion alta reciente. Por que leerlo: Es una leccion rapida sobre que tan fragil puede ser una valoracion alta en el boom actual de startups de IA generativa. (TechCrunch, 3 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Los 'malos olores' de diseno en interfaces con modelos de lenguaje y como evitarlos</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="false">lalupa-lectura-1113</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Una guia muy discutida en Hacker News (mas de 800 puntos) recopila patrones de diseno defectuosos comunes en productos construidos sobre modelos de lenguaje, como ocultar errores detras de respuestas genericas o no dar control real al usuario sobre el contexto de la conversacion. El documento propone alternativas concretas para cada problema identificado. Por que leerlo: Checklist practico para quien construye productos con IA y quiere evitar errores de diseno ya mapeados por la comunidad. (Hacker News, 6 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Wall Street operará 23 horas al día: qué significa para los inversionistas latinoamericanos</title>
-      <link>https://www.bloomberglinea.com/mercados/wall-street-operara-23-horas-al-dia-como-impactara-a-los-inversionistas-de-america-latina/</link>
-      <guid isPermaLink="false">lalupa-lectura-1114</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La ampliación del horario de negociación en las bolsas estadounidenses a casi 24 horas abre nuevas ventanas para operar activos desde América Latina, buscando captar mayor flujo de capital internacional fuera del horario tradicional de Nueva York. Persisten retos de liquidez y regulación para los inversionistas de la región. Por que leerlo: Te permite anticipar cómo aprovechar nuevas oportunidades de trading con el cambio en los horarios bursátiles de EE.UU. (Bloomberg Linea, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>La IA que redacta informes policiales no ahorra tiempo y puede introducir errores graves</title>
-      <link>https://phys.org/news/2026-12-ai-police-doesnt-errors.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1115</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un reporte de ABC News de Australia muestra que una herramienta de IA para redactar informes policiales inventó que una persona había hecho amenazas de muerte contra una mujer, algo que ella negó explícitamente en el video de la cámara corporal. El error solo se detectó porque un oficial probó la herramienta revisando un caso anterior, y varios estudios muestran que estas herramientas no reducen el tiempo de trabajo como se prometía. Por que leerlo: Muestra con un caso real por que revisar la salida de una IA no basta para evitar errores graves al automatizar tareas criticas. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La cancelacion de Steam Next Fest deja a desarrolladores independientes al borde de la quiebra</title>
-      <link>https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/</link>
-      <guid isPermaLink="false">lalupa-lectura-1116</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Steam cancelo su proxima edicion de Next Fest, una vitrina clave para que estudios indie de videojuegos consigan listas de deseados y atencion antes de lanzar. Varios desarrolladores afirman que esperar cuatro meses mas no es viable porque estan al borde de la insolvencia, lo que expone su dependencia total de la agenda de una sola plataforma. Por que leerlo: Es un recordatorio concreto de los riesgos de construir un negocio dependiente por completo de las decisiones de una plataforma externa. (Ars Technica, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La NSA evalua restringir el uso de IA en investigacion criptografica</title>
-      <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
-      <guid isPermaLink="false">lalupa-lectura-1117</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>La Agencia de Seguridad Nacional de EE.UU. estudia imponer restricciones al uso de inteligencia artificial en trabajos de criptografia, segun un reporte de Reuters. La discusion surge en medio de la creciente capacidad de los modelos de IA para analizar y potencialmente vulnerar sistemas criptograficos existentes. Por que leerlo: Entender hacia donde se mueve la regulacion de IA y seguridad informatica antes de que afecte las herramientas que ya usas. (Hacker News, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Doce anos despues, Mt. Gox sigue sin terminar de pagar a sus acreedores</title>
-      <link>https://blog.everstrike.io/mt-gox-repayment-timeline/</link>
-      <guid isPermaLink="false">lalupa-lectura-1118</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Mas de una decada despues de su colapso en 2014, el exchange de bitcoin Mt. Gox todavia no completa el reembolso a los acreedores afectados, segun un repaso detallado de la cronologia del proceso de liquidacion. El caso ilustra cuanto puede extenderse una resolucion legal cuando hay miles de millones de dolares y multiples disputas de por medio. Por que leerlo: Una leccion sobre los riesgos de custodia en cripto y los tiempos reales de un proceso de liquidacion cuando algo sale mal. (Hacker News, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Dormir con luz encendida mantiene el corazon en modo de estres toda la noche</title>
-      <link>https://www.xataka.com/medicina-y-salud/dormir-luz-deja-corazon-modo-estres-durante-toda-noche-asi-cambia-su-estructura-fisica-anos</link>
-      <guid isPermaLink="false">lalupa-lectura-1119</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Investigaciones citadas muestran que dejar luces encendidas durante el sueno -television, farolas o luces piloto- impide que el sistema cardiovascular entre en su fase real de descanso, generando con los anos cambios estructurales en el corazon. El efecto va mas alla de la simple sensacion de haber dormido mal. Por que leerlo: Un dato de salud respaldado por evidencia que puede llevarte a corregir un habito nocturno simple y barato. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Galicia planea generar mas energia eolica con 86% menos aerogeneradores</title>
-      <link>https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores</link>
-      <guid isPermaLink="false">lalupa-lectura-1120</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>La Xunta de Galicia proyecta sustituir mas de mil molinos antiguos por turbinas modernas de mucha mayor potencia, logrando mas generacion electrica total con una fraccion de las maquinas instaladas hace cuarenta anos. El plan refleja el salto tecnologico en eficiencia de los aerogeneradores en las ultimas decadas. Por que leerlo: Muestra en cifras concretas como la mejora tecnologica en energia eolica multiplica la eficiencia sin multiplicar la infraestructura. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Amazon quiere triplicar el consumo electrico de Aragon con centros de datos, pero solo tiene asegurado el 18%</title>
-      <link>https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18</link>
-      <guid isPermaLink="false">lalupa-lectura-1121</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>El gobierno de Aragon aprobo tres nuevos campus de centros de datos de Amazon Web Services, consolidando la region como el principal hub de AWS en el sur de Europa. Sin embargo, Amazon apenas tiene garantizado el 17,6% de la conexion electrica que necesitaria para operar esos centros a plena capacidad. Por que leerlo: Un caso concreto del choque entre la demanda energetica de la IA y la capacidad real de las redes electricas. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Startup de salud en Colombia ofrece consultas médicas desde $12.000 con 50.000 suscriptores</title>
-      <link>https://www.valoraanalitik.com/nueva-alternativa-de-consultas-medicas-en-colombia-ofrece-tarifas-desde-12-000/</link>
-      <guid isPermaLink="false">lalupa-lectura-1122</guid>
-      <pubDate>Mon, 07 Dec 2026 04:03:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Un nuevo servicio de salud en Colombia combina suscripción mensual, consultas presenciales y telemedicina con tarifas desde $12.000 al mes. Ya acumula 50.000 suscriptores y opera en Bogotá y municipios cercanos. Por que leerlo: Muestra un modelo de negocio de suscripción aplicado a un sector regulado como la salud, que puede inspirar nuevas ideas de emprendimiento. (Valora Analitik, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Nueva teoria de EPFL predice el umbral que estabiliza el plasma en la fusion nuclear</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261202080914.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1100</guid>
-      <pubDate>Sun, 06 Dec 2026 19:05:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Cientificos de EPFL desarrollaron una teoria que predice el umbral critico de calentamiento del plasma que reduce drasticamente la turbulencia y evita que el calor escape, un problema que la fusion nuclear no habia logrado predecir en mas de cuatro decadas. El avance podria acelerar el diseno de reactores capaces de aprovechar en la Tierra la misma energia que produce el Sol. Por que leerlo: Explica un avance teorico clave hacia la energia de fusion comercial, una de las apuestas energeticas mas prometedoras del siglo. (ScienceDaily, 5 min, interes 8/10)</description>
     </item>
   </channel>
 </rss>
