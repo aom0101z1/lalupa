@@ -221,6 +221,398 @@
   ],
   "casos": [
     {
+      "id": 3987,
+      "titulo": "Atentado contra policias en Los Patios, Norte de Santander deja un uniformado muerto",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "El 11 de diciembre de 2026 un vehiculo de la Policia fue atacado con un artefacto explosivo en la estacion de servicio Chaparral, municipio de Los Patios, Norte de Santander, mientras los uniformados abastecian combustible. El ataque dejo un policia muerto y otro en estado critico, en una zona cercana a la frontera con Venezuela.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/atentado-contra-policias-los-patios-norte-de-santander-ED44743575",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3986,
+      "titulo": "Atentado con explosivos contra sede de servicios publicos en Campoalegre, Huila",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "Un ataque con explosivos ocurrido la madrugada del 12 de diciembre de 2026 afecto la sede de la Empresa de Servicios Publicos de Campoalegre (Emac) en el Huila, causando danos materiales en la fachada. Las autoridades acordonaron la zona y activaron plan candado y labores de inteligencia para identificar a los responsables.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/atentado-explosivos-huila-sede-servicios-publicos-campoalegre-KD44748828",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Empresa de Servicios Publicos de Campoalegre / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3985,
+      "titulo": "Cancilleria investiga a funcionario diplomatico por uso indebido de residencia del embajador en Washington",
+      "categoria": "diplomaticos",
+      "fecha": "2026-12-10",
+      "descripcion": "La Cancilleria de Colombia abrio una investigacion contra un funcionario que se hacia pasar por diplomatico de alto rango, utilizando aplicaciones de citas con identidad ficticia para seducir mujeres y llevarlas a escondidas a la residencia oficial del embajador colombiano en Washington. El caso involucra presunto uso indebido de recursos publicos y bienes diplomaticos del Estado.",
+      "evidencia": "Reportado por La Nacion",
+      "fuentes": [
+        {
+          "nombre": "La Nacion",
+          "url": "https://www.lanacion.com.ar/el-mundo/el-falso-diplomatico-que-seducia-a-mujeres-y-las-llevaba-a-escondidas-a-la-residencia-del-embajador-nid10122026/",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Cancilleria de Colombia / Embajada de Colombia en Washington",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35"
+    },
+    {
+      "id": 3984,
+      "titulo": "Colombia compra 17 cazas suecos en la mayor adquisicion militar aerea de su historia",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "El gobierno colombiano concreto la compra de 17 aviones de combate suecos, descartando ofertas de Estados Unidos y Francia, en lo que se describe como la mayor adquisicion militar aerea en la historia del pais. La decision marca un giro en la politica de modernizacion de la fuerza aerea bajo el gobierno de Abelardo de la Espriella.",
+      "evidencia": "Reportado por Canal26",
+      "fuentes": [
+        {
+          "nombre": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUWpzYVNvLW1vYVVqQWxBT0ZQY20xSUkwWDVnRk5MVHlpRldUMDlTSFJ0WEMtLWxlbFNRNnpXRjhhTTUydDRrNm11NWViR25hY0dadEV0Ni13VVRLblpEUmhiZEpkOEhsQTd1MU5TSVpjT1BLYWhnSVdJZXg5dGl1djFpOUpyLXF3WFJIc3RjNFh3b0lwWkh5eEhxOGFhUG9ZbEZ5c1lMWTRfU1FMU21kSEc1TElBcEtEbkwxRkRVWmxZM2lkLWQ2VzFkT3hOdngwVE9nVUc1cWF4Znp4SG9YMkhDdUR4bXYzOGdPa2VnU0J6MkpiZFVnX3MtX2YyU3lVR0Rfa2R5S1dEWHh5OWJ1QmVyVDR6ZG8?oc=5",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Fuerza Aerea Colombiana / Gobierno de Suecia",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3983,
+      "titulo": "Gobierno de De la Espriella revisa esquemas de proteccion de la UNP para reducir costos",
+      "categoria": "transparencia",
+      "fecha": "2026-12-12",
+      "descripcion": "El gobierno de Abelardo de la Espriella anuncio una revision de los esquemas de proteccion que administra la Unidad Nacional de Proteccion (UNP), con el objetivo de evaluar cuanto le cuestan al erario y bajo que criterios deben asignarse, mantenerse o retirarse. La medida busca racionalizar el gasto publico en seguridad personal de funcionarios y exfuncionarios.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/la-unp-y-el-debate-por-la-reduccion-de-los-esquemas-de-proteccion-cuando-esta-justificado-y-cuando-resulta-innecesario-3608841",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Unidad Nacional de Proteccion (UNP)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3982,
+      "titulo": "Superintendencia de Salud alerta inconsistencias de $251.452 millones en giros de EPS",
+      "categoria": "transparencia",
+      "fecha": "2026-12-12",
+      "descripcion": "La Superintendencia de Salud detecto posibles inconsistencias por $251.452 millones en los giros reportados por las EPS para diciembre, relacionadas con valores reportados y exclusion de prestadores con contratos vigentes, lo que genera incertidumbre sobre los pagos a hospitales.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/12/superintendencia-de-salud-alerto-por-posibles-inconsistencias-de-251452-millones-en-giros-de-las-eps-para-diciembre-que-pasara-con-los-pagos-a-hospitales/",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Superintendencia de Salud",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3981,
+      "titulo": "Gobierno Nacional toma medidas ante intensificacion del fenomeno de El Niño",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-11",
+      "descripcion": "Crecen las alertas por incendios forestales, disminucion de lluvias y presion sobre embalses debido a la intensificacion del fenomeno de El Niño en el pais. Entidades y el Gobierno Nacional comienzan a adoptar medidas preventivas ante el riesgo energetico y ambiental.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/crece-alerta-por-intensidad-del-fenomeno-de-el-nino",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3980,
+      "titulo": "Capturan integrantes de 'La Oficina', red de gota a gota en el Valle del Cauca",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "Autoridades capturaron a integrantes de 'La Oficina', una red de prestamos 'gota a gota' señalada de extorsionar a deudores en el Valle del Cauca, como parte de operativos de seguridad en la region.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/cayeron-los-integrantes-de-la-oficina-la-red-de-gota-a-gota-senalada-de-extorsionar-a-deudores-en-valle-del-cauca/202634/",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3979,
+      "titulo": "Ricardo Roa busca anular sancion del CNE por topes en campana Petro 2022",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-12",
+      "descripcion": "Ricardo Roa, exgerente de la campana presidencial de Gustavo Petro en 2022, busca tumbar la sancion impuesta por el Consejo Nacional Electoral (CNE), que establecio que la campana oculto $3.698 millones en gastos y supero los topes de financiacion en $3.042 millones.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/roa-busca-tumbar-sancion-del-cne-por-violacion-de-topes-en-campana-petro-2022/",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Ricardo Roa"
+      ],
+      "entidad": "Consejo Nacional Electoral (CNE)",
+      "estado": "Juicio",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35"
+    },
+    {
+      "id": 3978,
+      "titulo": "Presidente dona su salario a familia afectada por el terremoto en Dosquebradas",
+      "categoria": "damnificados",
+      "fecha": "2026-12-12",
+      "descripcion": "El presidente Abelardo De la Espriella anuncio que donara su salario a una familia de Dosquebradas, Risaralda, que perdio parte de su vivienda y estabilidad tras el terremoto de agosto y que tiene una nina con discapacidad entre sus integrantes.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/gobierno/familia-afectada-por-el-terremoto-y-con-una-nina-con-discapacidad-recibira-el-salario-de-abelardo-de-la-espriella-508185",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "positivo"
+    },
+    {
+      "id": 3977,
+      "titulo": "Reforma tributaria elevaría pago de salud para trabajadores independientes",
+      "categoria": "economia",
+      "fecha": "2026-12-12",
+      "descripcion": "La reforma tributaria propuesta por el gobierno de De la Espriella contempla que los trabajadores independientes que ganen alrededor de $3 millones mensuales paguen más por concepto de salud, segun analisis de la propuesta en discusion en el Congreso.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/con-reforma-tributaria-de-de-la-espriella-esto-pagaran-de-mas-por-salud-los-trabajadores-independientes-en-colombia-que-ganen-3-millones/",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3976,
+      "titulo": "Gobernación de Caquetá ofrece recompensa por atentado en El Paujil",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "El gobernador de Caquetá, Luis Francisco Ruiz, ofreció una recompensa de $200 millones por información que permita la captura o neutralización del presunto cabecilla alias 'Jason Díaz', señalado como responsable del atentado con motobomba de disidencias de las Farc en El Paujil.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/ofrecen-200-millones-por-responsables-de-atentado-en-el-paujil",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Francisco Ruiz"
+      ],
+      "entidad": "Gobernacion de Caqueta",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3975,
+      "titulo": "Ministerio de Vivienda y Fondo Milagro anuncian mejora de 50.000 viviendas afectadas",
+      "categoria": "avances",
+      "fecha": "2026-12-11",
+      "descripcion": "El Ministerio de Vivienda, el Fondo Milagro y entidades territoriales anunciaron un plan para mejorar 50.000 viviendas afectadas por el terremoto del 10 de agosto, como parte de los esfuerzos de reconstrucción tras el sismo que dejó más de 300 muertos en 15 departamentos.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMmtHTWdmcGpoTUVVZUg0TEw4Z2ZpMExqOERNRVBCYXo5dVFkQ1BvdGdicjZwNHNaNnlDczZOR3FBazVFZlFSdlpzS1c3aFcxU0I2U3FqeVVoRXp2Z19mdHJteXdWMXhMRWU4dGJkOUdqY1NZenRXREVRd3ZuMGpIRWRIZkg2WXFqbkt2Q2s2MmxKZU85bmF6TWF1ZmZfWFdjbXVEdHNwSXlpMDVBMXFwWVRHWU9wWkxPZjVzYVpGVWt4R3ZjV0FPd1p6MjItQ2dUTzVMdkN3VUp3N2xPYnFpZ2VQM1BTTkV0cm82WVpRdDdDaXliU2h6eXd4TWtuTk13eEVuVE1GeHFWQU52eUt4NkZWQ0IxRXpMRkhjM2N3VVh1cjJiQUhhMtIBwwJBVV95cUxOYlJ0bXFKbkFaVnVJY1NGLTNRUmdfUG1seHRqMkJEY0xXVlRZSVFScEtGSVdzaHVFaFdIeFo1UWVYSDNaS3ZpR2tJUElXaVlnbnI3dnRmZzhmNTYzWE1aclpWVWNBLUs0eUFhWVM0WjZMLXVLYkFUQkFmNE1wZ0NRSWJmOE9uOVVMZVpXSU9CNzFxblI3UHkwZFRPcWFWYmQ2Smk0MjlsY1IycnhIaXNEdnAtUlFiS0EtekI5WlY5dFpHZkhuRE56TzlQYVphNklVVGNFWm5aSDJ6R1RRNHQzSUFDbE8yUGM2bEx2UUo1V01vZ1hSNVBxVFBlaTVwWjJyQ1R3ZXBwVkR1VVBLbzJodVNUSnRxc1ZFXzhUcmFDMFExeFExNFVHWDBBX01JWkFYd1dUUGFIb3U5ejZ1N01DVWxpcw?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Vivienda / Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "positivo"
+    },
+    {
+      "id": 3974,
+      "titulo": "Fondo Milagro solo ha suscrito 10 contratos tras cuatro meses del sismo",
+      "categoria": "contratacion",
+      "fecha": "2026-12-12",
+      "descripcion": "Cuatro meses después del terremoto del 10 de agosto, el Fondo Milagro aún no suma más de 10 contratos formalizados, mientras el 95% de la gestión de la reconstrucción recae en las entidades territoriales. El dato evidencia la lentitud en la contratación centralizada para atender la emergencia y reconstrucción en las zonas afectadas.",
+      "evidencia": "Reportado por Portafolio.co",
+      "fuentes": [
+        {
+          "nombre": "Portafolio.co",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSWdTcXFGMTkwTVFvelNyYkNYaXcyZ01hc3NXV3hrcE1KN0tsZW92T2RIVHhBOUphcXJRZHVFYUx4ZEg3Y2tGVnBVc0g5eGtoQVdTNGJzQlh4eUR3WmRNaVp5NmpzSXhRelByZGFSdnQ4aTVLODJJc2dsVkhOemRwZVNKVXRUZjZWVFNYNVdTU1dlSmRKT1BFVHNqbndvbXgweE8zTUxlLVBTOUxiWnFrOTNWdlhvaEF0Y1RsV0VKemJXMTdpT3NsVkcyZjJQM0hHSFZkV2F4VzBvbl9EeHh4ai16emEyTHBCcEtrZ3FLOV9rcGZBOWhN0gH8AUFVX3lxTE9YbWVXa3RGa2xEMHFrTjdudlhxQlBfYkJGVkhnTDdCVXJFUlJPNzlpZjFIa2xJY2lxOUNGN3hKU2ctcHhYOWRXbjBkX3JPbjVxR1RaZkozaG1IMU5fU3I0Y1hKeWtxeDlzUVY2UHQ2NHFtUXc5eG5tR3JPSFM5M3dVQmhZWkRlSVZfeS1BVHVraUxtYS1zRWQ2aGhsNkVNbHhGTXY2NTk1dk4wLXh4eThWWkNta1JWS1BOai10NS1SQnlBaEtIbWxLX2ZNYnFsREtPaG5WT0gyaEk3WjFvdEphUXNyRTF4bTFHNXJvYk1LUkdEYjI1S0hWbDBBcQ?oc=5",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
+      "id": 3973,
+      "titulo": "Gobierno cuestiona orden de arresto de la JEP contra ministra de Minas",
+      "categoria": "gabinete",
+      "fecha": "2026-12-12",
+      "descripcion": "La JEP sancionó con un día de arresto a la ministra de Minas y Energía, María Noemí Arboleda, por no asistir a una audiencia sobre desaparición forzada. El ministro del Interior, Alejandro Ordóñez, calificó la decisión como arbitraria, irrazonable y un 'grave gesto de persecución política', y el Gobierno respaldó públicamente a la ministra cuestionando la medida del tribunal de justicia transicional.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/alejandro-ordonez-cuestiona-orden-de-arresto-de-la-jep-contra-ministra",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Maria Noemi Arboleda",
+        "Alejandro Ordonez"
+      ],
+      "entidad": "Jurisdiccion Especial para la Paz (JEP) / Ministerio del Interior / Ministerio de Minas y Energia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3972,
+      "titulo": "MinDefensa denuncia irregularidades en sistema de información de DD.HH. del gobierno Petro",
+      "categoria": "recursos-publicos",
+      "fecha": "2026-12-12",
+      "descripcion": "El Ministerio de Defensa denunció presuntas irregularidades en el manejo del sistema de información de derechos humanos durante la administración anterior, alertando sobre infraestructura usada sin respaldo jurídico y acceso reservado por personas ajenas a la entidad. La cartera adoptó controles preventivos inmediatos tras detectar el hallazgo.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/ministerio-de-defensa-denuncia-presuntas-irregularidades-en-el-manejo-del-sistema-de-informacion-de-derechos-humanos-durante-anterior-administracion-3608867",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Defensa",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35"
+    },
+    {
+      "id": 3971,
+      "titulo": "Policía frustra atentado de disidencias de las Farc contra comisaría en Jamundí",
+      "categoria": "seguridad",
+      "fecha": "2026-12-08",
+      "descripcion": "Un operativo policial en Jamundí, Valle del Cauca, permitió interceptar una camioneta con 420 kilos de explosivos que serían usados en un atentado contra una comisaría. Dos presuntos integrantes de disidencias de las Farc fueron abatidos durante el procedimiento. De la Espriella celebró la acción y reafirmó que 'los narcoterroristas no nos van a doblegar'.",
+      "evidencia": "Reportado por Latercera.com",
+      "fuentes": [
+        {
+          "nombre": "Latercera.com",
+          "url": "https://www.latercera.com/mundo/noticia/de-la-espriella-celebra-frustrado-atentado-contra-comisaria-en-colombia-los-narcoterroristas-no-nos-van-a-doblegar/",
+          "fecha": "2026-12-08"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Policia Nacional / Fuerzas Militares de Colombia",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 21:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3970,
       "titulo": "Disputa entre directora de la ANT y exdirector por convenio con Fondo de Reparacion",
       "categoria": "conflicto-interes",
@@ -92600,7 +92992,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-12",
-    "total_casos": 3881,
+    "total_casos": 3898,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
