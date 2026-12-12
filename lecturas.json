@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-11"
+    "ultima_actualizacion": "2026-12-12"
   },
   "lecturas": [
+    {
+      "id": 1183,
+      "titulo": "Tormentas magnéticas en estrellas moribundas podrían explicar el origen de la Tierra",
+      "resumen": "Un nuevo estudio identifica potentes tormentas magnéticas y una erupción gigantesca en la estrella gigante roja Mira como un mecanismo previamente ignorado para dispersar por la galaxia los elementos que forman estrellas, planetas y vida. El hallazgo desafía décadas de pensamiento astronómico y podría reescribir parte de la historia del origen de nuestro propio sistema solar.",
+      "por_que_leerlo": "Porque cambia la narrativa establecida sobre cómo llegaron a la Tierra los elementos que hicieron posible su formación.",
+      "seccion": "ciencia",
+      "tags": [
+        "astrofisica",
+        "origen de la tierra",
+        "estrellas",
+        "mira"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1184,
+      "titulo": "NASA logra reiniciar la Voyager 1 tras perder contacto a mas de un dia luz",
+      "resumen": "La sonda Voyager 1 dejo de comunicarse con la Tierra, y el equipo de la NASA opto por la clasica solucion de apagarla y encenderla de nuevo para solucionar el problema. La nave se encuentra hoy a mas de un dia luz de distancia, lo que vuelve cada intento de diagnostico y reinicio un proceso lento y delicado.",
+      "por_que_leerlo": "Una leccion de ingenieria sobre como diagnosticar y recuperar sistemas remotos cuando la latencia se mide en dias.",
+      "seccion": "ciencia",
+      "tags": [
+        "voyager",
+        "nasa",
+        "espacio",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1185,
+      "titulo": "Startup de bombas de calor para centros de datos de IA levanta US$320 millones",
+      "resumen": "Karman, startup inspirada en tecnologia de SpaceX, levanto US$320 millones para fabricar unidades de bombeo de calor (HPU) que enfrian centros de datos de IA. Cada unidad puede mover 10 megavatios de calor, reemplazar cinco enfriadores convencionales y operar con un 10% menos de energia.",
+      "por_que_leerlo": "Una mirada a como la demanda de centros de datos de IA esta impulsando innovacion real en refrigeracion y eficiencia energetica.",
+      "seccion": "tecnologia",
+      "tags": [
+        "centros de datos",
+        "energia",
+        "startups",
+        "refrigeracion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1186,
+      "titulo": "GPT-6.3 Astra queda a un punto de Claude Fable 5.2 pero cuesta 4 veces menos por tarea",
+      "resumen": "Segun Artificial Analysis, el nuevo modelo GPT-6.3 Astra de OpenAI obtuvo un puntaje de inteligencia a solo un punto del lider actual, Claude Fable 5.2, pero con un costo por tarea aproximadamente 4 veces menor. Esto lo convierte en la opcion mas eficiente en relacion costo-rendimiento entre los modelos de frontera actuales.",
+      "por_que_leerlo": "Ayuda a decidir que modelo de IA conviene usar en productos propios segun rendimiento y costo real.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "modelos de lenguaje",
+        "benchmarks",
+        "costos"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1187,
+      "titulo": "Nvidia enfrenta el contrabando de sus chips a China; Jensen Huang propone dejar de venderlos y alquilarlos",
+      "resumen": "Chips de Nvidia vendidos legalmente han terminado en centros de datos chinos pese a las restricciones de EE.UU., algo que la compania no puede controlar una vez hecha la venta. Como respuesta, Jensen Huang plantea cambiar el modelo de negocio: en vez de vender los chips, alquilar capacidad de computo para conservar el control sobre su uso final.",
+      "por_que_leerlo": "Ilustra como una empresa tecnologica puede cambiar su modelo de ingresos para resolver un problema regulatorio y de control.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "nvidia",
+        "inteligencia artificial",
+        "modelo de negocio",
+        "semiconductores"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1188,
+      "titulo": "Colombia es el tercer país del mundo donde más crecen los emprendedores que usan IA, según Visa",
+      "resumen": "Un ranking de Visa que evalúa 74 mercados ubica a Colombia en el tercer lugar de crecimiento de emprendedores que usan inteligencia artificial, solo detrás de Puerto Rico y Egipto. El estudio evidencia que la adopción de IA entre pequeños negocios colombianos avanza más rápido que en la mayoría de los países analizados.",
+      "por_que_leerlo": "Muestra cómo Colombia se está posicionando como mercado clave para emprendedores que adoptan IA, un dato útil para quien construye o invierte en negocios tecnológicos locales.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "inteligencia artificial",
+        "emprendimiento",
+        "colombia",
+        "visa"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/colombia-el-tercer-pais-donde-mas-crecen-los-emprendedores-que-utilizan-inteligencia-artificial-visa/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1189,
+      "titulo": "Las acciones de Oracle caen 70% en medio de dudas sobre el financiamiento de la IA",
+      "resumen": "Oracle perdió el 70% de su valor en bolsa ante crecientes dudas sobre el costo de financiar su expansión en inteligencia artificial, su fuerte dependencia de OpenAI como cliente y su dificultad para convertir esas inversiones en flujo de caja positivo. El caso se suma a la creciente preocupación de los mercados sobre una posible burbuja en infraestructura de IA.",
+      "por_que_leerlo": "Es uno de los casos más claros de cómo el mercado empieza a cuestionar la rentabilidad real del boom de infraestructura de IA.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "inteligencia artificial",
+        "mercados",
+        "oracle",
+        "openai"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/mercados/la-impactante-caida-de-oracle-70-en-sus-acciones-que-tiene-que-ver-la-ia-en-el-derrumbe/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1190,
+      "titulo": "Kaszek levanta US$650 millones, el mayor fondo de capital de riesgo para startups de América Latina",
+      "resumen": "La firma Kaszek cerró su séptimo fondo (KV-VII) por US$650 millones, estableciendo un récord como el mayor fondo de venture capital en etapa temprana dedicado a la región, muy por encima de su objetivo inicial. La demanda de inversionistas superó ampliamente las expectativas del fondo.",
+      "por_que_leerlo": "Da una señal clara de que el capital de riesgo sigue apostando fuerte por startups latinoamericanas, algo relevante para cualquier emprendedor que busque financiación.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "venture capital",
+        "startups",
+        "america latina",
+        "kaszek"
+      ],
+      "fuente": {
+        "nombre": "Contxto",
+        "url": "https://contxto.com/es/venture-capital-es/kaszek-levanta-650-millones-de-dolares-el-mayor-fondo-de-venture-capital-para-startups-en-america-latina/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1191,
+      "titulo": "Estudio de décadas vincula el cannabis con sueño fragmentado, aunque los usuarios no lo notan",
+      "resumen": "Una investigación de largo plazo que combinó monitores de sueño portátiles encontró que el consumo de cannabis se asocia con sueño más fragmentado y menos eficiente. Sorprendentemente, los propios usuarios no percibieron este deterioro, pese a que los dispositivos objetivos sí lo registraron.",
+      "por_que_leerlo": "Porque revela una brecha entre lo que sentimos y lo que realmente mide el cuerpo, útil para quien confía en cómo se siente al despertar.",
+      "seccion": "ciencia",
+      "tags": [
+        "cannabis",
+        "sueno",
+        "salud",
+        "estudio"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1192,
+      "titulo": "La IA supera a los humanos en escritura creativa, pero con una debilidad sorprendente",
+      "resumen": "Un estudio encontró que la inteligencia artificial y los humanos aportan fortalezas complementarias en tareas creativas: la IA potencia la imaginación mientras los humanos preservan la diversidad de ideas. Trabajando juntos lograron un balance de creatividad y originalidad que ninguno alcanzó por separado.",
+      "por_que_leerlo": "Porque muestra cómo combinar IA y criterio humano puede producir mejores resultados creativos que cualquiera de los dos por separado.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "creatividad",
+        "escritura",
+        "colaboracion humano-ia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1193,
+      "titulo": "El barro de lagos suizos revela pistas de vida microbiana de hace 2.700 millones de años",
+      "resumen": "Investigadores usaron sedimentos de lagos actuales con poco oxígeno como análogo de los océanos primitivos para entender cómo respiraban los microorganismos hace miles de millones de años. Hallaron que estos microbios usaban sulfato disuelto en el agua, liberando azufre reducido que al reaccionar con hierro formó pequeños granos de pirita, dejando un registro geológico de esa actividad biológica.",
+      "por_que_leerlo": "Porque ofrece una ventana novedosa a cómo funcionaba la vida en la Tierra primitiva, usando ecosistemas actuales como laboratorio natural.",
+      "seccion": "ciencia",
+      "tags": [
+        "microbiologia",
+        "geologia",
+        "vida primitiva",
+        "oceanos antiguos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
+    {
+      "id": 1194,
+      "titulo": "Discord reemplaza Electron por un cliente nativo en Rust llamado Phoenix",
+      "resumen": "Discord presento Phoenix, un nuevo cliente de escritorio construido en Rust que reemplaza la base de Electron usada hasta ahora. La compania promete tiempos de carga mas rapidos y un menor consumo de memoria para los usuarios.",
+      "por_que_leerlo": "Util para quienes construyen aplicaciones de escritorio y quieren entender las ventajas de abandonar Electron por Rust.",
+      "seccion": "tecnologia",
+      "tags": [
+        "rust",
+        "electron",
+        "discord",
+        "rendimiento"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-12 04:02",
+      "auto_generated": true
+    },
     {
       "id": 1171,
       "titulo": "Una vulnerabilidad critica de Windows ya es explotada en masa por docenas de atacantes",
