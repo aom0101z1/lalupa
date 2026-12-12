@@ -221,6 +221,432 @@
   ],
   "casos": [
     {
+      "id": 3970,
+      "titulo": "Disputa entre directora de la ANT y exdirector por convenio con Fondo de Reparacion",
+      "categoria": "conflicto-interes",
+      "fecha": "2026-12-11",
+      "descripcion": "La directora de la Agencia Nacional de Tierras (ANT), Lina Garrido, acuso publicamente al exdirector Felipe Harman de dejar deudas por mas de $1 billon y lo califico de 'bandido' en una discusion por redes sociales sobre un convenio entre la ANT y el Fondo de Reparacion. Harman, a su vez, anuncio que presentara denuncias y senalo que la actual administracion estaria 'devolviendo' bienes que habian sido extinguidos a paramilitares.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/lina-garrido-y-felipe-harman-se-cruzan-en-x-por-el-convenio-entre-la-ant-y-el-fondo-de-reparacion-la-directora-lo-trato-de-bandido-3608730",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Lina Garrido",
+        "Felipe Harman"
+      ],
+      "entidad": "Agencia Nacional de Tierras (ANT) / Fondo de Reparacion",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08"
+    },
+    {
+      "id": 3969,
+      "titulo": "Colombia pide ante la ONU regular uso de drones tras atentado contra De la Espriella",
+      "categoria": "internacional",
+      "fecha": "2026-12-11",
+      "descripcion": "El embajador colombiano ante la ONU, Mauricio Gaona, solicito al Consejo de Seguridad regular el uso indiscriminado de drones armados, tras el atentado contra el presidente De la Espriella en Pasto. Gaona advirtio que mas de 620 personas han resultado heridas por artefactos no tripulados en Colombia desde abril de 2024.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/colombia-pide-ante-el-consejo-de-seguridad-de-la-onu-regular-el-uso-indiscriminado-de-drones-tras-el-atentado-contra-el-presidente-de-la-espriella-3608732",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Mauricio Gaona",
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Cancilleria de Colombia / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3968,
+      "titulo": "De la Espriella y Abascal acuerdan nueva cooperacion Colombia-Espana",
+      "categoria": "internacional",
+      "fecha": "2026-12-12",
+      "descripcion": "Segun la Presidencia de Colombia, Abelardo de la Espriella y el dirigente espanol Santiago Abascal sostuvieron un dialogo donde manifestaron una nueva 'sintonia politica' entre ambos gobiernos de derecha, con interes en fortalecer la cooperacion en seguridad y ampliar vinculos comerciales y de inversion entre Colombia y Espana.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/de-la-espriella-y-abascal-hablan-de-una-nueva-sintonia-politica-entre-colombia-y-espana/",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Santiago Abascal"
+      ],
+      "entidad": "Presidencia de la Republica / Gobierno de Espana",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3967,
+      "titulo": "CAF anuncia inversion de USD 9.000 millones en Colombia hasta 2030",
+      "categoria": "internacional",
+      "fecha": "2026-12-12",
+      "descripcion": "La Corporacion Andina de Fomento (CAF) anuncio que destinara 9.000 millones de dolares hasta 2030 para impulsar proyectos de energia e infraestructura en Colombia. El presidente Abelardo de la Espriella senalo la necesidad de energia suficiente y confiable para el crecimiento industrial y la generacion de empleo.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/el-caf-destinara-9-000-millones-de-dolares-hasta-2030-para-impulsar-proyectos-en-colombia/",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "CAF / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3966,
+      "titulo": "Gremios y sindicatos pactan rango de aumento del salario minimo 2027",
+      "categoria": "economia",
+      "fecha": "2026-12-11",
+      "descripcion": "Segun una fuente de La Silla Vacia, gremios empresariales y centrales obreras llegaron a un preacuerdo que ubica el incremento del salario minimo para 2027 entre 10% y 14%, buscando evitar que el Gobierno deba fijarlo por decreto ante la falta de consenso total en las negociaciones bilaterales.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/para-evitar-decreto-gremios-y-sindicatos-pactan-un-rango-para-el-minimo/",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Natalia Lopez"
+      ],
+      "entidad": "Ministerio de Trabajo / Gremios empresariales / Centrales obreras",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3965,
+      "titulo": "Fondo Milagro solo ha entregado 33 de las 2.700 viviendas prometidas para 2026",
+      "categoria": "avances",
+      "fecha": "2026-12-11",
+      "descripcion": "El Fondo Milagro, encargado de administrar los recursos para la reconstrucción tras el terremoto de agosto de 2026, había prometido entregar 2.700 viviendas a damnificados durante 2026, pero segun un reporte de CAMBIO Colombia solo ha reportado la entrega efectiva de 33 viviendas a la fecha, evidenciando un retraso critico en la ejecucion de la ayuda humanitaria prometida a las familias afectadas por el sismo.",
+      "evidencia": "Reportado por CAMBIO Colombia",
+      "fuentes": [
+        {
+          "nombre": "CAMBIO Colombia",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbk5mMkQ2SlBfZkFZRnNRZ0pIU09QSmphbHYzakwxWDF3d3o4WHBBQl9zeGZoN2VTaW93eGZ6R0JNb1B5cXJkSWF2dTdjUUtySzRGYVNRZG9KbU1rbTNQRXJNMEZxWEt4RXJiRVBoeVlPMklFZkpKbkFCcjRQZFFMS04xNkFYeTc1UXVrcDQ3TUNHaFdZdU40bWhFOGFSbktmZzlXdkhieFFIS3phTE96Q3JlSXRDd2t1b1MyaEZTbktPUGRaUHBSZGhYTC1LRnJHVFFmbWo3UQ?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
+      "id": 3964,
+      "titulo": "Gobierno pide reducir horarios de alumbrados navidenos para evitar racionamiento de energia",
+      "categoria": "economia",
+      "fecha": "2026-12-11",
+      "descripcion": "El Ministerio de Minas y Energia recomendo encender los alumbrados navidenos unicamente entre las 7:00 p.m. y las 11:00 p.m. ante el riesgo de racionamiento energetico en el pais, una medida preventiva del gobierno frente a la demanda electrica de fin de ano.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/regiones/se-apagaran-los-alumbrados-navidenos-gobierno-pide-reducir-horarios-para-evitar-racionamiento-de-energia-508152",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Minas y Energia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3963,
+      "titulo": "Ecopetrol y PDVSA firman memorando para evaluar importacion de gas y produccion de hidrocarburos en Venezuela",
+      "categoria": "internacional",
+      "fecha": "2026-12-11",
+      "descripcion": "Ecopetrol y la estatal venezolana PDVSA firmaron un memorando de entendimiento para evaluar la importacion de gas y la produccion conjunta de hidrocarburos, en momentos en que el tramo venezolano del gasoducto Antonio Ricaurte quedo listo, como parte de la politica de cooperacion energetica del gobierno colombiano.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/ecopetrol-pdvsa-memorando-gas-petroleo/",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ecopetrol / PDVSA",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3962,
+      "titulo": "Atentado con motobomba de disidencias de las Farc en El Paujil, Caqueta",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-11",
+      "descripcion": "Una motobomba exploto frente a la Alcaldia de El Paujil, Caqueta, destruyendo viviendas y vehiculos y dejando varios heridos de gravedad. El gobernador Luis Francisco Ruiz atribuyo el ataque a disidencias de las Farc y solicito apoyo del gobierno nacional para combatir al grupo armado.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/atentado-caqueta-el-paujil-motobomba-disidencias-farc-DG44719930",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Francisco Ruiz"
+      ],
+      "entidad": "Gobernacion de Caqueta / Disidencias de las FARC",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3961,
+      "titulo": "De la Espriella ofrece recompensa de medio millon de dolares y anuncia publicacion diaria de 'mas buscados'",
+      "categoria": "seguridad",
+      "fecha": "2026-12-10",
+      "descripcion": "El presidente Abelardo de la Espriella anuncio una recompensa de medio millon de dolares por la captura del responsable del atentado en su contra en Pasto, y oficializo que su gobierno publicara diariamente los perfiles de los criminales mas buscados del pais como estrategia de seguridad.",
+      "evidencia": "Reportado por Latercera.com",
+      "fuentes": [
+        {
+          "nombre": "Latercera.com",
+          "url": "https://www.latercera.com/mundo/noticia/de-la-espriella-desafia-al-hombre-que-intento-matarlo-y-ofrece-medio-millon-de-dolares-por-su-captura/",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3960,
+      "titulo": "Gobierno recorta a un tercio su propia reforma fiscal tras choque con el Congreso",
+      "categoria": "economia",
+      "fecha": "2026-12-11",
+      "descripcion": "El presidente Abelardo de la Espriella redujo a un tercio el alcance original de su reforma tributaria tras negociaciones y resistencia en el Congreso, pese a haber prometido en campaña bajar impuestos. El ajuste revela las dificultades del Ejecutivo para sacar adelante su agenda fiscal frente a las mayorías parlamentarias.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmRZS2RSQ1ZxUHZySlRBS1BFQmlpVjFoLUNFUEVJWUZCeF9laGctUnZ6T0o1c0NxVUExODZYakxrc1dpaDBnUkxPb09vOEZDeVVtTG95eTVPUk5EcGVvN1J4VmtBcFFfOVJ6VUdEbE5NTTJDMEZubnFFOHB4N1NHVDhadF92S01OdVRWblFmaktrbktrNUhZWkQ5cUNrM3fSAaQBQVVfeXFMT2I2SWVJT0hobDZDVFU2R0diOVlLUzlyeHhwYnVBOGZBTWxVSnQ3YzBkUUJnaXpNY3FrTUpVZ0tMcGtlNDZtOUhNWkxRSEc5dmdGODFyZm82R0pTLV8xUm9KSmhORm5nRUsxUjVtNW9xWjh1aUVISkoyeEEyTmNSaWFvd0l6aXdYclk5TmpVWjh1ME5JU3FLZ1hhcC1ZY3lPd0VZNkg?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3959,
+      "titulo": "Corte Suprema examinara informacion del celular de Sandra Ortiz en proceso UNGRD contra Name y Calle",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-11",
+      "descripcion": "En el marco del caso de corrupcion de la UNGRD, la Corte Suprema de Justicia examinara la informacion extraida del celular de Sandra Ortiz dentro del proceso que se adelanta contra los exsenadores Ivan Name y Andres Calle por presuntos sobornos.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOeUZkSU8ySWJ1ZzVKTG5BZC1XQktoVndIX1ZoVmV4bS1wSjVWQ2ROeW9XSlZZS216R0lWOEdfS1BScS02NE05dV9DaDdGR2pBY0FJcWhrY3pNdjV1YTRiNk81eDhINGpmQUVPS1lKaXhnR0FYczlBb2hfZzlzTTJUbmxmNTRnUlZDblRCQ2NVNkZiaG5Ha21Zb05MZXNveXJ5UVFRLWowdVNJemtoaEhhbmFPLVJJWlZ3VlpVVzlnWVVkRXJ5UTVVVjhQYmppZFJHaTl3VXI1STlMd0hlNE8yV05raHlHWFZ3ekpFLVYyVzJZeUc3V2NRdi1EcDgwQmNYcklDSlpqaHlYWjU2eUFiLUZ2MFZLRkHSAbICQVVfeXFMT2V4ZnNqamZZS2Y0Y2lGRDhoV3Q2SDBub2hJdG92anE3b0pYYVJKTWs5dVNONGpJa0d1eGEteUxOV19YWWh1YWVMWEE0UTZ2WHZLSnpQaWY5VUdyaERJZ2ZIX2R5RDktNnU0S3cyekh6MEhDUGpNbjVGSEtvYnZsaERtaVdoMGRZZUYxYzBfZjRrUEw5UlpQMkxmYkp3b3E2QnVGSk1FU0hxdFJHTmw0ZlN3VlRJMV9wT1dCYzZaS19iRmFBcW5QVm51RDlCOG1tVDFQeHhVOVNKc0pNb2hwU0s2bWJGaGZITXM2cFhmWXpSVkRVdVpzZ3ctSVR1SzZ1ZkdzOVRMcmhKSnRnSWtpbENQRDZwZmVuSmhEaENTVWZZTmI3MGh0NXkyWjBaTEN3WWpB?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Sandra Ortiz",
+        "Ivan Name",
+        "Andres Calle"
+      ],
+      "entidad": "Corte Suprema de Justicia / UNGRD",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08"
+    },
+    {
+      "id": 3958,
+      "titulo": "UNGRD asegura completar giros de $343.515 millones para damnificados del sismo",
+      "categoria": "dineros",
+      "fecha": "2026-12-11",
+      "descripcion": "La UNGRD informo que completo los giros de $343.515 millones destinados a damnificados por el terremoto del 10 de agosto, como parte de la ejecucion de recursos de emergencia a nivel nacional.",
+      "evidencia": "Reportado por La FM",
+      "fuentes": [
+        {
+          "nombre": "La FM",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNWtoUDBjdzVQaEpRQ2tsTTdnY2tRLXBQX2VZUm1vOUhSNjVLT2JJZnNDdm84SnlLMk0wejU5QUdCSmlOa19KQWFURkRidU9PY1k0RmlSSEZ2RXpvUGQtby1LVm9qNEUyWnlGVWN4MlhCUkttRWltczdUd2NDVE0xRjdIM0xHZ9IBhgFBVV95cUxPV2Y0NUJJYm9BekI0OTBqZjVsTF9UN2NDb2RYUVVnT280X2tYWkRvUVUwcmxjbjFGeTVCNGpnelVqV0s1cTZLek9aaHpJMDdYN2t1YkJBbVpLWk9la0xFZkVzSEVCZmV5MldQMUJKaW9PVE1NMm0zdzk4N2xwRHF2emVkWUxNQQ?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "UNGRD",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "positivo"
+    },
+    {
+      "id": 3957,
+      "titulo": "Procuraduria inhabilita a Julian Caicedo, pareja de Ricardo Roa, por contratos con el Estado",
+      "categoria": "conflicto-interes",
+      "fecha": "2026-12-11",
+      "descripcion": "La Procuraduria General de la Nacion inhabilito a Julian Caicedo, pareja del expresidente de Ecopetrol Ricardo Roa, por irregularidades relacionadas con contratos suscritos con el Estado, en el marco de las investigaciones sobre trafico de influencias que involucran a Roa.",
+      "evidencia": "Reportado por Noticias RCN",
+      "fuentes": [
+        {
+          "nombre": "Noticias RCN",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMWszUkpYSENLMlpWMlljOGZwSWxwWjkxS1FBRnBoUE1WclZsbXlBcEhGaEpDR2Q5VE4yYUZDbjNRVm9ZTTExcHNSUWwxZk9rcktlZmJYTk5qa0VwVkhTTHE4OFN3bUJydkVhWlNMMU96MC1TTTkxUWNlbWY1dUFQcTRfbUVKVEZlVTZPcTU1SXVSTlY4OGlhZTJkOW9NUDZyVlVzUEhrUUxGaDYxdWhtYWdib2lnUU5UV1ZVSmlNdTFCNWtGTXFqaGp1Rm9pemVY0gHQAUFVX3lxTE04ZDM1b2JCelNhMk1pOWxTR3c5bTl0c3BJY3RvUm1KQ1VSeWV2NWtjRWNXaXkybVZWYTBxcFRCb2R1bDFINUhwUnFkUE8ySHJMWmFnRkF5TTBmd2JHNmVVQWdZazQ4Z0hMd2JzbVAxX05scXpmYXdCWlhzVEJ5WFFIQnBJTjVNVF9BMVZuYVpCM2lTaGxaYXNIdEx4MG14SWNIYzBKa0RRc09tQnpDZDFoVDlkekJSZjU0UENmeXRwc3hiRWNzQ0VtUlE5VXFiSTI?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Julian Caicedo",
+        "Ricardo Roa"
+      ],
+      "entidad": "Procuraduria General de la Nacion / Ecopetrol",
+      "estado": "Condenado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08"
+    },
+    {
+      "id": 3956,
+      "titulo": "Corte Constitucional avala decretos que permiten a municipios financiar reconstruccion de otros territorios",
+      "categoria": "dineros",
+      "fecha": "2026-12-11",
+      "descripcion": "La Corte Constitucional aprobo condiciones para que municipios puedan financiar la reconstruccion de otros territorios afectados por el terremoto del 10 de agosto, dentro de un paquete de cinco decretos expedidos por el Gobierno en el marco de la emergencia economica.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/municipios-podran-financiar-la-reconstruccion-de-otros-territorios-tras-el-terremoto-estas-son-las-condiciones-de-la-corte-3608625",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Corte Constitucional / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
+      "id": 3955,
+      "titulo": "Nuevas irregularidades en convenio de pasaportes del gobierno Petro: casi 10.000 libretas con fallas",
+      "categoria": "contratos",
+      "fecha": "2026-12-11",
+      "descripcion": "El modelo de fabricacion de pasaportes impulsado por el gobierno Petro enfrenta nuevos cuestionamientos por casi 10.000 pasaportes con fallas tecnicas, cobros sin explicacion y reserva de informacion en el proceso ante el Tribunal Administrativo de Cundinamarca por irregularidades en la firma y ejecucion del convenio.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/pasaportes-con-fallas-la-nueva-denuncia-del-modelo-dejado-por-petro-EF44724110",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Petro / Tribunal Administrativo de Cundinamarca",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08"
+    },
+    {
+      "id": 3954,
+      "titulo": "Contraloría ratifica hallazgos por $75.000 millones en contratos de la Defensoría del Pueblo",
+      "categoria": "recursos-publicos",
+      "fecha": "2026-12-11",
+      "descripcion": "La Contraloría General ratificó hallazgos fiscales por $75.000 millones en la Defensoría del Pueblo, incluyendo inconsistencias contables y contractuales, y presuntas irregularidades en la suscripción de contratos con personas inhabilitadas, segun revision realizada ante el Congreso.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/contraloria-ratifico-hallazgos-por-75000-millones-en-contrataciones-en-la-defensoria",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Contraloria General de la Republica / Defensoria del Pueblo",
+      "estado": "Comprobado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08"
+    },
+    {
+      "id": 3953,
+      "titulo": "Madre de exministra Kadamani habría usado título falso para acceder a contratos estatales por $392 millones",
+      "categoria": "mentiras",
+      "fecha": "2026-12-11",
+      "descripcion": "Alexandra Fonrodona, madre de la exministra de Cultura Yannai Kadamani, es investigada por presuntamente usar un título universitario falso del Externado para acceder a contratos con el Estado por hasta $392 millones. El director del Dapre, Carlos Ríos, ya la había señalado de participar en la red de 'sexocontratos' consiguiendo mujeres para el expresidente Petro.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/alexandra-fonrodona-titulo-falso-externado-contratos-estado-GE44730521",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [
+        "Alexandra Fonrodona",
+        "Yannai Kadamani",
+        "Carlos Rios"
+      ],
+      "entidad": "Universidad Externado / DAPRE",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-12 05:08"
+    },
+    {
       "id": 3952,
       "titulo": "Informe reservado revela irregularidades contractuales en el sistema penitenciario (Uspec)",
       "categoria": "contratos",
@@ -92173,8 +92599,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-11",
-    "total_casos": 3863,
+    "ultima_actualizacion": "2026-12-12",
+    "total_casos": 3881,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
