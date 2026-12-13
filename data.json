@@ -221,6 +221,241 @@
   ],
   "casos": [
     {
+      "id": 3997,
+      "titulo": "Ataque con drones explosivos deja seis militares muertos en Norte de Santander",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "Un ataque perpetrado con drones acondicionados con explosivos dejó seis militares muertos en Norte de Santander, segun reporte de Semana del 13 de diciembre de 2026. El hecho se suma a la serie de atentados con drones contra la fuerza publica en la region, evidenciando el uso de esta tecnologia por grupos armados ilegales contra las Fuerzas Militares.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/tragedia-en-norte-de-santander-ataque-con-drones-acondicionados-con-explosivos-dejo-seis-militares-muertos/202655/",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fuerzas Militares de Colombia / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3996,
+      "titulo": "Fiscalia desarticula red que enviaba cocaina camuflada en imanes hacia Europa",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "La Direccion Especializada contra el Narcotrafico de la Fiscalia detuvo a 4 integrantes de una red que enviaba cocaina camuflada en imanes desde el Aeropuerto Internacional El Dorado de Bogota hacia Europa. La investigacion se origino tras una alerta de las autoridades de Francia sobre la salida de sustancias ilicitas desde las bodegas de carga del aeropuerto.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/detienen-a-4-miembros-de-red-que-enviaba-cocaina-camuflada-en-imanes-de-colombia-a-europa/",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3995,
+      "titulo": "Ministerio de Transporte fija nuevos valores base del impuesto vehicular 2027",
+      "categoria": "economia",
+      "fecha": "2026-12-13",
+      "descripcion": "El Ministerio de Transporte del gobierno De la Espriella estableció los valores base para el cálculo del impuesto vehicular que regirá en 2027, modificando las tarifas que pagarán los propietarios de vehículos en el país.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/vehiculos/articulo/asi-cambiara-el-precio-de-su-impuesto-vehicular-en-2027-ministerio-de-transporte-fijo-los-valores-base/202600/",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Transporte",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3994,
+      "titulo": "Operación Tridente Cafetero 2.0 deja 31 capturados en ocho municipios",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "La Operación Tridente Cafetero 2.0 dejó 31 personas capturadas y 26 crímenes aclarados tras acciones en ocho municipios, donde las autoridades ejecutaron 21 diligencias de allanamiento y registro, segun reporte de las autoridades.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/operacion-tridente-cafetero-20-deja-31-capturados-y-26-crimenes-aclarados",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3993,
+      "titulo": "Damnificados del terremoto en Quimbaya, Quindío, enfrentan diciembre entre escombros sin reconstrucción",
+      "categoria": "damnificados",
+      "fecha": "2026-12-13",
+      "descripcion": "En Quimbaya, Quindío, familias damnificadas por el terremoto de agosto de 2026 pasan la temporada navideña en barrios casi deshabitados, entre escombros y casas sin puertas ni ventanas, evidenciando la lentitud de la reconstrucción meses después del sismo.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/navidad-damnificados-terremoto-colombia-entre-escombros-HC44758593",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Fondo Milagro",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "terremoto",
+      "region": "otras",
+      "signo": "negativo"
+    },
+    {
+      "id": 3992,
+      "titulo": "Caldas recibirá recursos para mejoramiento y reconstrucción de viviendas afectadas por el terremoto",
+      "categoria": "dineros",
+      "fecha": "2026-12-11",
+      "descripcion": "El departamento de Caldas, afectado por el terremoto de agosto de 2026, recibirá recursos del Gobierno Nacional y el Fondo Milagro destinados a mejoramientos y reconstrucción de viviendas en los municipios golpeados por el sismo, luego de que alcaldías de la región solicitaran apoyo para demolición y reconstrucción.",
+      "evidencia": "Reportado por BC Noticias Manizales",
+      "fuentes": [
+        {
+          "nombre": "BC Noticias Manizales",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWMzX3ZtTVZobnJ5bkJPZkM1RkRjMWNEMmMtZ1BtaTZxU2ZBYzFTSmZzZC15WldCY0RlMFBmTzFkZFBuZDY3S3lyelhjWjJzM0FfTnpucGRKUFp3cE9QellEWHk1MGJVNFNaVVJZSko2akxqUnJXbFd5a1hJbVZOYUxMRXd6Z1J5aVFUeC1ETjZ1U2xFeDY4TmN3NThsRzZsXzdkbU93cVdIYW9aTVY2aFJwNXd1RzZkaVFF?oc=5",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Fondo Milagro / Alcaldias de Caldas",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "terremoto",
+      "region": "otras",
+      "signo": "positivo"
+    },
+    {
+      "id": 3991,
+      "titulo": "Corte Constitucional declara exequibles cinco decretos de la emergencia económica del gobierno De la Espriella",
+      "categoria": "economia",
+      "fecha": "2026-12-12",
+      "descripcion": "La Corte Constitucional declaró exequibles cinco decretos relacionados con la emergencia económica decretada por el gobierno de Abelardo De la Espriella, lo que le permite al Ejecutivo continuar con las medidas fiscales adoptadas. El presidente agradeció la decisión calificándola de clave para la continuidad de su agenda económica.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQTF3X2JkYmtMMnBTN0FMWlc5VnBMVDRWemZhVDg2TTZ1anQwSVhuaGRaSEVLUVYyVkxLcl9Ra0FFY3dJMWxkMTREd1E2b1NUcXBuZVhrU1FpSmlINEVyLXpBOTdYRU1YUEw4YW5YXzhkVS1ha2RQbG4yVHZDaUZPX2tNUVQ4b2tjRlY5NzFSZEJJbjc1eTRMU09fcXpPNkhVaXV0SjRNVHp0cUM2X3dLZmQ0VV9DdzRaM1Q5TWpOMy1QbU1sT2FsaERySlltb1hJTkNEN1VlQlUzTEJmV3VJeGFrTXBRUWw0c3NBOG5EOWlYUFB0bko1eDFLbkVTZlhoSmttTGZPYXVHQlYyY3M1Qk56Nmo4Q2ZydG1zODRDVXTSAbsCQVVfeXFMTjZvcHEtaTZhaDI3RGtmRXE1bW5KODRLYlRCZTkzcWtIMy10YnFzZGt6ODBKUGJTeE1EUTlHbzZkcU92cmpVa3ZoWWx2YnBldnlqMWZWcUVvNy1iSUxVY3k1ekM3ekVHZ1czOS1WMVVTc0R0NExRTzN1cHB5MGpISkZYTUJWMEV0TU13OXdIQzdhRlFJU3JlMi1jM1FpN01lOFFBZEFtaHNxSDhSV3FQV2hxRkhUX3VjS0d3TUhmcnJ3blJBeWVXZUZMdjd2cnY0SlYxZWtmYlBidjJOMU9TbUQzRmZlczJld0pXRzlaTVJleTd5cnd2eVdfMUowSEZNV0lSLWVNLU5WZ1hZczVOYlphbDE0X1pIUG4xQlhLSjhEN1RkYVVtLVY0UG9uYVV5UXVFdERtNWdTTDVB?oc=5",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Corte Constitucional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3990,
+      "titulo": "Operativo conjunto Colombia-Países Bajos incauta narcolancha en el Caribe con 1,5 toneladas de cocaína lanzadas al mar",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "El presidente Abelardo De la Espriella confirmó un operativo en el mar Caribe en el que tripulantes de una narcolancha lanzaron 1,5 toneladas de cocaína al agua para evadir a autoridades colombianas y neerlandesas; dos personas fueron capturadas.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/persecucion-en-el-mar-caribe-lanzaron-1-5-toneladas-de-cocaina-al-agua-para-escapar-de-autoridades-de-colombia-y-paises-bajos-hubo-dos-capturados-3608954",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Armada Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3989,
+      "titulo": "Captura de cinco integrantes de 'La Terraza' en Medellín, incluidos dos cabecillas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-12",
+      "descripcion": "El presidente Abelardo De la Espriella anunció la captura de cinco integrantes de la banda criminal 'La Terraza' en Medellín, entre ellos dos cabecillas: alias 'DT', encargado de las finanzas de la organización, y alias 'Psicólogo'.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/colombia/medellin/abelardo-de-la-espriella-anuncia-captura-de-cinco-integrantes-de-la-banda-criminal-la-terraza-en-medellin-incluidos-dos-cabecillas-se-acabo-3608945",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "alias DT",
+        "alias Psicologo"
+      ],
+      "entidad": "Policia Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3988,
+      "titulo": "Asesor 'fantasma' de Petro con nexos paramilitares ofrecía contratos a congresistas y tuvo cercanía con procurador Eljach",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-13",
+      "descripcion": "Investigación revela que un asesor del exministro de Salud Guillermo Alfonso Jaramillo, señalado como enlace de grupos paramilitares, ofrecía a congresistas cuotas, contratos y proyectos a cambio de apoyo político. El reportaje documenta su cercanía posterior con la procuradora delegada Angie Rodríguez y el procurador general Gregorio Eljach, generando dudas sobre conflictos de interés en el Ministerio Público.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/cercania-asesor-fantasma-petro-procurador-eljach-angie-rodriguez-NC44759985",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [
+        "Angie Rodriguez",
+        "Gregorio Eljach",
+        "Guillermo Alfonso Jaramillo"
+      ],
+      "entidad": "Procuraduria General de la Nacion / Ministerio de Salud",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-13 11:40"
+    },
+    {
       "id": 3987,
       "titulo": "Atentado contra policias en Los Patios, Norte de Santander deja un uniformado muerto",
       "categoria": "seguridad",
@@ -92991,8 +93226,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-12",
-    "total_casos": 3898,
+    "ultima_actualizacion": "2026-12-13",
+    "total_casos": 3908,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
