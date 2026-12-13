@@ -23,9 +23,279 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-12"
+    "ultima_actualizacion": "2026-12-13"
   },
   "lecturas": [
+    {
+      "id": 1195,
+      "titulo": "Físicos hallan la evidencia más fuerte de una rarísima desintegración del bosón de Higgs",
+      "resumen": "Un decaimiento del bosón de Higgs que ocurre solo una vez cada 5.000 veces fue detectado con la evidencia más sólida hasta ahora, reforzando el Modelo Estándar de la física de partículas y acercando a los científicos a confirmar una predicción largamente buscada sobre cómo las partículas adquieren masa. El hallazgo proviene de experimentos de colisionadores de alta energía.",
+      "por_que_leerlo": "Es un paso concreto hacia confirmar o romper el modelo que explica toda la física de partículas conocida.",
+      "seccion": "ciencia",
+      "tags": [
+        "fisica de particulas",
+        "boson de higgs",
+        "modelo estandar"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1196,
+      "titulo": "OpenAI habria fallado la mayoria de sus metas de ingresos en noviembre",
+      "resumen": "Segun reportes, OpenAI no alcanzo la mayor parte de sus objetivos de ingresos durante noviembre, un dato que alimenta las dudas sobre la sostenibilidad financiera del gasto masivo en infraestructura de IA.",
+      "por_que_leerlo": "Da una senal concreta para medir si la narrativa de crecimiento imparable de la IA generativa se esta desacelerando de verdad.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "openai",
+        "ia",
+        "finanzas",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1197,
+      "titulo": "Investigador halla imagenes reutilizadas y sospechosas en estudios sobre el Alzheimer",
+      "resumen": "Un analisis independiente encontro multiples casos de imagenes duplicadas o manipuladas en papers de investigacion sobre Alzheimer, lo que reaviva las dudas sobre la integridad de parte de la evidencia cientifica usada para guiar tratamientos.",
+      "por_que_leerlo": "Revela como la mala practica cientifica puede sostener anos de investigacion sobre una enfermedad que afecta a millones, y por que conviene leer los estudios con mas esceptismo.",
+      "seccion": "ciencia",
+      "tags": [
+        "alzheimer",
+        "integridad cientifica",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://science.caseyhandmer.com/alzheimers/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 7,
+      "interes_score": 8,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1198,
+      "titulo": "Un doctorando descubre un potencial planeta enano del Sistema Solar usando Claude",
+      "resumen": "Un estudiante de doctorado de la Universidad de Toronto utilizó el modelo de IA Claude para procesar grandes volúmenes de datos astronómicos y detectar lo que podría ser un nuevo planeta enano en el Sistema Solar. El caso ilustra cómo la IA ya funciona como herramienta de investigación capaz de encontrar patrones en datos masivos que antes requerían años de revisión manual.",
+      "por_que_leerlo": "Es un ejemplo concreto de cómo usar IA generativa como herramienta de investigación real, no solo de texto.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "astronomia",
+        "claude",
+        "descubrimiento"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1199,
+      "titulo": "Nuevo biosensor podría salvar millones de aves y frenar el salto de la gripe aviar a humanos",
+      "resumen": "Investigadores desarrollaron un biosensor capaz de detectar tempranamente el virus de la influenza aviar en poblaciones de aves, lo que podría prevenir brotes masivos y reducir el riesgo de que el patógeno salte a humanos. La tecnología se suma a los esfuerzos de vigilancia de enfermedades zoonóticas, un riesgo que ya generó alertas este año con el salto de un hantavirus de roedores a pasajeros de un crucero.",
+      "por_que_leerlo": "Conocer esta herramienta ayuda a entender cómo la tecnología puede anticipar pandemias antes de que exploten.",
+      "seccion": "ciencia",
+      "tags": [
+        "biosensores",
+        "gripe aviar",
+        "zoonosis",
+        "salud publica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1200,
+      "titulo": "Hallan evidencia de que homínidos descuartizaron un elefante gigante hace 2,6 millones de años",
+      "resumen": "Arqueólogos encontraron restos óseos con marcas de corte que muestran cómo homínidos antiguos aprovecharon la carcasa de un elefante junto a un lago en proceso de secado, ofreciendo una instantánea directa del comportamiento alimenticio de nuestros ancestros. El hallazgo aporta evidencia concreta sobre las estrategias de subsistencia de especies humanas tempranas.",
+      "por_que_leerlo": "Es una ventana a cómo sobrevivían y competían por comida los primeros homínidos hace millones de años.",
+      "seccion": "ciencia",
+      "tags": [
+        "paleoantropologia",
+        "evolucion humana",
+        "arqueologia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1201,
+      "titulo": "Un robot volador autónomo podría explorar los tubos de lava de la Luna",
+      "resumen": "Ingenieros desarrollan un robot capaz de volar y flotar dentro de tubos de lava lunares, cavidades subterráneas que podrían servir como refugios naturales para futuras bases humanas en la Luna y Marte. El diseño busca mapear estas estructuras antes de considerar su uso como hábitats o laboratorios.",
+      "por_que_leerlo": "Muestra cómo la ingeniería robótica resuelve el problema de explorar terrenos extremos sin enviar astronautas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "robotica",
+        "exploracion lunar",
+        "ingenieria espacial"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1202,
+      "titulo": "Nuevo método de IA separa la melodía principal en grabaciones musicales complejas",
+      "resumen": "Investigadores crearon un algoritmo de inteligencia artificial que identifica con mayor precisión la melodía principal dentro de grabaciones con múltiples instrumentos, mejorando la transcripción automática, el análisis musical y la identificación de derechos de autor. El avance fue publicado en el International Journal of Reasoning-based Intelligent Systems.",
+      "por_que_leerlo": "Es útil para quien construye herramientas de audio o procesamiento musical con inteligencia artificial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "musica",
+        "procesamiento de audio"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-method-main-melodies-complex.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1203,
+      "titulo": "Ya no hace falta ser un pais para tener programa espacial propio",
+      "resumen": "El acceso comercial a cohetes y satelites ha abaratado tanto el espacio que cualquier gobierno, empresa o incluso un grupo privado puede comprar un 'programa espacial' llave en mano. El articulo analiza que implica esto para la geopolitica cuando la capacidad orbital deja de ser monopolio de las superpotencias.",
+      "por_que_leerlo": "Entender como la privatizacion del espacio redefine el poder entre paises y abre oportunidades de negocio antes impensables.",
+      "seccion": "tecnologia",
+      "tags": [
+        "espacio",
+        "geopolitica",
+        "negocios espaciales"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 7,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1204,
+      "titulo": "Cofundador de Anthropic regala participacion accionaria a todos los ninos nacidos en EE.UU. entre 2022 y 2026",
+      "resumen": "Tom Brown, cofundador de Anthropic, esta destinando parte de su patrimonio para dar a cada nino estadounidense nacido en ese periodo una pequena participacion en la empresa, en medio del auge de valoracion de los laboratorios de IA.",
+      "por_que_leerlo": "Muestra un modelo poco comun de redistribuir la riqueza generada por el boom de la IA y plantea ideas sobre equidad y propiedad que otros fundadores podrian replicar.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "anthropic",
+        "ia",
+        "filantropia",
+        "equidad"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1205,
+      "titulo": "Exmilitares de fuerzas especiales levantan US$24,5 millones para atacar incendios con tactica militar",
+      "resumen": "La startup Prime Minute, fundada por exmilitares de fuerzas especiales, levanto US$24,5 millones para desplegar canecas autoguiadas de agua o espuma lanzadas desde el aire que buscan apagar incendios forestales cuando apenas empiezan.",
+      "por_que_leerlo": "Es un ejemplo concreto de como tecnologia y experiencia militar se convierten en un negocio escalable para resolver un problema costoso como los incendios forestales.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "inversion",
+        "emergencias",
+        "drones"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-11",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
+    {
+      "id": 1206,
+      "titulo": "Fallas criticas en drivers WiFi de MediaTek permiten saltarse WPA2 y WPA3",
+      "resumen": "Se reportaron multiples vulnerabilidades en el driver de puntos de acceso de MediaTek que permiten evadir la autenticacion WPA2 y WPA3, recuperar claves de sesion SAE y provocar denegacion de servicio antes de autenticarse, afectando chips usados en routers y dispositivos de todo el mundo.",
+      "por_que_leerlo": "Es una falla de seguridad inalambrica de alcance masivo que cualquiera con una red WiFi deberia tener en el radar para actualizar firmware.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "wifi",
+        "vulnerabilidad",
+        "mediatek"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-12",
+      "added_date": "2026-12-13 02:37",
+      "auto_generated": true
+    },
     {
       "id": 1183,
       "titulo": "Tormentas magnéticas en estrellas moribundas podrían explicar el origen de la Tierra",
