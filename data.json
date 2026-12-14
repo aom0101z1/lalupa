@@ -221,6 +221,305 @@
   ],
   "casos": [
     {
+      "id": 4010,
+      "titulo": "Ley de rescate economico entra a debate en el Congreso",
+      "categoria": "economia",
+      "fecha": "2026-12-13",
+      "descripcion": "El proyecto de Ley de Rescate del gobierno De la Espriella sera anunciado el 14 de diciembre en las plenarias de Camara y Senado, con el fin de iniciar su debate formal el 15 de diciembre, como parte de las medidas economicas impulsadas por el Ejecutivo.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/ley-de-rescate-llegara-a-plenarias-del-congreso-para-su-debate-el-15-de-diciembre-4546018",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4009,
+      "titulo": "Atentado con cilindros contra el Ejercito en El Patia, Cauca",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "Un ataque con cinco cilindros bomba lanzados desde un camion con rampas golpeo una unidad del Ejercito Nacional en El Patia, Cauca, sobre la via Panamericana. El hecho se enmarca en la persistente actividad de grupos armados en el suroccidente del pais durante el gobierno de De la Espriella.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/atentado-contra-el-ejercito-en-el-patia-cauca-lanzan-cinco-cilindros-desde-un-camion-con-rampas-sobre-la-via-panamericana/202619/",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fuerzas Militares de Colombia / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4008,
+      "titulo": "Gobierno negocia con Gilinski para salvar el ingenio La Cabana",
+      "categoria": "economia",
+      "fecha": "2026-12-13",
+      "descripcion": "El presidente Abelardo De la Espriella anuncio conversaciones con el grupo Gilinski para rescatar al ingenio azucarero La Cabana, cuya crisis afecta a cerca de 3.200 trabajadores directos e indirectos y a 957 proveedores de cana en el Valle del Cauca.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/empresas/de-la-espriella-anuncio-conversaciones-con-gilinski-para-salvar-el-ingenio-la-cabana-4546013",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Jaime Gilinski"
+      ],
+      "entidad": "Presidencia de la Republica / Grupo Gilinski",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4007,
+      "titulo": "Segundo ataque con drones del ELN en Bolivar deja cinco soldados heridos",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "Un ataque con drones cargados de explosivos del ELN contra el Batallon de Selva N.º 48 en Santa Rosa del Sur, sur de Bolivar, dejo cinco soldados heridos durante la madrugada del 13 de diciembre de 2026. Es el segundo ataque de este tipo en menos de 12 horas, atribuido a esa guerrilla contra la Primera Division del Ejercito Nacional.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/soldados-heridos-canton-santa-rosa-del-sur-bolivar-ataque-drones-eln-BB44762614",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fuerzas Militares de Colombia / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4006,
+      "titulo": "Capturan a 'Los Sprinter', banda que robaba vehiculos usando uniformes militares en via Pasto-Popayan",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "La Fiscalia General de la Nacion judicializo a cuatro personas senaladas de integrar la banda 'Los Sprinter', responsable de al menos siete hurtos violentos por cerca de $300 millones en el corredor Pasto-Popayan, utilizando uniformes similares a los de la Fuerza Publica para cometer los atracos.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/capturados-los-sprinter-robos-pasto-uniformes-militares-BA44772267",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4005,
+      "titulo": "Captura en Medellin de ciudadano frances lider de red de narcotrafico hacia Europa",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "Autoridades capturaron en Medellin al ciudadano frances Bamady Diaby, de 30 anos, senalado de liderar una red que enviaba hasta cinco toneladas mensuales de cocaina hacia Europa y el Caribe. La captura se produjo 24 horas despues de que Interpol emitiera una circular roja en su contra.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/retienen-en-medellin-a-frances-senalado-de-liderar-red-que-enviaba-hasta-cinco-toneladas-de-cocaina-al-mes-hacia-europa-y-el-caribe-3609033",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [
+        "Bamady Diaby"
+      ],
+      "entidad": "Policia Nacional / Interpol",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4004,
+      "titulo": "De la Espriella acusa a Petro de instigar atentado del frente Franco Benavides en Pasto",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-13",
+      "descripcion": "El presidente Abelardo De la Espriella envio una carta confirmando que el frente Franco Benavides esta detras del atentado en Pasto y senalo directamente al expresidente Gustavo Petro de instigarlo, afirmando que 'merece podrirse en una carcel de los Estados Unidos'. La acusacion vincula al exmandatario con un grupo armado ilegal, sin que medie aun un proceso judicial formal en su contra por este hecho especifico.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/en-carta-presidente-de-la-espriella-confirma-que-el-frente-franco-benavides-esta-detras-de-atentado-en-pasto-y-senala-a-petro-de-instigarlo-3609040",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Gustavo Petro"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16"
+    },
+    {
+      "id": 4003,
+      "titulo": "Edificio evacuado tras el terremoto en Pereira vuelve a generar emergencia por riesgo de colapso",
+      "categoria": "damnificados",
+      "fecha": "2026-12-13",
+      "descripcion": "Una edificación en Pereira que había sido evacuada por daños estructurales tras el terremoto del 10 de agosto volvió a generar una emergencia por riesgo de colapso, evidenciando que meses después persisten riesgos estructurales no resueltos para los afectados.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/emergencia-en-edificio-evacuado-por-riesgo-de-colapso-en-pereira/",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Alcaldia de Pereira",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "negativo"
+    },
+    {
+      "id": 4002,
+      "titulo": "Policía Nacional recibe cinco helicópteros Black Hawk de Estados Unidos",
+      "categoria": "internacional",
+      "fecha": "2026-12-14",
+      "descripcion": "La Policía de Colombia recibió cinco helicópteros Black Hawk UH-60 donados por Estados Unidos, en el marco del restablecimiento de relaciones bilaterales impulsado por el gobierno de Abelardo de la Espriella, según anunció el propio presidente en redes sociales.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/la-policia-colombiana-recibe-cinco-helicopteros-black-hawk-uh-60-de-estados-unidos/",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Policia Nacional / Gobierno de Estados Unidos",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4001,
+      "titulo": "Operación contra minería ilegal deja 12 capturados en Amazonas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "Una operación conjunta de las autoridades contra la minería ilegal en el Amazonas dejó 12 personas capturadas y la destrucción de cuatro dragas utilizadas para la extracción ilegal de oro. Es la segunda operación de este tipo realizada en la región en el último mes.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/operacion-contra-la-mineria-ilegal-deja-12-capturados-en-amazonas/",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fuerzas Militares de Colombia",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4000,
+      "titulo": "Gobierno impulsa exportaciones no minero-energéticas en sus primeros meses",
+      "categoria": "economia",
+      "fecha": "2026-12-14",
+      "descripcion": "El Gobierno de De la Espriella reporta un impulso a las exportaciones no minero-energéticas como parte de su estrategia económica en los primeros meses de gestión, buscando diversificar la canasta exportadora del país.",
+      "evidencia": "Reportado por IFM Noticias",
+      "fuentes": [
+        {
+          "nombre": "IFM Noticias",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGU1V3ktVkx0REM0VDFwM1hiSTRmOGhRRklMY3JXTkZCWkhmVHNIRjNsRnJubFQyMTZBMG0tLTZ5OTBCbGlDMWZlLXdWUGlvck5FVUdhV3NjWXlKX21ZVEY3YkJZNGV2QkN3RmVqMkRGd2xndjd5dUs0S2FOa3ZnMnlsYzRFS1h6aF9jbEZNR3lCcFVuV1VreFdTLWM0MmhGOV9BWTNKYUxSQl9wakRjY0VpQllhREpZUDd5TWhJUVlBbC15MWc?oc=5",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3999,
+      "titulo": "Gobierno pone en vigilancia especial a Universidad de Córdoba por alertas en contratos",
+      "categoria": "transparencia",
+      "fecha": "2026-12-13",
+      "descripcion": "El presidente Abelardo de la Espriella anunció que la Universidad de Córdoba quedó bajo vigilancia especial tras detectarse alertas en el manejo de contratos públicos, bajo el argumento de proteger los recursos públicos. La medida se enmarca en la política de austeridad y control del nuevo gobierno.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzl1R1M1N05EdXB6QXVUcGc5NXhzcnBJZEFsQUhDZC1JZ2l5RkcwV3lQVlYwZUZodnU2XzJJMzZsb3hXX1dQX010aVFSZjMwcV9TNDRoaGY5ampJbUZpenQ1dG1RdWt2RWhDeUxJeGNlNVhlc1BRXzV1UXhSSTBubkpPWnZtTVQ0d2JCZlFLVFZ0YmNhbEhyTXNXODZQYjFhYU13bmtaM3FKdXQ0OTZCQnM2c1VBUWJDbUpFSldscUU3N2VQbHFvc3JjSm5EQVh5dHVWaVlFVnN2cXBSUllneklvUmNMQTgtNjRsNGFhU1FIYm5VWlAxeFQ3NHJKX05fTERGQmlBVW9ZQdIBpAJBVV95cUxNMDRRaDdFcWZ4Q054Q3EyTTdGMWtPZE51c1A0SkpxbEY5OFFmRlJlSnZBRF9Pcnk5WGVqQjJGYnJ1R25BZzZCSDd0UGZRTFFlYzFKbXdISWJDT05MazlVek1Tc3JIZ013RGVrTmZ5QWp6bWFqXzhGTUxiWnA1YUJtY0s3MmVtbTZ6THpEaTVPNWY1TEpza1lRMlZiSWtWZjFYUU4zdXJFTkdMclMwNXdhcU5nUF9hVUxiUzZiSDFQQUpQczloX0ZOOVZ4b015dlZsTnpFUHFhblE4Vy1INUl6NnhQRVBNRmZ2SDA3YW43T2FSeHBtSS03bzJwdWtHMFhxWUtBNm1jZlRCR3BqYXk0NFhheWVPT01BQzJUbTdBWmE5TEpn?oc=5",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Universidad de Cordoba / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 3998,
+      "titulo": "Capturan a cuatro directivos de empresas de seguridad en Bogotá por armas ilegales",
+      "categoria": "seguridad",
+      "fecha": "2026-12-13",
+      "descripcion": "Autoridades investigan a dos empresas de seguridad privada en Bogotá tras hallar armas y municiones irregulares en operativos en las localidades de Kennedy y Barrios Unidos. Fueron capturados cuatro directivos de las compañías señaladas de manejo irregular de armamento.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/dos-empresas-de-seguridad-en-bogota-bajo-investigacion-por-armas-ilega",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-14 03:16",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 3997,
       "titulo": "Ataque con drones explosivos deja seis militares muertos en Norte de Santander",
       "categoria": "seguridad",
@@ -93226,8 +93525,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-13",
-    "total_casos": 3908,
+    "ultima_actualizacion": "2026-12-14",
+    "total_casos": 3921,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
