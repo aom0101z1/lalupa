@@ -221,6 +221,374 @@
   ],
   "casos": [
     {
+      "id": 4026,
+      "titulo": "OFAC depura lista Clinton pero mantiene a la familia Petro",
+      "categoria": "sanciones",
+      "fecha": "2026-12-14",
+      "descripcion": "Latam Airlines advirtio a agencias de viajes que podra vetar pasajeros incluidos en la lista Clinton de la OFAC. La medida se da despues de que la Oficina de Control de Activos Extranjeros de Estados Unidos depurara la lista, sacando a 63 personas y entidades, pero manteniendo en ella a la familia del expresidente Gustavo Petro.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/primicia-la-carta-con-la-que-latam-alerta-a-agencias-de-viajes-que-podra-vetar-a-pasajeros-de-la-lista-clinton-508294",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro"
+      ],
+      "entidad": "OFAC / Latam Airlines",
+      "estado": "Comprobado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32"
+    },
+    {
+      "id": 4025,
+      "titulo": "Ataques armados dejan 20 muertos y se reporta aumento de 140% en ataques con drones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "Segun la Defensoria del Pueblo, los ataques con drones por parte de grupos armados han aumentado un 140% desde que inicio el gobierno de Abelardo de la Espriella. En las ultimas horas, distintos ataques armados en el pais dejaron un saldo de 20 muertos.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/ataques-armados-suman-20-muertos-en-colombia-en-las-ultimas-horas",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Defensoria del Pueblo",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4024,
+      "titulo": "Cancilleria reporta ahorro del 53% por politica de austeridad",
+      "categoria": "transparencia",
+      "fecha": "2026-12-14",
+      "descripcion": "La Cancilleria de Colombia reporto una reduccion global del 53% en su gasto, resultado de las medidas de austeridad implementadas por la actual administracion para optimizar el gasto publico en la entidad.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/politica-de-austeridad-genera-ahorros-millonarios-en-la-cancilleria",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4023,
+      "titulo": "De la Espriella entre los 10 presidentes mas populares de Latinoamerica segun encuesta CB Global Data",
+      "categoria": "opinion-publica",
+      "fecha": "2026-12-14",
+      "descripcion": "La encuesta de la firma CB Global Data, realizada del 4 al 10 de diciembre en 18 naciones, ubica a Abelardo de la Espriella entre los diez presidentes con mayor aprobacion de Latinoamerica, junto a Nayib Bukele, Lula da Silva, Claudia Sheinbaum, Keiko Fujimori y Daniel Noboa, pese a registrar una leve caida en su imagen positiva durante el ultimo mes.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/de-la-espriella-presidente-mas-populares-latinoamerica-ranking-GJ44814507",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4022,
+      "titulo": "MinAmbiente investigara titulos de exploracion minera de Libero Cobre en Putumayo",
+      "categoria": "transparencia",
+      "fecha": "2026-12-14",
+      "descripcion": "El Ministerio de Ambiente respondio a una solicitud de la senadora Sandra Chindoy e informo que investigara la actividad de exploracion de la empresa minera Libero Cobre en el departamento del Putumayo, luego de alertas sobre posibles irregularidades en los titulos otorgados.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/silla-amazonia/amazonia-en-breve/minambiente-investigara-titulos-de-exploracion-de-minera-en-putumayo/",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Sandra Chindoy"
+      ],
+      "entidad": "Ministerio de Ambiente",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4021,
+      "titulo": "Gobierno evita cortes de energia en Cartagena ante crisis por El Nino",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-14",
+      "descripcion": "El gobernador de Bolivar, Dumek Turbay, agradecio al presidente Abelardo de la Espriella por gestiones que permitieron evitar cortes de energia en Cartagena en medio de la crisis energetica asociada al fenomeno de El Nino, en el marco de las medidas que el gobierno nacional viene adoptando para enfrentar la intensificacion del fenomeno climatico.",
+      "evidencia": "Reportado por PrimerTiempo.CO",
+      "fuentes": [
+        {
+          "nombre": "PrimerTiempo.CO",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGZUX0ZZMXlnUWVvTXhLbjV2elFhbDhCMmJGeEZxbDlPS3JFUUluN1FtS19INzd5Q0ZBNi1VWk93MVZTZUZ1UHpnclRVNE5RWTFGd2loMzRNNzVZTDFhMXFDUnd0MVpoakxkUnpTUUJzMVBoOVE0VUVBWkgzMjlPNUMxRml3MjZmTW1xbjlISTc0OHJkLWxZcEM3ejlTWWNIY3dLY0hHMFNNR3htbEY3SkEyMlAtamJBUXYwNkpzc3d1aHM?oc=5",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Dumek Turbay"
+      ],
+      "entidad": "Presidencia de la Republica / Gobernacion de Bolivar",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4020,
+      "titulo": "Caso UNGRD: aplazan sentencia contra Olmedo Lopez hasta 2027 por riesgos de seguridad",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-14",
+      "descripcion": "Un juez ordeno evaluar la seguridad de Olmedo Lopez en la carcel La Picota tras advertencias de su abogado defensor, quien pidio prision domiciliaria o traslado urgente alegando riesgo para su vida por compartir pabellon con personas vinculadas a los hechos de corrupcion del escandalo UNGRD sobre los cuales Lopez rinde testimonio ante la Fiscalia. La primera sentencia en su contra fue aplazada hasta 2027.",
+      "evidencia": "Reportado por Focus Noticias",
+      "fuentes": [
+        {
+          "nombre": "Focus Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbEV3UlBMMnlQYk1KNDVmb2J4cXZWLWlIMG9sSWdDcGF1M0lEeF93Xzc2RDA4YWRzS01nOHdTQ3ZFVzVUdUxkNTRWU3pxRmpFbmZVdmYwdjBlRFJZcXhwN25jUVQ4SEZ1VnQ2alFFNEs5b0hmcC1ZdU5IR016TWZlcTdzRWhxTzE3bG1Jcm9QbkhxNmd3V3l2VHRGcGl1ejl1eXZHbHhOS0hhNU0yN1lDdGlxdGVaTFViaEJCTXZSYnBINGYzLUxiODM1dmpzT3lFSjZNLVhhcERFZHBabmVqSENXR0Q0MVE4TFhJRWRZOA?oc=5",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Olmedo Lopez"
+      ],
+      "entidad": "UNGRD / Rama Judicial",
+      "estado": "Juicio",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32"
+    },
+    {
+      "id": 4019,
+      "titulo": "De la Espriella descarta negociar con grupos armados tras masacre en Padilla, Cauca con 15 muertos",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "Una masacre en Padilla, Cauca dejo al menos 15 personas fallecidas, la masacre numero 38 reportada en el pais. El presidente Abelardo de la Espriella rechazo cualquier negociacion con grupos armados, afirmando que su gobierno mantendra la ofensiva militar contra ellos ('o se someten o los doy de baja'), en medio de una jornada marcada por violencia desde la madrugada.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/de-la-espriella-rechaza-negociacion-grupos-armados-masacre-padilla-JI44805792",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Gobernacion del Cauca",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4018,
+      "titulo": "Ministro de Defensa reta a Petro a probar existencia de recursos para escudo antidrones",
+      "categoria": "recursos-publicos",
+      "fecha": "2026-12-14",
+      "descripcion": "El ministro de Defensa, Jorge Mora, respondio al expresidente Gustavo Petro exigiendole probar la existencia de recursos que, segun Petro, el gobierno anterior habria dejado apropiados para un supuesto sistema de escudo antidrones, en medio de un cruce publico sobre la gestion de dichos fondos.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/partidos-politicos/usted-no-tiene-autoridad-moral-dura-respuesta-del-ministro-de-defensa-jorge-mora-al-expresidente-gustavo-petro-por-supuesto-escudo-antidrones-3609241",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Jorge Mora",
+        "Gustavo Petro"
+      ],
+      "entidad": "Ministerio de Defensa",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32"
+    },
+    {
+      "id": 4017,
+      "titulo": "Operativo de seguridad en Manizales deja 10 capturados y 111 armas incautadas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "Durante el ultimo fin de semana, controles de seguridad en Manizales dejaron 10 personas capturadas, 111 armas cortopunzantes incautadas y 148 comparendos por comportamientos contrarios a la convivencia ciudadana.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/controles-de-seguridad-dejan-diez-capturados-y-111-armas-incautadas-en-manizales/",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4016,
+      "titulo": "Gobierno expulsa a 89 extranjeros tras operativos en el Valle de Aburrá",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "El gobierno de Abelardo de la Espriella expulso a 89 extranjeros del pais tras operativos de control migratorio y seguridad realizados en el Valle de Aburra, Antioquia.",
+      "evidencia": "Reportado por IFM Noticias",
+      "fuentes": [
+        {
+          "nombre": "IFM Noticias",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGFGdGlQZGJFWjBqYU1JRG8wSmNneThrdUwxUkhqZVJQOHJ1eXFOWU1MSlhMZnRvVUhpSzlhSFczeUJXY1MyUTNORDJacGVOaUhPXzBkVHdvdndqZzdJR0p1eUdvamdLaU84RUVNT2FxcERzTnJVSVdJcm1vQXhud1VGb0ktYk1GUDhuOGhFVEUyalhqU2JyQnhubHBxdGF0V3piUmdfbTFhLTA2UXprZzBtZnE3bUUwVnlmRmR2ei1VV3ZZRDU0R3hCcjU3MVU?oc=5",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Migracion Colombia / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4015,
+      "titulo": "Gobierno De la Espriella busca derogar reforma de aseo del gobierno Petro",
+      "categoria": "empalme",
+      "fecha": "2026-12-14",
+      "descripcion": "El Ministerio de Vivienda puso en consulta publica un proyecto para derogar el Decreto 0772 de 2026, norma sobre el servicio de aseo expedida durante el gobierno Petro, como parte de la revision de politicas heredadas del gobierno saliente.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-buscaria-tumbar-reforma-al-servicio-de-aseo-que-dejo-el-gobierno-petro-estos-son-los-cambios-508286",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Vivienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4014,
+      "titulo": "Fiscalía desarticula red de lavado de activos de $303.000 millones ligada al narcotráfico",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "La Fiscalia General judicializo a cinco personas allegadas a señalados paramilitares y narcotraficantes en Medellin y Monteria, por su presunta participacion en un entramado empresarial que habria lavado $303.000 millones provenientes del narcotrafico.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-destapo-entramado-empresarial-con-el-que-se-habria-lavado-plata-del-narcotrafico-hay-cinco-capturados-en-medellin-y-monteria-3609278",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4013,
+      "titulo": "Contratistas cercanos al Pacto Histórico embolatan hospital de $74.000 millones en Guaviare",
+      "categoria": "contratos",
+      "fecha": "2026-12-14",
+      "descripcion": "Una red de empresarios costeños vinculados a actividades electorales del Pacto Historico y con relaciones con dirigentes de esa colectividad obtuvo varios contratos publicos durante el gobierno de Gustavo Petro, entre ellos la construccion del hospital San Jose del Guaviare, proyecto de $74.617 millones que hoy enfrenta cuestionamientos por el manejo de anticipos y el bajo avance de las obras.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/los-contratistas-costenos-cercanos-al-pacto-que-tienen-embolatado-hospital-de-74000-millones-en-guaviare-AO44797601",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Hospital San Jose del Guaviare / Gobierno Petro",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32"
+    },
+    {
+      "id": 4012,
+      "titulo": "Cancillería protesta ante China por regalos entregados a través de Petro en Pereira",
+      "categoria": "diplomaticos",
+      "fecha": "2026-12-14",
+      "descripcion": "El Ministerio de Relaciones Exteriores formulo una enérgica protesta diplomatica ante la Embajada de China luego de que el expresidente Gustavo Petro afirmara que unos regalos entregados a niños afectados por el terremoto en Pereira habian sido donados por ese pais, y que acudieron a el por no tener canal oficial de dialogo con el nuevo gobierno. La nota diplomatica fue publicada este lunes de diciembre.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/cancilleria-china-petro-regalos-ninos-pereira-JO44799536",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro"
+      ],
+      "entidad": "Cancilleria de Colombia / Embajada de China",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32"
+    },
+    {
+      "id": 4011,
+      "titulo": "Extradición a EE.UU. de capturados por atentado con drones contra De la Espriella en Pasto",
+      "categoria": "seguridad",
+      "fecha": "2026-12-14",
+      "descripcion": "El Ministerio de Justicia confirmó que cuatro presuntos responsables del atentado con un dron contra el presidente Abelardo de la Espriella en Nariño, que dejó dos civiles muertos, serán extraditados a Estados Unidos. Las capturas se dieron en 96 horas mediante la Operación Escudo de la Patria, segun el ministro Ivan Cancino.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/atentado-presidente-espriella-cuatro-capturados-extradicion-estados-unidos-MP44783438",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Ivan Cancino",
+        "Luis Caviche Ulcue alias Jimmy Caregato"
+      ],
+      "entidad": "Ministerio de Justicia / Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-15 00:32",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4010,
       "titulo": "Ley de rescate economico entra a debate en el Congreso",
       "categoria": "economia",
@@ -93525,8 +93893,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-14",
-    "total_casos": 3921,
+    "ultima_actualizacion": "2026-12-15",
+    "total_casos": 3937,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
