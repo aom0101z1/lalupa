@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-14"
+    "ultima_actualizacion": "2026-12-15"
   },
   "lecturas": [
+    {
+      "id": 1219,
+      "titulo": "La economia informal esta vinculada al alza acelerada de precios de vivienda, segun estudio global",
+      "resumen": "Un estudio global encuentra que los precios de la vivienda suben mas rapido en paises donde crece la economia informal, y el efecto es mas fuerte en economias emergentes que en economias avanzadas. La investigacion sugiere que el dinero no declarado busca refugio en bienes raices, inflando los precios.",
+      "por_que_leerlo": "Explica un mecanismo concreto por el que el dinero informal infla los precios de vivienda en mercados emergentes como los latinoamericanos.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "economia informal",
+        "vivienda",
+        "mercados emergentes",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-shadow-economy-linked-house-prices.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1220,
+      "titulo": "Camiones sin conductor de Kodiak ya operan a diario en autopistas de EE.UU.",
+      "resumen": "Un camión totalmente autónomo de Kodiak AI transporta mercancía para Ikea de forma diaria en una autopista de Texas, sin operador de seguridad humano a bordo. Es el primer despliegue comercial continuo de transporte de carga completamente autónomo en vías públicas de EE.UU.",
+      "por_que_leerlo": "Muestra cómo la conducción autónoma pasó de piloto experimental a operación comercial real, una señal clave para logística y transporte.",
+      "seccion": "tecnologia",
+      "tags": [
+        "autonomia",
+        "logistica",
+        "camiones",
+        "inteligencia artificial"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1221,
+      "titulo": "Antares Nuclear levanta US$935 millones en menos de 5 meses para reactores modulares",
+      "resumen": "La startup de fisión nuclear Antares Nuclear cerró una serie D de US$465 millones, sumando US$935 millones captados en menos de cinco meses, impulsada por la demanda energética de la IA. El capital financiará el desarrollo de reactores modulares pequeños destinados inicialmente a uso militar en EE.UU.",
+      "por_que_leerlo": "Ilustra cómo el boom de la IA está acelerando la inversión privada en energía nuclear como solución al consumo eléctrico de los centros de datos.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "energia nuclear",
+        "startups",
+        "inteligencia artificial",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1222,
+      "titulo": "OpenAI lanza Skydive, uno de sus mayores saltos desde ChatGPT (sin llegar aún a Europa)",
+      "resumen": "OpenAI presentó Skydive, una nueva capacidad que la comunidad tecnológica describe como uno de los avances más importantes desde el lanzamiento de ChatGPT, generando más de 1.300 puntos y 1.100 comentarios en Hacker News. El lanzamiento no está disponible de inmediato en Europa, probablemente por restricciones regulatorias.",
+      "por_que_leerlo": "Entender qué anuncia OpenAI ayuda a anticipar hacia dónde se mueve la frontera de la IA aplicada y qué herramientas podrían llegar pronto al mercado.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ia",
+        "openai",
+        "agentes",
+        "automatizacion"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1223,
+      "titulo": "Firma de ciberseguridad de EE.UU. proveyó el código que impulsó el spyware Predator",
+      "resumen": "Una investigación de Lighthouse Reports revela que la empresa estadounidense Kryptos Logic suministró código que alimentó al software espía Predator, usado para vigilancia encubierta de periodistas y disidentes. El hallazgo expone vínculos entre proveedores de seguridad aparentemente legítimos y la industria global del spyware comercial.",
+      "por_que_leerlo": "Muestra cómo la frontera entre ciberseguridad defensiva y herramientas de vigilancia ofensiva es más borrosa de lo que parece.",
+      "seccion": "tecnologia",
+      "tags": [
+        "spyware",
+        "ciberseguridad",
+        "vigilancia",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1224,
+      "titulo": "El boom de centros de datos de IA en EE.UU. deja sin obreros a la construcción de vivienda",
+      "resumen": "La construcción masiva de centros de datos para entrenar modelos de IA compite por la misma mano de obra que necesita el sector de vivienda en EE.UU., agravando la escasez de obreros disponibles. Vecinos de estas instalaciones ya reportan sobrecostos de hasta 267% en sus facturas de electricidad en cinco años.",
+      "por_que_leerlo": "Revela un efecto colateral poco visible del auge de la IA que puede afectar precios y disponibilidad de vivienda, algo relevante para cualquier inversionista o emprendedor inmobiliario.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "centros de datos",
+        "ia",
+        "construccion",
+        "vivienda"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/empresas-y-economia/ia-ha-encontrado-nuevo-problema-eeuu-necesitan-centros-datos-que-no-quedaran-obreros-para-construir-casas"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1225,
+      "titulo": "YPF, Shell y Pluspetrol proyectan ingresos de US$3.800 millones anuales en Vaca Muerta",
+      "resumen": "El consorcio, que incluye a la estatal neuquina GyP, busca entrar al régimen de incentivos RIGI con un proyecto que contempla inversiones por US$23.000 millones durante 26 años. La meta es alcanzar 110.000 barriles diarios de petróleo a partir de 2031.",
+      "por_que_leerlo": "Es un caso concreto de cómo un régimen de incentivos fiscales puede atraer inversión petrolera multimillonaria de largo plazo en América Latina.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "energia",
+        "argentina",
+        "vaca muerta",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-ypf-estima-ingresos-por-us3800-millones-anuales-en-un-proyecto-con-shell-y-pluspetrol-que-busca-entrar-al-rigi/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1226,
+      "titulo": "El presupuesto venezolano de 2027 revela una economía cada vez más dependiente de deuda",
+      "resumen": "Los ingresos ordinarios cubrirían menos de la mitad de los recursos previstos, por lo que el resto dependerá de ingresos extraordinarios y nuevo endeudamiento. Venezuela reconoce pasivos públicos equivalentes al 242% de su PIB, una de las cifras de deuda más altas de la región.",
+      "por_que_leerlo": "Un retrato con cifras duras de cómo el gasto público descontrolado puede llevar a un país al límite de su sostenibilidad fiscal.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "venezuela",
+        "deuda publica",
+        "presupuesto",
+        "economia"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/el-presupuesto-venezolano-de-2027-anticipa-una-economia-que-necesita-mas-financiamiento/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1227,
+      "titulo": "La energía, no los chips, podría ser el verdadero límite para el crecimiento de la IA",
+      "resumen": "Deutsche Bank advierte que la capacidad de los centros de datos y el suministro eléctrico disponible podrían frenar la expansión de la inteligencia artificial antes que la escasez de semiconductores. El banco señala que esta limitación ayuda a explicar las valuaciones relativamente bajas de algunas compañías de chips.",
+      "por_que_leerlo": "Ofrece una perspectiva financiera sobre el cuello de botella energético que podría frenar la carrera de la IA en los próximos años.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "energia",
+        "centros de datos",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/tecnologia/de-los-chips-a-la-energia-el-nuevo-desafio-que-podria-frenar-el-crecimiento-de-la-ia/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1228,
+      "titulo": "Cientificos cuestionan un concepto de quimica ensenado hace casi un siglo",
+      "resumen": "Un equipo de Australia y el Reino Unido uso modelado computacional moderno para mostrar que el 'efecto inductivo', la explicacion tradicional de como se comportan los electrones dentro de las moleculas, no coincide con la evidencia en casos importantes. Los autores proponen una explicacion mas simple que podria obligar a reescribir libros de texto de quimica.",
+      "por_que_leerlo": "Muestra como un concepto basico ensenado en todo el mundo puede estar equivocado y cambiar la forma de entender la quimica.",
+      "seccion": "ciencia",
+      "tags": [
+        "quimica",
+        "educacion cientifica",
+        "electrones",
+        "modelado computacional"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1229,
+      "titulo": "Un diamante se convierte en grafito en microsegundos al ser impactado a ocho veces la velocidad del sonido",
+      "resumen": "Cientificos dispararon proyectiles de aluminio a unos 10.500 km/h contra un compuesto de diamante y observaron que, en microsegundos, parte del material se transformo en grafito, absorbiendo y disipando la energia del impacto. El hallazgo podria inspirar una nueva generacion de materiales de proteccion capaces de resistir condiciones extremas.",
+      "por_que_leerlo": "Revela un mecanismo inesperado que podria usarse para disenar blindajes y materiales de proteccion mas eficientes.",
+      "seccion": "ciencia",
+      "tags": [
+        "materiales",
+        "ingenieria",
+        "diamante",
+        "blindaje"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-13",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
+    {
+      "id": 1230,
+      "titulo": "Huesos de 45.000 anos muestran que los primeros australianos ya variaban su dieta deliberadamente",
+      "resumen": "Un analisis de huesos hallados en Australia revela que los primeros humanos cazaban deliberadamente una amplia variedad de animales hace casi 50.000 anos, usando conocimiento ecologico sofisticado para sobrevivir en un clima impredecible. El hallazgo contradice la idea de que los humanos antiguos solo diversificaban su dieta cuando escaseaban sus alimentos preferidos.",
+      "por_que_leerlo": "Cambia la idea establecida sobre como vivian y se adaptaban los primeros humanos modernos.",
+      "seccion": "ciencia",
+      "tags": [
+        "arqueologia",
+        "evolucion humana",
+        "dieta",
+        "australia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-14",
+      "added_date": "2026-12-15 08:21",
+      "auto_generated": true
+    },
     {
       "id": 1207,
       "titulo": "Científicos logran observar por primera vez el movimiento de electrones en líquidos en tiempo real",
