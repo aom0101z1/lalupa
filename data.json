@@ -221,6 +221,397 @@
   ],
   "casos": [
     {
+      "id": 4085,
+      "titulo": "Destituido e inhabilitado por 15 años exfuncionario de la Embajada de Colombia en Panamá",
+      "categoria": "diplomaticos",
+      "fecha": "2026-12-16",
+      "descripcion": "Se destapó un escándalo en la Embajada de Colombia en Panamá que derivó en la destitución e inhabilidad por 15 años de un exfuncionario diplomático. El caso se suma a los hallazgos de irregularidades en sedes diplomáticas colombianas durante el gobierno anterior.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/destapan-escandalo-en-la-embajada-de-colombia-en-panama-exfuncionario-fue-destituido-e-inhabilitado-por-15-anos/202623/",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Embajada de Colombia en Panama / Cancilleria de Colombia",
+      "estado": "Condenado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49"
+    },
+    {
+      "id": 4084,
+      "titulo": "Suecia y el PNUD lanzan programa de recuperacion economica tras el terremoto",
+      "categoria": "dineros",
+      "fecha": "2026-12-16",
+      "descripcion": "Suecia y el Programa de las Naciones Unidas para el Desarrollo (PNUD) anunciaron una alianza para apoyar la recuperacion economica de las zonas afectadas por el terremoto del 10 de agosto de 2026. Durante 18 meses se desarrollaran programas de generacion de ingresos, formacion laboral y fortalecimiento empresarial para las comunidades damnificadas.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/suecia-y-el-pnud-unen-esfuerzos-para-recuperar-la-economia-tras-el-terremoto-3609846",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "PNUD / Gobierno de Suecia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "positivo"
+    },
+    {
+      "id": 4083,
+      "titulo": "Gobierno reduce tramites de 44 dias a 44 minutos segun vicepresidente Restrepo",
+      "categoria": "transparencia",
+      "fecha": "2026-12-16",
+      "descripcion": "El vicepresidente Jose Manuel Restrepo afirmo que el Gobierno De la Espriella logro reducir el tiempo de ciertos tramites estatales de 44 dias a 44 minutos, como parte de su compromiso de destrabar el pais mediante la simplificacion de procesos administrativos.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/tramites-pasaron-de-44-dias-a-44-minutos-el-compromiso-es-destrabar-el-pais-dice-el-vicepresidente-jose-manuel-restrepo-3609878",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Jose Manuel Restrepo"
+      ],
+      "entidad": "Vicepresidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4082,
+      "titulo": "Gobierno destina $49.000 millones para 100 viviendas rurales en Providencia",
+      "categoria": "obras",
+      "fecha": "2026-12-16",
+      "descripcion": "El Gobierno Nacional anunció una inversión de más de $49.000 millones para financiar la construcción de 100 viviendas rurales en Providencia, con un costo promedio superior a los $490 millones por solución habitacional.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/infraestructura/gobierno-destina-mas-de-49-000-millones-para-financiar-100-viviendas-rurales-en-providencia-508470",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Ministerio de Vivienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4081,
+      "titulo": "Reforma tributaria daría al gobierno poder para aplazar o eliminar gastos ya aprobados por el Congreso",
+      "categoria": "economia",
+      "fecha": "2026-12-16",
+      "descripcion": "La Cámara de Representantes aprobó un primer bloque de 14 artículos de la reforma tributaria de De la Espriella que incluye una disposición que permitiría al gobierno aplazar o eliminar gastos del Presupuesto General aun cuando hayan sido previamente aprobados por el Congreso.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/gobierno-podra-aplazar-eliminar-gastos-presupuesto-aun-cuando-hayan-aprobados-congreso/",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4080,
+      "titulo": "Senador propone quitar subsidio al diésel a congresistas en debate de Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-16",
+      "descripcion": "Durante el debate de la Ley de Rescate Económico en la plenaria del Senado, el vicepresidente Alejandro Ocampo propuso que congresistas, alcaldes y altos funcionarios renuncien al subsidio al diésel para sus vehículos particulares.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/senador-alejandro-ocampo-pidio-quitar-subsidio-al-diesel-congresistassenador-alejandro",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Alejandro Ocampo"
+      ],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4079,
+      "titulo": "Gobierno anuncia $210.000 millones para SENA y puente peatonal en Córdoba",
+      "categoria": "obras",
+      "fecha": "2026-12-16",
+      "descripcion": "El gobierno nacional anunció una inversión de $210.000 millones dividida en partes iguales entre educación técnica del SENA y la construcción de un puente peatonal sobre el río Sinú en Córdoba.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/gobierno-anuncia-210000-millones-para-el-sena-y-un-puente-peatonal-en-cordoba",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4078,
+      "titulo": "Desarticulan red de narcotráfico en ocho departamentos",
+      "categoria": "seguridad",
+      "fecha": "2026-12-16",
+      "descripcion": "Autoridades desarticularon una organización de narcotráfico que operaba en Meta, Guaviare, Casanare, Boyacá, Vichada, Caquetá, Santander y Norte de Santander, en una operación atribuida al gobierno nacional.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/gobierno-desarticula-red-de-narcotrafico-que-operaba-en-ocho-departamentos",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4077,
+      "titulo": "Colombia y EE.UU. cierran acuerdo comercial de arancel cero para 81% de exportaciones",
+      "categoria": "internacional",
+      "fecha": "2026-12-16",
+      "descripcion": "El gobierno anunció el cierre de un acuerdo comercial con Estados Unidos que eximiría de aranceles al 81% de las exportaciones colombianas, incluyendo flores, confecciones, aceite de palma, esmeraldas y artesanías, eliminando el gravamen adicional del 12,5%.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/colombia-y-ee-uu-cierran-acuerdo-que-eximiria-de-aranceles-81-de-las-exportaciones-4548618",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Ministerio de Comercio, Industria y Turismo",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4076,
+      "titulo": "Corte Suprema niega libertad provisional en caso UNGRD a Manrique y Manzur",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-16",
+      "descripcion": "La Sala de Casación Penal de la Corte Suprema de Justicia confirmó la negativa a conceder libertad provisional a Wadith Manzur y Karen Astrith Manrique Olarte, procesados por cohecho impropio en el escándalo de la UNGRD, al determinar que no se cumplen los términos legales para ese beneficio.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/wadith-manzur-y-karen-manrique-seguiran-en-prision-por-caso-ungrd-IN44943874",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Karen Manrique",
+        "Wadith Manzur"
+      ],
+      "entidad": "UNGRD / Corte Suprema de Justicia",
+      "estado": "Juicio",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49"
+    },
+    {
+      "id": 4075,
+      "titulo": "Plataformas del gobierno sufren ciberataque de varias semanas",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-16",
+      "descripcion": "Mediante comunicado oficial, el gobierno de De la Espriella confirmó que plataformas digitales estatales fueron blanco de un ataque cibernético sostenido durante varias semanas, sin precisar aún el alcance ni los responsables.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/plataformas-del-gobierno-de-colombia-sufrieron-un-ataque-cibernetico-por-semanas-comunicado-oficial/202610/",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4074,
+      "titulo": "Publican hoja de vida de nuevo candidato a embajada en Guatemala",
+      "categoria": "gabinete",
+      "fecha": "2026-12-16",
+      "descripcion": "La Cancilleria de Colombia publico la hoja de vida de William de Jesus Soto como candidato a embajador en Guatemala, cumpliendo el requisito de publicidad previo a la expedicion del decreto formal de nombramiento bajo el gobierno de Abelardo de la Espriella.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/publican-hoja-de-vida-de-william-de-jesus-soto-para-embajada-en-guatemala-4548337",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "William de Jesus Soto"
+      ],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4073,
+      "titulo": "Fiscalia pide investigar a Ivan Cepeda por financiacion irregular de campana del Pacto Historico",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-16",
+      "descripcion": "La Fiscalia General de la Nacion envio copias a la Corte Suprema de Justicia para que determine si existe merito para investigar al senador Ivan Cepeda por presuntas irregularidades en la financiacion de su campana en la consulta del Pacto Historico, celebrada el 26 de octubre de 2025. El fiscal Jose Ignacio Arias Ciro, de la Direccion Especializada contra la Corrupcion, lidero la actuacion.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/fiscalia-compulsa-copias-ivan-cepeda-corte-suprema-LN44944285",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Ivan Cepeda",
+        "Jose Ignacio Arias Ciro"
+      ],
+      "entidad": "Fiscalia General de la Nacion / Corte Suprema de Justicia",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49"
+    },
+    {
+      "id": 4072,
+      "titulo": "Gobierno reporta mas de 1.000 deportaciones de migrantes irregulares",
+      "categoria": "seguridad",
+      "fecha": "2026-12-16",
+      "descripcion": "Pulzo reporta que bajo el gobierno de Abelardo de la Espriella se han ejecutado mas de 1.000 deportaciones de extranjeros en situacion irregular, como parte de la politica de control migratorio del nuevo gobierno.",
+      "evidencia": "Reportado por Pulzo",
+      "fuentes": [
+        {
+          "nombre": "Pulzo",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjgwZ2hSOERfX1pzMXJJdTZhdUN0am1USXZVZGZYVUJabzBzVjRXNEd2ZlRrMHZNSVRFcWlTbzM1NWUwY3d2S1I2dGI5c3hiVXgwRl9MWlhQem56anNBNlpSUzdLMkVXeG5aWnVmSEUtUmJrUERYTHJsb2lNazU1Y2FGRGNkVUo0cUQzODJXcXYyazF4ci1JQy1fU2xXRlFRamUwd2M3TTFWSi1NQmVkdjFrSWwzeVFaeHJMMGI5QzdoVmV3a0tQVGNmSkpWa2lFUWx1ZlhLMGRFNHfSAeABQVVfeXFMT0g3LVFTUVY5VEZmQmExN3FMaTlVV2RRVkRYdEFfdHlzMm5ST1dNTjhhQ0tlWlNFdmJRR2MwbkdsQjdRZnlRT2F0MVdJMHh0VFp6UnNKdUpDOEhXY1h3S0R5SlgtNlJjaWVweFVpTVJQcU1Da092dm11U3BSSjNNb1cyWHFqX1FIVWFaaVl3cFVIUEFITElhOWRxR01ITWJfQ1RfWXJUX2NLSC1Na0ZIazlLUlFsZV8yMUJwTXV5dHRGNHVTaElHX1hxYTdTM0xYT3RrWkFzSXlucnB4MXhDZjg?oc=5",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Migracion Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4071,
+      "titulo": "Posesion de nuevo embajador de Colombia ante Qatar",
+      "categoria": "internacional",
+      "fecha": "2026-12-16",
+      "descripcion": "Jaime Alberto Ochoa Munoz, empresario barranquillero, se poseciono como embajador de Colombia ante Qatar mediante el Decreto 1920 del 11 de diciembre de 2026, expedido por el Ministerio de Relaciones Exteriores. Su mision incluye impulsar la llegada de inversiones al pais.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/16/se-posesiono-jaime-alberto-ochoa-munoz-como-embajador-de-colombia-ante-qatar-debera-impulsar-la-llegada-de-inversiones-al-pais/",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Jaime Alberto Ochoa Munoz"
+      ],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4070,
+      "titulo": "Postobon entrega Plaza Renacer para comerciantes afectados por el sismo en Pereira",
+      "categoria": "avances",
+      "fecha": "2026-12-16",
+      "descripcion": "En alianza con Asobares y la Alcaldia de Pereira, Postobon entrego la Plaza Renacer, un espacio gastronomico para comerciantes afectados por el terremoto, con un aporte privado de $780 millones.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/empresas/postobon-entrego-la-plaza-renacer-en-pereira-un-apoyo-a-comerciantes-afectados-tras-el-sismo-4548543",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Postobon / Alcaldia de Pereira / Asobares",
+      "estado": "Comprobado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "positivo"
+    },
+    {
+      "id": 4069,
+      "titulo": "Ejercito incauta 1.6 toneladas de marihuana en el rio Caqueta",
+      "categoria": "seguridad",
+      "fecha": "2026-12-16",
+      "descripcion": "El Ejercito Nacional incauto 1.6 toneladas de marihuana transportada en 16 canecas por el rio Caqueta, en un operativo en Puerto Santander. El cargamento equivalia a cerca de 320.000 dosis personales y dejo dos personas capturadas en flagrancia, segun reporto el presidente Abelardo de la Espriella.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/video-incautan-toneladas-marihuana-transportada-canecas-rio-caqueta-dos-personas-capturadas-NL44927578",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-16 23:49",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4068,
       "titulo": "Incautan semisumergible con el mayor cargamento de cocaína del año en el Pacífico",
       "categoria": "seguridad",
@@ -94872,7 +95263,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-16",
-    "total_casos": 3979,
+    "total_casos": 3996,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
