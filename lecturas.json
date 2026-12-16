@@ -23,9 +23,284 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-15"
+    "ultima_actualizacion": "2026-12-16"
   },
   "lecturas": [
+    {
+      "id": 1231,
+      "titulo": "Cristales más antiguos de la Tierra reescriben la historia del origen del planeta",
+      "resumen": "El análisis de circones de más de 4.000 millones de años hallados en Australia Occidental revela que la Tierra ya formaba continentes y reciclaba su corteza mucho antes de lo que se pensaba. Esto sugiere que ambientes habitables pudieron surgir extremadamente temprano en la historia del planeta.",
+      "por_que_leerlo": "Cambia lo que se creía sobre cuándo empezó a ser habitable la Tierra, con evidencia geoquímica directa.",
+      "seccion": "ciencia",
+      "tags": [
+        "geologia",
+        "origen de la tierra",
+        "evidencia",
+        "ciencia planetaria"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1232,
+      "titulo": "El telescopio Roman de la NASA logra bloquear el 99,9999% de la luz de una estrella",
+      "resumen": "El telescopio espacial Nancy Grace Roman demostró una capacidad sin precedentes para bloquear la luz de una estrella, dejando pasar solo una fracción mínima, lo que podría permitir fotografiar planetas antes invisibles. El avance sienta las bases para futuras misiones que busquen mundos similares a la Tierra y señales de vida.",
+      "por_que_leerlo": "Es un salto técnico concreto que acerca la posibilidad real de fotografiar planetas habitables fuera del sistema solar.",
+      "seccion": "ciencia",
+      "tags": [
+        "espacio",
+        "telescopios",
+        "exoplanetas",
+        "nasa"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1233,
+      "titulo": "Los costos de Wikipedia se triplican por la demanda de hardware que genera la IA",
+      "resumen": "La Fundación Wikimedia debe pagar mucho más para operar sus 2.500 servidores propios, ya que el auge de los centros de datos de IA disparó los precios del hardware mientras el scraping masivo de bots satura sus sistemas. El caso muestra cómo el boom de la inteligencia artificial está encareciendo la infraestructura de internet incluso para proyectos sin fines de lucro.",
+      "por_que_leerlo": "Muestra con cifras reales cómo el boom de la IA está encareciendo la infraestructura de internet para todos, no solo para las grandes tecnológicas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "infraestructura",
+        "wikipedia",
+        "costos"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1234,
+      "titulo": "Allstate confirma que un apagón masivo de sus sistemas fue causado por ciberataques con IA",
+      "resumen": "La aseguradora Allstate admitió que una interrupción tecnológica masiva en sus sistemas fue resultado de ciberataques impulsados por inteligencia artificial, aunque afirma que no espera un impacto financiero material. La compañía continúa investigando el alcance total del incidente.",
+      "por_que_leerlo": "Un caso real y documentado de cómo la IA ya se usa como arma ofensiva contra infraestructura corporativa crítica.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "inteligencia artificial",
+        "ciberataques",
+        "empresas"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1235,
+      "titulo": "Un nuevo tipo de ciberataque apunta directamente a los agentes de codificación con IA",
+      "resumen": "Un virus recientemente descubierto altera los archivos de configuración que los agentes de IA leen cada vez que inician una sesión de trabajo, abriendo una nueva superficie de ataque específica para herramientas de programación asistida por IA. El hallazgo expone un riesgo poco conocido para desarrolladores que dependen de agentes autónomos para escribir código.",
+      "por_que_leerlo": "Si usas agentes de IA para programar, este es exactamente el tipo de vulnerabilidad que deberías conocer antes de que te afecte.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "agentes ia",
+        "programacion",
+        "vulnerabilidades"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1236,
+      "titulo": "Freebuff levanta US$15 millones apostando a que la publicidad financie herramientas de IA gratis",
+      "resumen": "La startup, respaldada por Y Combinator, ya tiene 1 millon de usuarios y una tasa de ingresos anual de US$7,5 millones gracias a un modelo que ofrece herramientas de inteligencia artificial gratuitas financiadas con anuncios en vez de suscripciones.",
+      "por_que_leerlo": "Presenta un modelo de negocio alternativo para monetizar productos de IA sin cobrar directamente al usuario final.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "modelo de negocio",
+        "inteligencia artificial",
+        "publicidad"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1237,
+      "titulo": "Investigador libera una vulnerabilidad critica de iOS tras el silencio de Apple",
+      "resumen": "Un investigador de seguridad publico un exploit de dia cero para iOS despues de que Apple no respondiera a su reporte, generando casi 2.000 votos y cerca de mil comentarios en Hacker News. El caso reaviva el debate sobre los tiempos de respuesta de las grandes tecnologicas ante fallas de seguridad reportadas por terceros.",
+      "por_que_leerlo": "Alerta sobre como responden (o no) las grandes tecnologicas a reportes de seguridad y que implica para millones de usuarios de iPhone.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "ios",
+        "vulnerabilidad",
+        "dia cero"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://github.com/lostfnm/hotd0g"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1238,
+      "titulo": "Prueba con 20 modelos de IA muestra que incluso el mejor robot falla mas de la mitad de las veces",
+      "resumen": "Una evaluacion comparo 20 modelos de inteligencia artificial aplicados a robots y encontro que, pese a los avances recientes, incluso el sistema con mejor desempeno falla en mas del 50% de las tareas asignadas. El resultado contrasta con las demostraciones virales que sugieren que la robotica con IA ya esta lista para la vida cotidiana.",
+      "por_que_leerlo": "Pone en perspectiva, con datos concretos, que tan lejos esta realmente la robotica con IA de cumplir las promesas que se ven en los videos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "robotica",
+        "inteligencia artificial",
+        "evaluacion"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1239,
+      "titulo": "Un tiburón toro revela que el Canal de Panamá se está volviendo más salado",
+      "resumen": "El hallazgo de un tiburón toro joven en el lago Gatún, la mayor fuente de agua dulce de Panamá, evidencia una transformación ecológica: el agua se vuelve cada vez más salina. El fenómeno amenaza tanto el ecosistema como la navegación por una de las rutas comerciales más importantes del mundo.",
+      "por_que_leerlo": "Un dato biológico inesperado destapa un riesgo real para el comercio marítimo global.",
+      "seccion": "ciencia",
+      "tags": [
+        "canal de panama",
+        "salinidad",
+        "comercio maritimo",
+        "ecosistema"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/un-tiburon-revela-una-nueva-amenaza-para-el-canal-de-panama-4547727"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1240,
+      "titulo": "La inflación de Argentina toca su nivel más bajo bajo el gobierno de Milei",
+      "resumen": "Los precios al consumidor subieron 1,5% en noviembre frente a octubre, por debajo del 1,7% estimado por los analistas consultados por Bloomberg. Es el registro mensual más bajo desde que Javier Milei asumió la presidencia.",
+      "por_que_leerlo": "Un dato concreto para seguir el experimento de ajuste económico más observado de América Latina.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "argentina",
+        "inflacion",
+        "milei",
+        "economia"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/inflacion-en-argentina-de-noviembre-4547676"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1241,
+      "titulo": "Reverdecer lotes vacíos reduce el crimen en los barrios durante una década o más",
+      "resumen": "Un estudio en Filadelfia encontró que limpiar y 'verdear' terrenos baldíos reduce las tasas de violencia y delincuencia en las zonas circundantes. Los beneficios de esta intervención urbana persisten incluso una década después de realizada.",
+      "por_que_leerlo": "Muestra una intervención urbana barata y medible que reduce el crimen a largo plazo, respaldada por evidencia de una década.",
+      "seccion": "ciencia",
+      "tags": [
+        "crimen",
+        "urbanismo",
+        "seguridad",
+        "evidencia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-greening-vacant-philly-lots-neighborhood.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1242,
+      "titulo": "Un aminoácido barato reduce drásticamente el daño del Alzheimer en ratones",
+      "resumen": "Investigadores de la Universidad Kindai hallaron que la administración oral de arginina, un aminoácido económico y ampliamente disponible, redujo la acumulación de proteínas amiloides tóxicas en dos modelos animales de Alzheimer. El hallazgo abre una vía de bajo costo para futuras terapias contra la enfermedad.",
+      "por_que_leerlo": "Presenta una posible intervención barata y accesible contra el Alzheimer, respaldada por evidencia en dos modelos animales.",
+      "seccion": "ciencia",
+      "tags": [
+        "alzheimer",
+        "salud",
+        "neurociencia",
+        "suplementos"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-16 05:00",
+      "auto_generated": true
+    },
     {
       "id": 1219,
       "titulo": "La economia informal esta vinculada al alza acelerada de precios de vivienda, segun estudio global",

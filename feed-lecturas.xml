@@ -6,7 +6,103 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:21:14 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:58 -0000</lastBuildDate>
+    <item>
+      <title>Cristales más antiguos de la Tierra reescriben la historia del origen del planeta</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261212075415.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1231</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>El análisis de circones de más de 4.000 millones de años hallados en Australia Occidental revela que la Tierra ya formaba continentes y reciclaba su corteza mucho antes de lo que se pensaba. Esto sugiere que ambientes habitables pudieron surgir extremadamente temprano en la historia del planeta. Por que leerlo: Cambia lo que se creía sobre cuándo empezó a ser habitable la Tierra, con evidencia geoquímica directa. (ScienceDaily, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>El telescopio Roman de la NASA logra bloquear el 99,9999% de la luz de una estrella</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261212012812.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1232</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>El telescopio espacial Nancy Grace Roman demostró una capacidad sin precedentes para bloquear la luz de una estrella, dejando pasar solo una fracción mínima, lo que podría permitir fotografiar planetas antes invisibles. El avance sienta las bases para futuras misiones que busquen mundos similares a la Tierra y señales de vida. Por que leerlo: Es un salto técnico concreto que acerca la posibilidad real de fotografiar planetas habitables fuera del sistema solar. (ScienceDaily, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Los costos de Wikipedia se triplican por la demanda de hardware que genera la IA</title>
+      <link>https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/</link>
+      <guid isPermaLink="false">lalupa-lectura-1233</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>La Fundación Wikimedia debe pagar mucho más para operar sus 2.500 servidores propios, ya que el auge de los centros de datos de IA disparó los precios del hardware mientras el scraping masivo de bots satura sus sistemas. El caso muestra cómo el boom de la inteligencia artificial está encareciendo la infraestructura de internet incluso para proyectos sin fines de lucro. Por que leerlo: Muestra con cifras reales cómo el boom de la IA está encareciendo la infraestructura de internet para todos, no solo para las grandes tecnológicas. (Ars Technica, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Allstate confirma que un apagón masivo de sus sistemas fue causado por ciberataques con IA</title>
+      <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="false">lalupa-lectura-1234</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>La aseguradora Allstate admitió que una interrupción tecnológica masiva en sus sistemas fue resultado de ciberataques impulsados por inteligencia artificial, aunque afirma que no espera un impacto financiero material. La compañía continúa investigando el alcance total del incidente. Por que leerlo: Un caso real y documentado de cómo la IA ya se usa como arma ofensiva contra infraestructura corporativa crítica. (TechCrunch, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un nuevo tipo de ciberataque apunta directamente a los agentes de codificación con IA</title>
+      <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link>
+      <guid isPermaLink="false">lalupa-lectura-1235</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un virus recientemente descubierto altera los archivos de configuración que los agentes de IA leen cada vez que inician una sesión de trabajo, abriendo una nueva superficie de ataque específica para herramientas de programación asistida por IA. El hallazgo expone un riesgo poco conocido para desarrolladores que dependen de agentes autónomos para escribir código. Por que leerlo: Si usas agentes de IA para programar, este es exactamente el tipo de vulnerabilidad que deberías conocer antes de que te afecte. (TechCrunch, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Freebuff levanta US$15 millones apostando a que la publicidad financie herramientas de IA gratis</title>
+      <link>https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/</link>
+      <guid isPermaLink="false">lalupa-lectura-1236</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La startup, respaldada por Y Combinator, ya tiene 1 millon de usuarios y una tasa de ingresos anual de US$7,5 millones gracias a un modelo que ofrece herramientas de inteligencia artificial gratuitas financiadas con anuncios en vez de suscripciones. Por que leerlo: Presenta un modelo de negocio alternativo para monetizar productos de IA sin cobrar directamente al usuario final. (TechCrunch, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Investigador libera una vulnerabilidad critica de iOS tras el silencio de Apple</title>
+      <link>https://github.com/lostfnm/hotd0g</link>
+      <guid isPermaLink="false">lalupa-lectura-1237</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un investigador de seguridad publico un exploit de dia cero para iOS despues de que Apple no respondiera a su reporte, generando casi 2.000 votos y cerca de mil comentarios en Hacker News. El caso reaviva el debate sobre los tiempos de respuesta de las grandes tecnologicas ante fallas de seguridad reportadas por terceros. Por que leerlo: Alerta sobre como responden (o no) las grandes tecnologicas a reportes de seguridad y que implica para millones de usuarios de iPhone. (Hacker News, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Prueba con 20 modelos de IA muestra que incluso el mejor robot falla mas de la mitad de las veces</title>
+      <link>https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces</link>
+      <guid isPermaLink="false">lalupa-lectura-1238</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Una evaluacion comparo 20 modelos de inteligencia artificial aplicados a robots y encontro que, pese a los avances recientes, incluso el sistema con mejor desempeno falla en mas del 50% de las tareas asignadas. El resultado contrasta con las demostraciones virales que sugieren que la robotica con IA ya esta lista para la vida cotidiana. Por que leerlo: Pone en perspectiva, con datos concretos, que tan lejos esta realmente la robotica con IA de cumplir las promesas que se ven en los videos. (Xataka, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un tiburón toro revela que el Canal de Panamá se está volviendo más salado</title>
+      <link>https://www.larepublica.co/globoeconomia/un-tiburon-revela-una-nueva-amenaza-para-el-canal-de-panama-4547727</link>
+      <guid isPermaLink="false">lalupa-lectura-1239</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>El hallazgo de un tiburón toro joven en el lago Gatún, la mayor fuente de agua dulce de Panamá, evidencia una transformación ecológica: el agua se vuelve cada vez más salina. El fenómeno amenaza tanto el ecosistema como la navegación por una de las rutas comerciales más importantes del mundo. Por que leerlo: Un dato biológico inesperado destapa un riesgo real para el comercio marítimo global. (La Republica, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>La inflación de Argentina toca su nivel más bajo bajo el gobierno de Milei</title>
+      <link>https://www.larepublica.co/globoeconomia/inflacion-en-argentina-de-noviembre-4547676</link>
+      <guid isPermaLink="false">lalupa-lectura-1240</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Los precios al consumidor subieron 1,5% en noviembre frente a octubre, por debajo del 1,7% estimado por los analistas consultados por Bloomberg. Es el registro mensual más bajo desde que Javier Milei asumió la presidencia. Por que leerlo: Un dato concreto para seguir el experimento de ajuste económico más observado de América Latina. (La Republica, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Reverdecer lotes vacíos reduce el crimen en los barrios durante una década o más</title>
+      <link>https://phys.org/news/2026-12-greening-vacant-philly-lots-neighborhood.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1241</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Un estudio en Filadelfia encontró que limpiar y 'verdear' terrenos baldíos reduce las tasas de violencia y delincuencia en las zonas circundantes. Los beneficios de esta intervención urbana persisten incluso una década después de realizada. Por que leerlo: Muestra una intervención urbana barata y medible que reduce el crimen a largo plazo, respaldada por evidencia de una década. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Un aminoácido barato reduce drásticamente el daño del Alzheimer en ratones</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261214203101.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1242</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Investigadores de la Universidad Kindai hallaron que la administración oral de arginina, un aminoácido económico y ampliamente disponible, redujo la acumulación de proteínas amiloides tóxicas en dos modelos animales de Alzheimer. El hallazgo abre una vía de bajo costo para futuras terapias contra la enfermedad. Por que leerlo: Presenta una posible intervención barata y accesible contra el Alzheimer, respaldada por evidencia en dos modelos animales. (ScienceDaily, 3 min, interes 7/10)</description>
+    </item>
     <item>
       <title>La economia informal esta vinculada al alza acelerada de precios de vivienda, segun estudio global</title>
       <link>https://phys.org/news/2026-12-shadow-economy-linked-house-prices.html</link>
@@ -390,102 +486,6 @@
       <pubDate>Sat, 12 Dec 2026 04:02:00 -0000</pubDate>
       <category>Tecnología</category>
       <description>Discord presento Phoenix, un nuevo cliente de escritorio construido en Rust que reemplaza la base de Electron usada hasta ahora. La compania promete tiempos de carga mas rapidos y un menor consumo de memoria para los usuarios. Por que leerlo: Util para quienes construyen aplicaciones de escritorio y quieren entender las ventajas de abandonar Electron por Rust. (Ars Technica, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Una vulnerabilidad critica de Windows ya es explotada en masa por docenas de atacantes</title>
-      <link>https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/</link>
-      <guid isPermaLink="false">lalupa-lectura-1171</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un fallo critico en Windows, bautizado NemesIIS, esta siendo explotado activamente por decenas de grupos de hackers distintos. Miles de organizaciones ya fueron comprometidas y muchas ni siquiera lo saben porque el ataque no deja rastros evidentes. Por que leerlo: Si administras servidores Windows, esta es una alerta que debes atender hoy mismo antes de que te toque a ti. (Ars Technica, 5 min, interes 9/10)</description>
-    </item>
-    <item>
-      <title>IA analiza 400.000 publicaciones de Reddit y descubre efectos secundarios ocultos de Ozempic</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261209015451.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1172</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Investigadores usaron inteligencia artificial para analizar mas de 400.000 publicaciones de Reddit sobre usuarios de Ozempic, Wegovy, Mounjaro y Zepbound, hallando sintomas como irregularidades menstruales, escalofrios, sofocos y fatiga que podrian estar subrepresentados en los ensayos clinicos oficiales. Por que leerlo: Muestra como el analisis de datos de redes sociales con IA puede detectar senales de seguridad farmaceutica que los ensayos clinicos tradicionales pasan por alto. (ScienceDaily, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Cientificos explican por que un terremoto puede desencadenar otro a miles de kilometros de distancia</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261208005146.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1173</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Nuevas simulaciones muestran que las ondas sismicas que atraviesan una falla pueden aumentar la presion de fluidos dentro de la roca, debilitandola gradualmente sin causar una ruptura inmediata. Esta vulnerabilidad puede persistir mucho despues de que las ondas se disipan, lo que explicaria sismos retrasados y aparentemente desconectados entre si. Por que leerlo: Resuelve un misterio geologico de larga data con un mecanismo fisico concreto respaldado por simulaciones. (ScienceDaily, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Rocket Money paga US$27,5 millones por impedir que sus usuarios cancelaran sus propias suscripciones</title>
-      <link>https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/</link>
-      <guid isPermaLink="false">lalupa-lectura-1174</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La app que promete ayudar a cancelar suscripciones no deseadas obligaba a sus propios usuarios a navegar hasta 15 pantallas para darse de baja, segun la FTC. La compania acepto pagar US$27,5 millones para cerrar el caso sin admitir responsabilidad. Por que leerlo: Una leccion clara de como el diseno 'oscuro' en productos digitales puede volverse contra la reputacion y el bolsillo de una startup. (TechCrunch, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Sistemas de inmigracion de varios paises exponian pasaportes y datos de viaje de millones de personas</title>
-      <link>https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/</link>
-      <guid isPermaLink="false">lalupa-lectura-1175</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un investigador de seguridad encontro que los sistemas de inmigracion de varios paises estaban expuestos en internet, filtrando registros con pasaportes y datos de viaje de millones de personas. Las fallas ya fueron corregidas tras ser reportadas. Por que leerlo: Un recordatorio concreto de cuan fragiles pueden ser los sistemas gubernamentales que manejan datos sensibles, util para quien construye o evalua seguridad en productos digitales. (TechCrunch, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>GitLab envia sin querer una inyeccion de prompt maliciosa a todas sus instancias</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <guid isPermaLink="false">lalupa-lectura-1176</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un fallo en GitLab provoco que una inyeccion de prompt se distribuyera automaticamente a todas las instancias de la plataforma, afectando a los asistentes de IA integrados. El incidente expone los riesgos de seguridad que surgen cuando las herramientas de desarrollo incorporan agentes de IA con permisos amplios. Por que leerlo: Un caso real que muestra por que la seguridad de los agentes de IA en herramientas de desarrollo todavia tiene huecos criticos. (Hacker News, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>China presenta una maquina de inspeccion por rayos X con precision de 0,1 nanometros, el tamano de un atomo de hidrogeno</title>
-      <link>https://www.xataka.com/componentes/academia-china-ciencias-acaba-presentar-maquina-inspeccion-rayos-x-precision-0-1-nm-tamano-solo-atomo-hidrogeno</link>
-      <guid isPermaLink="false">lalupa-lectura-1177</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>La Academia China de Ciencias completo un proyecto estrategico de cinco anos y presento un equipo de inspeccion por rayos X capaz de medir con una precision de ±0,1 nanometros. El logro, validado en el sincrotron de Shanghai, podria tener aplicaciones clave en semiconductores e ingenieria de precision. Por que leerlo: Un avance de ingenieria con cifras concretas que anticipa mejoras en la fabricacion de chips y materiales a escala atomica. (Xataka, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Agentes de IA para comprar en linea podrian cambiar como las empresas ganan y retienen clientes</title>
-      <link>https://phys.org/news/2026-12-ai-powered-businesses-customers.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1178</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Investigadores analizan como los agentes de compras con inteligencia artificial podrian reemplazar el proceso manual de comparar tiendas, resenas y precios: bastaria con decirle al agente el presupuesto y las necesidades para que haga la busqueda y la decision de compra. El estudio plantea implicaciones directas para como deben competir los negocios cuando el cliente ya no navega directamente sus sitios web. Por que leerlo: Anticipa un cambio en las reglas del comercio electronico que todo negocio digital debera enfrentar pronto. (Phys.org, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Descubren el primer 'planeta que desaparece', inclinado por la gravedad de un vecino invisible</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261209060225.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1179</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Astronomos hallaron un planeta gigante y abrasador cuya orbita esta siendo inclinada dramaticamente por la gravedad de un cuerpo vecino aun no detectado. El planeta dejara de ser visible mediante transitos durante decadas, lo que ofrece pistas sobre como se forman y migran los planetas gigantes. Por que leerlo: Es un hallazgo que desafia la forma estandar de detectar exoplanetas y revela dinamicas orbitales poco comunes. (ScienceDaily, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Espirulina modificada con luz se convierte en fuente de vitamina B12 comparable a la carne</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261209014632.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1180</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Cientificos lograron, manipulando las condiciones de luz, transformar la espirulina en una fuente sostenible de vitamina B12 biologicamente activa que rivaliza con la carne de res. El avance podria ayudar a combatir una deficiencia nutricional que afecta a mas de mil millones de personas, reduciendo la dependencia de carne y lacteos. Por que leerlo: Presenta una solucion concreta y escalable a un problema nutricional global respaldada por evidencia cientifica. (ScienceDaily, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Hallan en la Fosa de las Marianas las erupciones volcanicas submarinas explosivas mas profundas registradas</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261208005148.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1181</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Una expedicion con un submarino robotico descubrio evidencia de erupciones volcanicas explosivas en el punto mas profundo del oceano, en una zona donde las condiciones se consideraban generalmente desfavorables para la formacion de magma. El hallazgo rompe supuestos previos sobre donde puede ocurrir actividad volcanica submarina. Por que leerlo: Cambia lo que se creia sobre los limites fisicos del vulcanismo en las profundidades oceanicas. (ScienceDaily, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Eric Schmidt compro una empresa de cohetes casi en quiebra y hoy tiene un respaldo de pedidos de US$7.000 millones</title>
-      <link>https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/</link>
-      <guid isPermaLink="false">lalupa-lectura-1182</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Relativity Space estuvo al borde del colapso antes de que Eric Schmidt tomara el control de la compania. Hoy acumula un backlog de contratos por US$7.000 millones, en medio de una demanda global de capacidad de lanzamiento que supera la oferta disponible. Por que leerlo: Una historia de rescate corporativo que muestra como el capital y el liderazgo correcto pueden revivir un negocio al borde de la quiebra. (Ars Technica, 5 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>
