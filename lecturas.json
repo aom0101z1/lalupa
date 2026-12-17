@@ -27,6 +27,282 @@
   },
   "lecturas": [
     {
+      "id": 1267,
+      "titulo": "Vulnerabilidad 'DirtyWrap' permite escalar privilegios en todos los kernels Linux desde la version 4.20",
+      "resumen": "Un investigador reveló una falla bautizada 'DirtyWrap' que permite escalamiento de privilegios en practicamente cualquier version del kernel Linux desde 4.20 (2018) hasta las mas recientes. La publicacion acumulo 573 puntos y 243 comentarios en Hacker News, senal de la magnitud del problema para servidores, nubes y dispositivos embebidos en todo el mundo.",
+      "por_que_leerlo": "Si administras cualquier servidor o infraestructura en la nube basada en Linux, necesitas saber que parchar de inmediato.",
+      "seccion": "tecnologia",
+      "tags": [
+        "linux",
+        "seguridad",
+        "vulnerabilidad",
+        "kernel"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 9,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1268,
+      "titulo": "Cultivan corazones humanizados en embriones de cerdo para enfrentar la escasez de donantes",
+      "resumen": "Investigadores desarrollaron un metodo que usa embriones de cerdo geneticamente modificados para crecer corazones humanizados, buscando resolver la escasez de organos donantes: hoy solo cerca del 10% de los pacientes con falla cardiaca terminal recibe un transplante. El enfoque busca ademas reducir el riesgo de rechazo inmunologico que limita el uso de corazones porcinos tradicionales.",
+      "por_que_leerlo": "Muestra una posible solucion biotecnologica a uno de los mayores cuellos de botella de la medicina moderna: la falta de organos para transplante.",
+      "seccion": "ciencia",
+      "tags": [
+        "biotecnologia",
+        "transplantes",
+        "medicina",
+        "organos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1269,
+      "titulo": "Confirman experimentalmente que la contextualidad cuantica persiste a gran escala",
+      "resumen": "Un experimento demostro que los sistemas cuanticos no pueden tener valores fijos preexistentes para todas sus propiedades medibles, confirmando el fenomeno de contextualidad incluso en sistemas mas grandes de lo esperado. El hallazgo refuerza un pilar teorico de la mecanica cuantica con implicaciones directas para el desarrollo de tecnologias cuanticas.",
+      "por_que_leerlo": "Explica con evidencia experimental uno de los limites mas profundos de la realidad fisica, clave para entender hacia donde va la computacion cuantica.",
+      "seccion": "ciencia",
+      "tags": [
+        "fisica cuantica",
+        "mecanica cuantica",
+        "contextualidad",
+        "computacion cuantica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1270,
+      "titulo": "Astronomos hallan por accidente la galaxia quimicamente mas primitiva jamas observada",
+      "resumen": "Un equipo de astronomos descubrio de forma inesperada una galaxia compuesta casi en su totalidad por hidrogeno y helio, los elementos originales del Big Bang, con niveles minimos de elementos pesados. El hallazgo podria revelar como se formaron las primeras estrellas del universo y obligar a revisar modelos sobre la evolucion temprana del cosmos.",
+      "por_que_leerlo": "Ofrece una ventana casi directa a las condiciones del universo recien nacido, algo extremadamente raro de observar hoy.",
+      "seccion": "ciencia",
+      "tags": [
+        "astronomia",
+        "big bang",
+        "galaxias",
+        "cosmologia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1271,
+      "titulo": "Bacterias modificadas geneticamente producen un supermaterial tan resistente como el metal",
+      "resumen": "Un equipo de cientificos modifico geneticamente bacterias para cultivar un material biodegradable flexible, transparente y plegable con una resistencia comparable a la de ciertos metales. El desarrollo podria dar origen a una nueva generacion de alternativas sostenibles al plastico, desde empaques hasta electronica avanzada.",
+      "por_que_leerlo": "Presenta una posible alternativa industrial al plastico que combina resistencia, sostenibilidad y produccion biologica de bajo costo.",
+      "seccion": "tecnologia",
+      "tags": [
+        "materiales",
+        "biotecnologia",
+        "sostenibilidad",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1272,
+      "titulo": "Science Corp desarrolla un implante cerebral 'vivo' para tratar el Parkinson",
+      "resumen": "La startup Science Corp esta construyendo un dispositivo que combina celulas cerebrales vivas con componentes electronicos para tratar la enfermedad de Parkinson. El proyecto busca fusionar tejido biologico funcional directamente con circuitos para restaurar funciones neuronales perdidas, en la frontera entre neurociencia y bioelectronica.",
+      "por_que_leerlo": "Muestra hacia donde avanza la fusion entre biologia e ingenieria, un campo que podria redefinir tanto la medicina como el hardware del futuro.",
+      "seccion": "tecnologia",
+      "tags": [
+        "neurotecnologia",
+        "bioelectronica",
+        "parkinson",
+        "implantes"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1273,
+      "titulo": "Marathon Fusion tratara cancer antes de construir su planta de fusion generadora de oro",
+      "resumen": "La startup de fusion nuclear Marathon Fusion busca convertirse en una empresa de 'stack completo', pero antes de construir su ambiciosa planta que generaria oro como subproducto, planea entrar primero al mercado medico tratando cancer con sus dispositivos para generar ingresos y validar la tecnologia mientras madura.",
+      "por_que_leerlo": "Revela una estrategia de negocio astuta para financiar tecnologia de frontera dificil de monetizar directamente.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fusion nuclear",
+        "startups",
+        "energia",
+        "modelo de negocio"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1274,
+      "titulo": "Anna's Archive, el mayor repositorio pirata de libros, cierra y pierde el control de sus propios servidores",
+      "resumen": "La plataforma mantenida por voluntarios daba acceso a millones de libros y articulos academicos sin permiso de autores ni editoriales. Ahora anuncia su cierre definitivo despues de perder el acceso a su propia infraestructura.",
+      "por_que_leerlo": "Para entender el fin de una de las bibliotecas sombra mas grandes de internet y lo que implica para el acceso al conocimiento.",
+      "seccion": "tecnologia",
+      "tags": [
+        "pirateria",
+        "libros",
+        "propiedad intelectual",
+        "internet"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1275,
+      "titulo": "Redis confirma brecha de seguridad: robaron 8,4 MB de respaldos de 26 bases de datos de clientes",
+      "resumen": "La empresa detras de la base de datos Redis confirmo un incidente en sus sistemas de desarrollo que expuso copias de respaldo de 26 bases de datos de clientes, por un total de 8,4 MB de informacion sustraida.",
+      "por_que_leerlo": "Si usas Redis en tu stack, conocer el alcance real del incidente te ayuda a evaluar tu propio riesgo de seguridad.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "redis",
+        "brecha de datos",
+        "bases de datos"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1276,
+      "titulo": "De 10 estrellas sospechosas de tener megaestructuras alienigenas, solo 2 siguen sin explicacion",
+      "resumen": "Cientificos que buscan senales de esferas de Dyson u otras tecnologias avanzadas revisaron una lista de diez estrellas candidatas detectadas por su rareza; ocho ya tienen explicaciones naturales y solo dos mantienen senales sin resolver.",
+      "por_que_leerlo": "Muestra como avanza, con evidencia y descarte metodico, la busqueda cientifica seria de vida inteligente extraterrestre.",
+      "seccion": "ciencia",
+      "tags": [
+        "seti",
+        "astrobiologia",
+        "esferas de dyson",
+        "espacio"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/10-estrellas-que-cientificos-sospechaban-que-podian-ser-megaestructuras-artificiales-solo-quedan-2-cuyas-senales-no-tienen-explicacion"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1277,
+      "titulo": "Hallan en el Artico un microbio que se alimenta como animal y captura carbono como planta",
+      "resumen": "Cientificos identificaron una bacteria artica con una estrategia de supervivencia inusual: usa acetona para incorporar dioxido de carbono a su metabolismo mientras obtiene energia de la luz solar, combinando rasgos tipicos de plantas y de animales. Esta adaptacion podria explicar como prospera en aguas articas pobres en nutrientes.",
+      "por_que_leerlo": "Redefine lo que se creia posible en el metabolismo microbiano y abre preguntas sobre el ciclo global del carbono.",
+      "seccion": "ciencia",
+      "tags": [
+        "microbiologia",
+        "artico",
+        "ciclo del carbono",
+        "biologia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
+      "id": 1278,
+      "titulo": "Pocket vendio 600.000 dispositivos y duplico sus ingresos anuales a US$200 millones",
+      "resumen": "La startup Pocket alcanzo ingresos anualizados de US$200 millones, el doble que a comienzos de ano, con el software representando entre el 30% y 40% del total. La empresa ya vendio 600.000 dispositivos y prepara el lanzamiento de un agente de IA para automatizar trabajo.",
+      "por_que_leerlo": "Es un caso concreto de como una startup de hardware migra hacia ingresos recurrentes de software impulsados por IA.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "ingresos",
+        "hardware",
+        "inteligencia artificial"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 17:08",
+      "auto_generated": true
+    },
+    {
       "id": 1255,
       "titulo": "Hidrogenuros a alta presión alcanzan superconductividad cerca de los 0°C",
       "resumen": "Investigadores confirmaron superconductividad en hidrogenuros sometidos a presiones extremas, con temperaturas críticas cercanas al punto de congelación del agua (0°C). Es un paso relevante hacia materiales que conduzcan electricidad sin resistencia a temperaturas más cercanas a las ambientales, aunque todavía requieren presiones muy altas para funcionar.",
