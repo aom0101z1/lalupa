@@ -221,6 +221,326 @@
   ],
   "casos": [
     {
+      "id": 4099,
+      "titulo": "Cámara aprueba ponencia mayoritaria de la reforma tributaria y ley de ajuste fiscal",
+      "categoria": "economia",
+      "fecha": "2026-12-16",
+      "descripcion": "Con 105 votos a favor y 40 en contra, la Cámara de Representantes aprobó la ponencia mayoritaria de la reforma tributaria y ley de ajuste fiscal, un texto de 161 artículos que ahora deberá someterse a votación por artículos.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/congreso/camara-de-representantes-aprueba-la-ponencia-mayoritaria-de-la-reforma-tributaria-y-ley-de-ajuste-fiscal-3609816",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4098,
+      "titulo": "Senado tumba aumentos al diésel y cambios en cajas de compensación en reforma tributaria",
+      "categoria": "economia",
+      "fecha": "2026-12-17",
+      "descripcion": "En el debate de la reforma tributaria y Ley de Rescate Fiscal, tanto Cámara como Senado rechazaron eliminar el subsidio al SOAT para motos, y el Senado tumbó las propuestas de aumentar el precio del diésel y de modificar el régimen de las cajas de compensación familiar.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/reforma-tributaria-subsidio-soat-seguira-vigente-senado-tumba-aumentos-diesel-cambios-cajas-compensacion/",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4097,
+      "titulo": "Cámara avanza en aprobación del articulado de la Ley de Rescate Fiscal",
+      "categoria": "economia",
+      "fecha": "2026-12-16",
+      "descripcion": "La Cámara de Representantes negó las ponencias que pedían el hundimiento de la Ley de Rescate Fiscal y aprobó el primer paquete de artículos del proyecto, continuando su trámite legislativo.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/camara-avanza-en-la-aprobacion-del-articulado-de-la-ley-de-rescate-fiscal",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4096,
+      "titulo": "Camara aprueba facultades extraordinarias al presidente para reorganizar el Estado",
+      "categoria": "transparencia",
+      "fecha": "2026-12-17",
+      "descripcion": "La Camara de Representantes aprobo facultades extraordinarias que le entregan al presidente Abelardo De la Espriella la potestad de suprimir, fusionar o modificar entidades publicas, reorganizar ministerios y ajustar las plantas de personal del Estado durante un periodo de seis meses.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/camara-aprobo-facultades-extraordinarias-para-que-el-presidente-pueda-reorganizar-el-estado-4548765",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Congreso de la Republica / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4095,
+      "titulo": "DNP pide evitar sobreajustes en la inversion dentro de la Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-17",
+      "descripcion": "El Departamento Nacional de Planeacion (DNP) emitio un comunicado solicitando evitar sobreajustes en la inversion publica frente a la ponencia de la Ley de Rescate, argumentando que la reforma propuesta por el Gobierno fortalece su rol tecnico en la evaluacion del gasto publico.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/el-dnp-pide-evitar-sobreajustes-en-la-inversion-frente-a-la-ponencia-de-ley-de-rescate-4548777",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Departamento Nacional de Planeacion (DNP) / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4094,
+      "titulo": "Congreso mantiene subsidio del 50% al SOAT en la Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-17",
+      "descripcion": "En el tramite de la Ley de Rescate fiscal se elimino el articulo que desmontaba el descuento del 50% al SOAT, manteniendose asi el subsidio vigente para los usuarios de este seguro obligatorio.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/confidenciales/articulo/mantienen-subsidio-al-soat-al-eliminar-articulo-de-ley-de-rescate-que-desmontaba-el-descuento-del-50/202601/",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4093,
+      "titulo": "Abogado de Veronica Alcocer responde a investigacion por narcotrafico",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-16",
+      "descripcion": "El abogado de Veronica Alcocer nego las acusaciones de narcotrafico en su contra, senalando que el caso de la Fiscalia se sustenta principalmente en el testimonio de Eva Ferrer, en el marco de la investigacion abierta contra la exprimera dama.",
+      "evidencia": "Reportado por Caracol Radio",
+      "fuentes": [
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBDUEl3VUNMczJvU3ZKcjhHd19yekJlYXA1dGQ5Mjh1SHNPVmRrUmFHNmdaXzJpcFJhUmJvUXpBNGhDRHVoaHlncUxsUWVGM0pqZ2JMdE10M2oyeGJOelBtQ0w0dlJTUTFodzBnQXVxOGlMdVFwZk5Fd3VnWk14TndIemVvM2xha2pGd3Z0WEVzU3dQN1RrR3daSnlFVGtNc2ZER1hkdVU2dHFJUzdFVFg4OW1sdUlna2xQUXMzQmwtb0lLSEFkc9IB3AFBVV95cUxQWnNPOVJ5RVNOMXo4a3pVU3ZQSEg1NDZtekVabFpzRjY0ZDFIdnpRWHJndjVnUVFXcTBCS1JVQkkxWEhtdGJsZURyOFNQYkdGRVMzMXdzZUo1dVdfRmpsMXFibHdldjNfaUw5LTJULVlSanBBOVFPYWFNRXFmTG5raHd3TjdzbkJNbF9oXzFQS0F6WmtaN2FPMkVuRVNvb0tfa0p1c2hCZWFJRnRWZmNLd2s0dkRNMXZIRmZ2bE9Nek1MMHZ0cS1nQjNiMEwwMWp3NkhWWl9WV3J3OTA2?oc=5",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Veronica Alcocer",
+        "Eva Ferrer"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Desmentido",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43"
+    },
+    {
+      "id": 4092,
+      "titulo": "Acuerdo entre Uribe y el Gobierno para retirar el IVA a conciertos en la Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-16",
+      "descripcion": "El expresidente Alvaro Uribe anuncio un acuerdo con el Gobierno para eliminar el IVA a conciertos y espectaculos de la ley de ajuste fiscal, en medio del segundo debate de la norma que avanza lentamente en las plenarias del Senado y la Camara.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/partidos-politicos/expresidente-alvaro-uribe-anuncia-acuerdo-con-el-gobierno-para-retirar-el-iva-a-conciertos-y-espectaculos-de-la-ley-de-ajuste-fiscal-3609948",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Alvaro Uribe"
+      ],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda / Centro Democratico",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4091,
+      "titulo": "Armenia reporta balance de seguridad 2026 con 469 capturas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-17",
+      "descripcion": "En un Consejo Extraordinario de Seguridad, las autoridades de Armenia presentaron el balance de 2026: reduccion en varias modalidades de hurto, 469 capturas, incautacion de 10 toneladas de estupefacientes y recuperacion de 57 motocicletas, aunque reconocieron que persisten retos en materia de seguridad en la ciudad.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/armenia-reporto-reduccion-en-hurtos-durante-2026-pero-persisten-los-retos-en-materia-de-seguridad/",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Alcaldia de Armenia / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4090,
+      "titulo": "Cali busca atraer inversionistas para su reconstruccion",
+      "categoria": "gestion-local",
+      "fecha": "2026-12-16",
+      "descripcion": "La alcaldia de Cali adelanta una estrategia para atraer inversionistas privados en su proceso de reconstruccion tras el terremoto, con proyectos en materiales de construccion, vivienda, reforzamiento sismico y manejo de escombros, ofreciendo beneficios tributarios y facilidades para quienes participen en la recuperacion de la ciudad.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/regiones/cali-busca-atraer-inversionistas-para-su-reconstruccion-estos-son-los-proyectos-y-beneficios-508488",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Alcaldia de Cali / Gobernacion del Valle",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "positivo"
+    },
+    {
+      "id": 4089,
+      "titulo": "Gobierno cede en reforma tributaria y alivia cargas a personas naturales",
+      "categoria": "economia",
+      "fecha": "2026-12-17",
+      "descripcion": "El coordinador ponente de la reforma tributaria en el Senado reveló que el Gobierno Nacional aceptó modificar el proyecto para aliviar cargas en salud, parafiscales e impuesto de renta a personas naturales, en medio de la negociación con el Congreso en sesiones extraordinarias antes de fin de año.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/gobierno-cede-reforma-tributaria-alivia-cargas-salud-parafiscales-renta-a-personas-naturales/",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4088,
+      "titulo": "Ecopetrol presenta plan estrategico 2027-2030 'El Renacer'",
+      "categoria": "economia",
+      "fecha": "2026-12-16",
+      "descripcion": "Ecopetrol anunció su plan estratégico 2027-2030, denominado 'El Renacer', con el que proyecta invertir entre US$9.000 y US$13.000 millones anuales, volver a producir 1 millón de barriles diarios y buscar entrada a mercados de Venezuela y Argentina. La petrolera también reorganizó su estructura, pasando de 12 a 8 vicepresidencias para reducir duplicidades y mejorar eficiencia.",
+      "evidencia": "Reportado por Bloomberg Linea",
+      "fuentes": [
+        {
+          "nombre": "Bloomberg Linea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ecopetrol-apunta-a-volver-a-producir-un-millon-de-barriles-y-entrar-a-venezuela-y-argentina/",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ecopetrol",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4087,
+      "titulo": "Embajada de EE.UU. respalda ruptura de relaciones con Cuba y Nicaragua",
+      "categoria": "internacional",
+      "fecha": "2026-12-16",
+      "descripcion": "La Embajada de Estados Unidos en Bogotá emitió un comunicado respaldando la decisión del presidente Abelardo de la Espriella de romper relaciones diplomáticas con Cuba y expulsar al embajador de Nicaragua, calificando a Colombia como un 'gobierno fuerte y elegido democráticamente'. El respaldo se da en medio de la presión de la administración Trump sobre La Habana.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSzlZODctT1kyTGlDLTlkRjlJbkFvZlNOMzM2QUkwRm16MzZaZUYwSUtlRTBzZV9aa1FwVnlMSFdrZ09tZjVFYkd3NHRFb3VLVWdVRGJxbmt1bDlFaUxuSmNOWlpQUVdCemx2Z1NlazQ1Ry01VC1fU3RQV19xVEc2Y3h2a0Jsdm1rSzYwX0Y0UWdId3RvQVVKQTNfU05fN2pRalNTQTlpYkRWSkxHcWQ5SFRfbGk1S0ZONHdIOU04WjBIWHB3Zzg0QndXTG1EYjJPMm1kYVI0WFUtZXppbEZPaGRjVURabk9PVjB2cXhteUJ5bG1qejlHT1dPU0ZHUGxGeFpCcTZIdmM3dHU1UHh5YmktWEgyYWdjeU1qYzBZdkJRaFlvRFQ2NnRPSmw2Vm90ejk5X3o3ODFELXBvVFZNUFNmSWxVVXNy0gHjAkFVX3lxTE11UlFEc1ItUGpCcGlteEwyeXVkdzJiRG5wYm53STVUSHBHZWVVeFdzdi1RR2NNd2VuNXlVOExTVEdBQUg5SHB2MzRnYXdMaDE0UE9la0d0V1hjbU1fRDUtU0xzckJ0Y1Rpck9tMkJaNDdmcmUzYjVnS3BuUHAtU0ljbXNQTEx1NXdGdklRTi15Z2ZzQktjTTJPZDdYamMtVUZFdWZOLTRBcFdDV2Q3czVlYkZMNEExeUdmblg1QVJuczdlbTdRZUxVSzRUOXQzaVlYT2lfZUtzRXdmM0Q2NG9vaXZ2ZjdweVBJOTNfS1NzTzlNbzlOWXNzUDNKZDFFdTRLaDl5NkhnNTVITWhKZDdvUUNKamo3Rk1XM3NBeU96QS15M2pBWmUtZXQtTWJ4RnBHRzVXN3ZlOGpqTGVSTS0xNHl4bllmSmU3b0hSREM4dzlXb09JNWFpUVhFMDg5alVBaWs?oc=5",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Embajada de Estados Unidos en Bogota / Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4086,
+      "titulo": "Capturan al alcalde de Sincelejo Yahir Acuña por convenios irregulares de $6.146 millones",
+      "categoria": "transparencia",
+      "fecha": "2026-12-16",
+      "descripcion": "La Dijín de la Policía, con orden de la Fiscalía, capturó el 16 de diciembre al alcalde de Sincelejo, Yahir Fernando Acuña Cardales, por presuntas irregularidades en dos convenios de la sobretasa bomberil que suman $6.146 millones, presuntamente ejecutados de forma indebida en 2020. La captura ocurre semanas después de que el presidente Abelardo De la Espriella advirtiera públicamente sobre 13 procesos de corrupción en su contra, en medio de expedientes abiertos ante la Corte Suprema, la Fiscalía y la Procuraduría.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/yahir-acuna-fue-capturado-por-que-LK44931921",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "personas_involucradas": [
+        "Yahir Acuña"
+      ],
+      "entidad": "Alcaldia de Sincelejo / Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-17 04:43",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4085,
       "titulo": "Destituido e inhabilitado por 15 años exfuncionario de la Embajada de Colombia en Panamá",
       "categoria": "diplomaticos",
@@ -95262,8 +95582,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-16",
-    "total_casos": 3996,
+    "ultima_actualizacion": "2026-12-17",
+    "total_casos": 4010,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
