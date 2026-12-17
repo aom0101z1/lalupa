@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-16"
+    "ultima_actualizacion": "2026-12-17"
   },
   "lecturas": [
+    {
+      "id": 1255,
+      "titulo": "Hidrogenuros a alta presión alcanzan superconductividad cerca de los 0°C",
+      "resumen": "Investigadores confirmaron superconductividad en hidrogenuros sometidos a presiones extremas, con temperaturas críticas cercanas al punto de congelación del agua (0°C). Es un paso relevante hacia materiales que conduzcan electricidad sin resistencia a temperaturas más cercanas a las ambientales, aunque todavía requieren presiones muy altas para funcionar.",
+      "por_que_leerlo": "Muestra con evidencia solida un avance real en la busqueda de superconductores que podrian revolucionar la transmision de energia.",
+      "seccion": "ciencia",
+      "tags": [
+        "superconductividad",
+        "materiales",
+        "fisica",
+        "energia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1256,
+      "titulo": "Exinvestigadores denuncian bajo juramento que OpenAI y Anthropic relajaron sus estandares de seguridad",
+      "resumen": "Declaraciones juradas de exempleados de OpenAI y Anthropic senalan que la presion comercial, los incentivos financieros y la competencia entre companias habrian debilitado los controles internos de seguridad en el desarrollo de IA. Las acusaciones ponen en duda la capacidad de estas empresas para autorregular sus propias practicas.",
+      "por_que_leerlo": "Revela con testimonios bajo juramento como la carrera comercial de la IA podria estar comprometiendo la seguridad que las propias empresas dicen priorizar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "seguridad ia",
+        "openai",
+        "anthropic"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1257,
+      "titulo": "Ramp duplica su valoracion a US$78.000 millones tras levantar US$3.000 millones",
+      "resumen": "La fintech Ramp cerro su tercera ronda de financiacion del ano, recaudando tres mil millones de dolares a una valoracion de setenta y ocho mil millones, casi el doble que hace seis meses. La empresa usara el capital para expandir su plataforma de operaciones financieras y su suite de herramientas de IA para empresas.",
+      "por_que_leerlo": "Es un caso concreto de como una fintech B2B escala su valoracion apostando por IA aplicada a finanzas corporativas.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fintech",
+        "capital de riesgo",
+        "inteligencia artificial",
+        "startups"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1258,
+      "titulo": "Google presenta Gemini Titanium, una IA que caza vulnerabilidades de dia cero",
+      "resumen": "Google lanzo Gemini Titanium, un modelo de IA especializado en ciberseguridad defensiva disenado para detectar fallos y blindar sistemas frente a ataques. Segun la compania, la primera version ya encontro mas de 100 vulnerabilidades de dia cero en sistemas criticos.",
+      "por_que_leerlo": "Muestra como la IA ya se usa activamente para encontrar fallas de seguridad antes que los atacantes, algo util para cualquiera que proteja sistemas propios.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "ciberseguridad",
+        "google",
+        "zero-day"
+      ],
+      "fuente": {
+        "nombre": "Hipertextual",
+        "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1259,
+      "titulo": "Se defendio de Airbnb usando ChatGPT sin abogado y ahora enfrenta sanciones por usar Codex",
+      "resumen": "Un pequeno empresario de Kansas lleva mas de tres anos enfrentando a Airbnb en una disputa de marca registrada, representandose el mismo con ayuda de ChatGPT sin contratar abogado. Ahora enfrenta posibles sanciones despues de usar Codex, la herramienta de codigo de OpenAI, dentro de su estrategia legal.",
+      "por_que_leerlo": "Ilustra de forma concreta los limites legales y riesgos de usar IA generativa para resolver problemas serios sin supervision profesional.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "legal",
+        "chatgpt",
+        "codex"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1260,
+      "titulo": "Bitcoin cae 50% en 2026 y se convierte en el peor activo del año frente a oro y bonos",
+      "resumen": "Bitcoin inició 2026 en US$87.647 y llegó a caer 5,1% en un solo día hasta cotizar cerca de US$42.900, acumulando una pérdida de 50% en el año, superior a la de otros activos tradicionales como el oro y los bonos.",
+      "por_que_leerlo": "Tienes cifras concretas para comparar el riesgo real de bitcoin frente a otras opciones de inversión este año.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "bitcoin",
+        "inversion",
+        "criptomonedas",
+        "mercados"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/bitcoin-es-el-gran-perdedor-de-2026-con-caida-de-50-mas-que-oro-y-bonos-4548381"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1261,
+      "titulo": "Ecopetrol apunta a volver a producir un millón de barriles diarios y expandirse a Venezuela y Argentina",
+      "resumen": "Ecopetrol planea invertir hasta US$13.000 millones anuales para impulsar yacimientos no convencionales en Colombia, abastecer el 70% del mercado nacional de gas en 2030 y entrar a los mercados de Venezuela y Argentina.",
+      "por_que_leerlo": "Entender la nueva estrategia de la petrolera estatal, pieza clave del fisco colombiano.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "ecopetrol",
+        "petroleo",
+        "gas",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ecopetrol-apunta-a-volver-a-producir-un-millon-de-barriles-y-entrar-a-venezuela-y-argentina/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1262,
+      "titulo": "La IA podria aumentar las emisiones globales de CO2 hasta 11% para 2040",
+      "resumen": "Un estudio del Imperial College London publicado en Nature Climate Change estima que la inteligencia artificial podria elevar las emisiones acumuladas de CO2 hasta un 11% para 2040, o reducirlas un 1,4%, segun como evolucionen la tecnologia y las politicas que la regulen.",
+      "por_que_leerlo": "Pone cifras concretas al debate sobre el impacto climatico real de la IA, util para quien invierte en infraestructura o negocios ligados a este sector.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "emisiones",
+        "energia",
+        "clima"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-global-emissions.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1263,
+      "titulo": "Herramientas de piedra de hace 146.000 anos revelan ingenio humano en plena glaciacion",
+      "resumen": "Cientificos hallaron en el centro de China herramientas de piedra sofisticadas de 146.000 anos de antiguedad, evidencia de capacidades tecnologicas avanzadas durante un periodo glacial extremo. El hallazgo desafia la idea de que la innovacion humana temprana fue lineal y sugiere que las condiciones dificiles pudieron impulsar saltos creativos.",
+      "por_que_leerlo": "Cambia lo que se creia sobre la innovacion humana temprana, mostrando que la adversidad puede acelerar el progreso, una leccion util mas alla de la arqueologia.",
+      "seccion": "ciencia",
+      "tags": [
+        "arqueologia",
+        "evolucion humana",
+        "historia",
+        "innovacion"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1264,
+      "titulo": "Confirman al escorpion mas grande de la historia: media un metro y vivio antes que los arboles",
+      "resumen": "Cientificos confirmaron que un depredador de hace 415 millones de anos fue el escorpion mas grande jamas conocido, resolviendo un misterio fosil de mas de 150 anos. La criatura, de un metro de largo, probablemente se movia entre agua y tierra, desafiando suposiciones sobre los limites de tamano de los primeros artropodos.",
+      "por_que_leerlo": "Resuelve un enigma cientifico centenario con evidencia fosil concreta sobre los limites biologicos de los primeros animales terrestres.",
+      "seccion": "ciencia",
+      "tags": [
+        "paleontologia",
+        "fosiles",
+        "evolucion",
+        "biologia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-15",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1265,
+      "titulo": "Una toxina letal revela el talon de Aquiles oculto de las bacterias",
+      "resumen": "Investigadores descubrieron que la misma puerta molecular que usan las bacterias para alimentarse tambien permite la entrada de toxinas y antibioticos. El hallazgo podria usarse para disenar nuevos tratamientos que aprovechen esta necesidad de nutrientes en contra de las propias bacterias.",
+      "por_que_leerlo": "Abre una via concreta para combatir la resistencia bacteriana explotando una vulnerabilidad recien descubierta.",
+      "seccion": "ciencia",
+      "tags": [
+        "bacterias",
+        "antibioticos",
+        "biologia",
+        "medicina"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
+    {
+      "id": 1266,
+      "titulo": "La luz reflejada en oceanos distantes podria delatar planetas habitables",
+      "resumen": "Cientificos de la NASA probaron, apuntando la sonda OSIRIS-APEX hacia la Tierra desde el espacio, una tecnica para detectar oceanos extraterrestres mediante la luz reflejada en superficies liquidas. Los resultados, publicados recientemente, sugieren un metodo viable para identificar planetas potencialmente habitables en futuras misiones.",
+      "por_que_leerlo": "Presenta una tecnica novedosa y ya probada para la busqueda de vida en otros mundos, con evidencia real de una mision espacial.",
+      "seccion": "ciencia",
+      "tags": [
+        "astrobiologia",
+        "exoplanetas",
+        "nasa",
+        "espacio"
+      ],
+      "fuente": {
+        "nombre": "NASA",
+        "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-17 03:03",
+      "auto_generated": true
+    },
     {
       "id": 1243,
       "titulo": "Hierro y grafito permiten producir amoniaco con condiciones mucho mas suaves que el proceso Haber-Bosch",
