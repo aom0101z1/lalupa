@@ -6,7 +6,103 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:08:58 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:00:37 -0000</lastBuildDate>
+    <item>
+      <title>Crowdfunding veloz vs. opinion experta: que predice mejor el exito de una startup</title>
+      <link>https://phys.org/news/2026-12-crowdfunding-hype-expert-opinion-startups.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1279</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Un estudio compara dos senales distintas para anticipar el exito de empresas que buscan financiacion colectiva: la velocidad con que el publico invierte dinero frente a la evaluacion de un panel de expertos. Los investigadores buscan determinar cual de las dos funciona mejor como indicador temprano de exito a largo plazo. Por que leerlo: Ayuda a emprendedores e inversionistas a entender que senales realmente predicen el exito de un proyecto financiado por el publico. (Phys.org, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Vulnerabilidad critica en Keycloak permite saltarse la autenticacion y tomar cuentas</title>
+      <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
+      <guid isPermaLink="false">lalupa-lectura-1280</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Se identifico una falla de seguridad en Keycloak, uno de los sistemas de gestion de identidad y acceso mas usados por empresas, que permite a un atacante eludir la autenticacion y apoderarse de cuentas. El CERT europeo publico una alerta oficial sobre el fallo, identificado con su propio CVE. Por que leerlo: Si tu producto o empresa usa Keycloak para login, necesitas actualizar antes de que alguien explote esta falla. (Hacker News, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Fallo en el autocompletado de 1Password filtraba nombres, correos y tarjetas parciales</title>
+      <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
+      <guid isPermaLink="false">lalupa-lectura-1281</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Una vulnerabilidad en la funcion de autocompletado de 1Password permitia que sitios web maliciosos extrajeran nombres, correos electronicos y numeros parciales de tarjetas de credito guardados por los usuarios. El hallazgo, documentado por investigadores de seguridad, genero alta discusion por el riesgo para millones de usuarios de gestores de contrasenas. Por que leerlo: Si usas un gestor de contrasenas como 1Password, conoceras un riesgo real de filtracion de datos y por que vale la pena revisar tus configuraciones. (Hacker News, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Mistral se alía con Nvidia para competir con la IA abierta de China</title>
+      <link>https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer</link>
+      <guid isPermaLink="false">lalupa-lectura-1282</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Mistral lanza los modelos NemoChonks en colaboración con Nvidia, apostando por hacer más con menos recursos frente al dominio de EE.UU. y China en IA. Según el AI Index 2026 de Stanford, EE.UU. tuvo 59 modelos destacados en 2025, China 35 y Europa solo dos, lo que explica la urgencia europea de esta alianza. Por que leerlo: Entiende cómo Europa intenta no quedarse atrás en la carrera de los modelos de IA abiertos, una referencia útil para quien construye con estas herramientas. (Xataka, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Moody's baja a negativa la perspectiva de Colombia pero mantiene su calificación Baa3</title>
+      <link>https://www.larepublica.co/economia/moody-s-cambio-a-negativa-la-perspectiva-de-colombia-pero-sostiene-la-nota-soberana-baa3-4549302</link>
+      <guid isPermaLink="false">lalupa-lectura-1283</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La calificadora advirtió que el ajuste fiscal del gobierno podría ser insuficiente para frenar el crecimiento de la deuda pública, mientras los mayores costos de financiación elevan los riesgos. Colombia conserva su grado de inversión con la nota Baa3. Por que leerlo: Entender el riesgo fiscal del país ayuda a anticipar movimientos en tasas de interés, tipo de cambio y costo de la deuda. (La Republica, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Terremoto de Venezuela fue uno de los tres más intensos jamás documentados, según Stanford</title>
+      <link>https://www.bloomberglinea.com/latinoamerica/venezuela/stanford-revela-que-el-terremoto-de-venezuela-genero-una-de-las-tres-sacudidas-mas-intensas-jamas-documentadas/</link>
+      <guid isPermaLink="false">lalupa-lectura-1284</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Investigadores de Stanford determinaron que la intensidad del movimiento del suelo durante el sismo en Venezuela fue casi el doble de lo que soportaban las construcciones del país. El hallazgo lo ubica entre los tres eventos sísmicos más fuertes registrados con instrumentos. Por que leerlo: Explica con datos concretos por qué falló la infraestructura y qué implica para el diseño sismorresistente en la región. (Bloomberg Linea, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Nueva IA conversacional explica en lenguaje simple que hace cada proteina</title>
+      <link>https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1285</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Ingenieros de la Universidad de California en San Diego crearon una herramienta de inteligencia artificial que predice y explica en lenguaje natural la funcion de proteinas, incluso sugiriendo roles biologicos no documentados previamente. Por que leerlo: Muestra como la IA generativa acelera la investigacion biomedica al traducir datos complejos en explicaciones comprensibles. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Los huracanes fuertes pierden fuerza mas rapido tras tocar tierra, pero los debiles duran mas</title>
+      <link>https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1286</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Un estudio de la Universidad de Texas en Austin encontro que los huracanes intensos se debilitan mas rapido tras tocar tierra que en decadas pasadas, mientras las tormentas mas debiles persisten por mas tiempo. Los investigadores vinculan este cambio a patrones de viento, humedad y otras condiciones asociadas al calentamiento global. Por que leerlo: Ofrece evidencia concreta de como el cambio climatico esta alterando el comportamiento de los huracanes y los riesgos que representan. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Como pudo la Luna perder sus elementos volatiles sin un gran impacto</title>
+      <link>https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1287</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Cientificos proponen un mecanismo alternativo a la teoria del gran impacto para explicar por que la Luna carece de elementos volatiles como nitrogeno, azufre y zinc, que normalmente se evaporan con facilidad. Por que leerlo: Desafia una explicacion aceptada sobre el origen lunar con una nueva hipotesis cientifica. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Avance en frio extremo acerca la conexion entre computadoras cuanticas</title>
+      <link>https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1288</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Investigadores de la Universidad Chalmers en Suecia lograron un paso clave hacia la interconexion de multiples computadoras cuanticas usando tecnicas de enfriamiento extremo, un requisito necesario para escalar estos sistemas en areas como farmacos, energia e inteligencia artificial. Por que leerlo: Explica un avance tecnico concreto hacia la computacion cuantica a gran escala, clave para entender hacia donde va esta tecnologia. (Phys.org, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Un pequeno gusano elimina mas del 60% de su propio ADN y los cientificos no saben por que</title>
+      <link>https://phys.org/news/2026-12-tiny-worm-deletes-dna-dont.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1289</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Investigadores identificaron un gusano que descarta mas del 60% de su genoma durante el desarrollo embrionario, un proceso aun sin explicacion que podria inspirar nuevas herramientas para manipular grandes secciones del genoma. Por que leerlo: Presenta un misterio biologico con potencial aplicacion en ingenieria genetica. (Phys.org, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Los VC indios se vuelven mas cautos y golpean a las startups de deep tech</title>
+      <link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
+      <guid isPermaLink="false">lalupa-lectura-1290</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>En India, el numero de startups de deep tech que logro su primera ronda de inversion cayo 53% en 2026, evidenciado por las dificultades de financiamiento de la startup Copperhead. El dato revela que los fondos de riesgo prefieren apuestas de menor riesgo pese al impulso gubernamental a la tecnologia profunda. Por que leerlo: Muestra como el apetito de riesgo de los inversionistas puede frenar sectores estrategicos, una leccion util para emprendedores de deep tech en mercados emergentes. (TechCrunch, 5 min, interes 7/10)</description>
+    </item>
     <item>
       <title>Vulnerabilidad 'DirtyWrap' permite escalar privilegios en todos los kernels Linux desde la version 4.20</title>
       <link>https://seclists.org/oss-sec/2026/q4/1214</link>
@@ -390,102 +486,6 @@
       <pubDate>Wed, 16 Dec 2026 05:00:00 -0000</pubDate>
       <category>Ciencia</category>
       <description>Investigadores de la Universidad Kindai hallaron que la administración oral de arginina, un aminoácido económico y ampliamente disponible, redujo la acumulación de proteínas amiloides tóxicas en dos modelos animales de Alzheimer. El hallazgo abre una vía de bajo costo para futuras terapias contra la enfermedad. Por que leerlo: Presenta una posible intervención barata y accesible contra el Alzheimer, respaldada por evidencia en dos modelos animales. (ScienceDaily, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La economia informal esta vinculada al alza acelerada de precios de vivienda, segun estudio global</title>
-      <link>https://phys.org/news/2026-12-shadow-economy-linked-house-prices.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1219</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Un estudio global encuentra que los precios de la vivienda suben mas rapido en paises donde crece la economia informal, y el efecto es mas fuerte en economias emergentes que en economias avanzadas. La investigacion sugiere que el dinero no declarado busca refugio en bienes raices, inflando los precios. Por que leerlo: Explica un mecanismo concreto por el que el dinero informal infla los precios de vivienda en mercados emergentes como los latinoamericanos. (Phys.org, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Camiones sin conductor de Kodiak ya operan a diario en autopistas de EE.UU.</title>
-      <link>https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/</link>
-      <guid isPermaLink="false">lalupa-lectura-1220</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un camión totalmente autónomo de Kodiak AI transporta mercancía para Ikea de forma diaria en una autopista de Texas, sin operador de seguridad humano a bordo. Es el primer despliegue comercial continuo de transporte de carga completamente autónomo en vías públicas de EE.UU. Por que leerlo: Muestra cómo la conducción autónoma pasó de piloto experimental a operación comercial real, una señal clave para logística y transporte. (TechCrunch, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Antares Nuclear levanta US$935 millones en menos de 5 meses para reactores modulares</title>
-      <link>https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/</link>
-      <guid isPermaLink="false">lalupa-lectura-1221</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La startup de fisión nuclear Antares Nuclear cerró una serie D de US$465 millones, sumando US$935 millones captados en menos de cinco meses, impulsada por la demanda energética de la IA. El capital financiará el desarrollo de reactores modulares pequeños destinados inicialmente a uso militar en EE.UU. Por que leerlo: Ilustra cómo el boom de la IA está acelerando la inversión privada en energía nuclear como solución al consumo eléctrico de los centros de datos. (TechCrunch, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>OpenAI lanza Skydive, uno de sus mayores saltos desde ChatGPT (sin llegar aún a Europa)</title>
-      <link>https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa</link>
-      <guid isPermaLink="false">lalupa-lectura-1222</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>OpenAI presentó Skydive, una nueva capacidad que la comunidad tecnológica describe como uno de los avances más importantes desde el lanzamiento de ChatGPT, generando más de 1.300 puntos y 1.100 comentarios en Hacker News. El lanzamiento no está disponible de inmediato en Europa, probablemente por restricciones regulatorias. Por que leerlo: Entender qué anuncia OpenAI ayuda a anticipar hacia dónde se mueve la frontera de la IA aplicada y qué herramientas podrían llegar pronto al mercado. (Xataka, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Firma de ciberseguridad de EE.UU. proveyó el código que impulsó el spyware Predator</title>
-      <link>https://www.lighthousereports.com/investigation/hidden-exploits/</link>
-      <guid isPermaLink="false">lalupa-lectura-1223</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Una investigación de Lighthouse Reports revela que la empresa estadounidense Kryptos Logic suministró código que alimentó al software espía Predator, usado para vigilancia encubierta de periodistas y disidentes. El hallazgo expone vínculos entre proveedores de seguridad aparentemente legítimos y la industria global del spyware comercial. Por que leerlo: Muestra cómo la frontera entre ciberseguridad defensiva y herramientas de vigilancia ofensiva es más borrosa de lo que parece. (Hacker News, 6 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>El boom de centros de datos de IA en EE.UU. deja sin obreros a la construcción de vivienda</title>
-      <link>https://www.xataka.com/empresas-y-economia/ia-ha-encontrado-nuevo-problema-eeuu-necesitan-centros-datos-que-no-quedaran-obreros-para-construir-casas</link>
-      <guid isPermaLink="false">lalupa-lectura-1224</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La construcción masiva de centros de datos para entrenar modelos de IA compite por la misma mano de obra que necesita el sector de vivienda en EE.UU., agravando la escasez de obreros disponibles. Vecinos de estas instalaciones ya reportan sobrecostos de hasta 267% en sus facturas de electricidad en cinco años. Por que leerlo: Revela un efecto colateral poco visible del auge de la IA que puede afectar precios y disponibilidad de vivienda, algo relevante para cualquier inversionista o emprendedor inmobiliario. (Xataka, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>YPF, Shell y Pluspetrol proyectan ingresos de US$3.800 millones anuales en Vaca Muerta</title>
-      <link>https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-ypf-estima-ingresos-por-us3800-millones-anuales-en-un-proyecto-con-shell-y-pluspetrol-que-busca-entrar-al-rigi/</link>
-      <guid isPermaLink="false">lalupa-lectura-1225</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>El consorcio, que incluye a la estatal neuquina GyP, busca entrar al régimen de incentivos RIGI con un proyecto que contempla inversiones por US$23.000 millones durante 26 años. La meta es alcanzar 110.000 barriles diarios de petróleo a partir de 2031. Por que leerlo: Es un caso concreto de cómo un régimen de incentivos fiscales puede atraer inversión petrolera multimillonaria de largo plazo en América Latina. (Bloomberg Linea, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>El presupuesto venezolano de 2027 revela una economía cada vez más dependiente de deuda</title>
-      <link>https://www.bloomberglinea.com/latinoamerica/venezuela/el-presupuesto-venezolano-de-2027-anticipa-una-economia-que-necesita-mas-financiamiento/</link>
-      <guid isPermaLink="false">lalupa-lectura-1226</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Los ingresos ordinarios cubrirían menos de la mitad de los recursos previstos, por lo que el resto dependerá de ingresos extraordinarios y nuevo endeudamiento. Venezuela reconoce pasivos públicos equivalentes al 242% de su PIB, una de las cifras de deuda más altas de la región. Por que leerlo: Un retrato con cifras duras de cómo el gasto público descontrolado puede llevar a un país al límite de su sostenibilidad fiscal. (Bloomberg Linea, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>La energía, no los chips, podría ser el verdadero límite para el crecimiento de la IA</title>
-      <link>https://www.bloomberglinea.com/tecnologia/de-los-chips-a-la-energia-el-nuevo-desafio-que-podria-frenar-el-crecimiento-de-la-ia/</link>
-      <guid isPermaLink="false">lalupa-lectura-1227</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Deutsche Bank advierte que la capacidad de los centros de datos y el suministro eléctrico disponible podrían frenar la expansión de la inteligencia artificial antes que la escasez de semiconductores. El banco señala que esta limitación ayuda a explicar las valuaciones relativamente bajas de algunas compañías de chips. Por que leerlo: Ofrece una perspectiva financiera sobre el cuello de botella energético que podría frenar la carrera de la IA en los próximos años. (Bloomberg Linea, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Cientificos cuestionan un concepto de quimica ensenado hace casi un siglo</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261214203256.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1228</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Un equipo de Australia y el Reino Unido uso modelado computacional moderno para mostrar que el 'efecto inductivo', la explicacion tradicional de como se comportan los electrones dentro de las moleculas, no coincide con la evidencia en casos importantes. Los autores proponen una explicacion mas simple que podria obligar a reescribir libros de texto de quimica. Por que leerlo: Muestra como un concepto basico ensenado en todo el mundo puede estar equivocado y cambiar la forma de entender la quimica. (ScienceDaily, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Un diamante se convierte en grafito en microsegundos al ser impactado a ocho veces la velocidad del sonido</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261213035434.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1229</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Cientificos dispararon proyectiles de aluminio a unos 10.500 km/h contra un compuesto de diamante y observaron que, en microsegundos, parte del material se transformo en grafito, absorbiendo y disipando la energia del impacto. El hallazgo podria inspirar una nueva generacion de materiales de proteccion capaces de resistir condiciones extremas. Por que leerlo: Revela un mecanismo inesperado que podria usarse para disenar blindajes y materiales de proteccion mas eficientes. (ScienceDaily, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Huesos de 45.000 anos muestran que los primeros australianos ya variaban su dieta deliberadamente</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261213004658.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1230</guid>
-      <pubDate>Tue, 15 Dec 2026 08:21:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Un analisis de huesos hallados en Australia revela que los primeros humanos cazaban deliberadamente una amplia variedad de animales hace casi 50.000 anos, usando conocimiento ecologico sofisticado para sobrevivir en un clima impredecible. El hallazgo contradice la idea de que los humanos antiguos solo diversificaban su dieta cuando escaseaban sus alimentos preferidos. Por que leerlo: Cambia la idea establecida sobre como vivian y se adaptaban los primeros humanos modernos. (ScienceDaily, 4 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>

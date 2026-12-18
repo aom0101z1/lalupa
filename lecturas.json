@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-17"
+    "ultima_actualizacion": "2026-12-18"
   },
   "lecturas": [
+    {
+      "id": 1279,
+      "titulo": "Crowdfunding veloz vs. opinion experta: que predice mejor el exito de una startup",
+      "resumen": "Un estudio compara dos senales distintas para anticipar el exito de empresas que buscan financiacion colectiva: la velocidad con que el publico invierte dinero frente a la evaluacion de un panel de expertos. Los investigadores buscan determinar cual de las dos funciona mejor como indicador temprano de exito a largo plazo.",
+      "por_que_leerlo": "Ayuda a emprendedores e inversionistas a entender que senales realmente predicen el exito de un proyecto financiado por el publico.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "crowdfunding",
+        "startups",
+        "inversion",
+        "prediccion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-crowdfunding-hype-expert-opinion-startups.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1280,
+      "titulo": "Vulnerabilidad critica en Keycloak permite saltarse la autenticacion y tomar cuentas",
+      "resumen": "Se identifico una falla de seguridad en Keycloak, uno de los sistemas de gestion de identidad y acceso mas usados por empresas, que permite a un atacante eludir la autenticacion y apoderarse de cuentas. El CERT europeo publico una alerta oficial sobre el fallo, identificado con su propio CVE.",
+      "por_que_leerlo": "Si tu producto o empresa usa Keycloak para login, necesitas actualizar antes de que alguien explote esta falla.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "keycloak",
+        "vulnerabilidad",
+        "autenticacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1281,
+      "titulo": "Fallo en el autocompletado de 1Password filtraba nombres, correos y tarjetas parciales",
+      "resumen": "Una vulnerabilidad en la funcion de autocompletado de 1Password permitia que sitios web maliciosos extrajeran nombres, correos electronicos y numeros parciales de tarjetas de credito guardados por los usuarios. El hallazgo, documentado por investigadores de seguridad, genero alta discusion por el riesgo para millones de usuarios de gestores de contrasenas.",
+      "por_que_leerlo": "Si usas un gestor de contrasenas como 1Password, conoceras un riesgo real de filtracion de datos y por que vale la pena revisar tus configuraciones.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "gestores de contrasenas",
+        "filtracion de datos",
+        "1password"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1282,
+      "titulo": "Mistral se alía con Nvidia para competir con la IA abierta de China",
+      "resumen": "Mistral lanza los modelos NemoChonks en colaboración con Nvidia, apostando por hacer más con menos recursos frente al dominio de EE.UU. y China en IA. Según el AI Index 2026 de Stanford, EE.UU. tuvo 59 modelos destacados en 2025, China 35 y Europa solo dos, lo que explica la urgencia europea de esta alianza.",
+      "por_que_leerlo": "Entiende cómo Europa intenta no quedarse atrás en la carrera de los modelos de IA abiertos, una referencia útil para quien construye con estas herramientas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "modelos abiertos",
+        "mistral",
+        "nvidia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1283,
+      "titulo": "Moody's baja a negativa la perspectiva de Colombia pero mantiene su calificación Baa3",
+      "resumen": "La calificadora advirtió que el ajuste fiscal del gobierno podría ser insuficiente para frenar el crecimiento de la deuda pública, mientras los mayores costos de financiación elevan los riesgos. Colombia conserva su grado de inversión con la nota Baa3.",
+      "por_que_leerlo": "Entender el riesgo fiscal del país ayuda a anticipar movimientos en tasas de interés, tipo de cambio y costo de la deuda.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "colombia",
+        "deuda publica",
+        "calificacion crediticia",
+        "economia"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/economia/moody-s-cambio-a-negativa-la-perspectiva-de-colombia-pero-sostiene-la-nota-soberana-baa3-4549302"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1284,
+      "titulo": "Terremoto de Venezuela fue uno de los tres más intensos jamás documentados, según Stanford",
+      "resumen": "Investigadores de Stanford determinaron que la intensidad del movimiento del suelo durante el sismo en Venezuela fue casi el doble de lo que soportaban las construcciones del país. El hallazgo lo ubica entre los tres eventos sísmicos más fuertes registrados con instrumentos.",
+      "por_que_leerlo": "Explica con datos concretos por qué falló la infraestructura y qué implica para el diseño sismorresistente en la región.",
+      "seccion": "ciencia",
+      "tags": [
+        "sismologia",
+        "ingenieria estructural",
+        "venezuela",
+        "terremotos"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/stanford-revela-que-el-terremoto-de-venezuela-genero-una-de-las-tres-sacudidas-mas-intensas-jamas-documentadas/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1285,
+      "titulo": "Nueva IA conversacional explica en lenguaje simple que hace cada proteina",
+      "resumen": "Ingenieros de la Universidad de California en San Diego crearon una herramienta de inteligencia artificial que predice y explica en lenguaje natural la funcion de proteinas, incluso sugiriendo roles biologicos no documentados previamente.",
+      "por_que_leerlo": "Muestra como la IA generativa acelera la investigacion biomedica al traducir datos complejos en explicaciones comprensibles.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "biotecnologia",
+        "proteinas",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1286,
+      "titulo": "Los huracanes fuertes pierden fuerza mas rapido tras tocar tierra, pero los debiles duran mas",
+      "resumen": "Un estudio de la Universidad de Texas en Austin encontro que los huracanes intensos se debilitan mas rapido tras tocar tierra que en decadas pasadas, mientras las tormentas mas debiles persisten por mas tiempo. Los investigadores vinculan este cambio a patrones de viento, humedad y otras condiciones asociadas al calentamiento global.",
+      "por_que_leerlo": "Ofrece evidencia concreta de como el cambio climatico esta alterando el comportamiento de los huracanes y los riesgos que representan.",
+      "seccion": "ciencia",
+      "tags": [
+        "clima",
+        "huracanes",
+        "evidencia cientifica",
+        "cambio climatico"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1287,
+      "titulo": "Como pudo la Luna perder sus elementos volatiles sin un gran impacto",
+      "resumen": "Cientificos proponen un mecanismo alternativo a la teoria del gran impacto para explicar por que la Luna carece de elementos volatiles como nitrogeno, azufre y zinc, que normalmente se evaporan con facilidad.",
+      "por_que_leerlo": "Desafia una explicacion aceptada sobre el origen lunar con una nueva hipotesis cientifica.",
+      "seccion": "ciencia",
+      "tags": [
+        "luna",
+        "astronomia",
+        "geologia",
+        "origen"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1288,
+      "titulo": "Avance en frio extremo acerca la conexion entre computadoras cuanticas",
+      "resumen": "Investigadores de la Universidad Chalmers en Suecia lograron un paso clave hacia la interconexion de multiples computadoras cuanticas usando tecnicas de enfriamiento extremo, un requisito necesario para escalar estos sistemas en areas como farmacos, energia e inteligencia artificial.",
+      "por_que_leerlo": "Explica un avance tecnico concreto hacia la computacion cuantica a gran escala, clave para entender hacia donde va esta tecnologia.",
+      "seccion": "tecnologia",
+      "tags": [
+        "computacion cuantica",
+        "ingenieria",
+        "energia",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1289,
+      "titulo": "Un pequeno gusano elimina mas del 60% de su propio ADN y los cientificos no saben por que",
+      "resumen": "Investigadores identificaron un gusano que descarta mas del 60% de su genoma durante el desarrollo embrionario, un proceso aun sin explicacion que podria inspirar nuevas herramientas para manipular grandes secciones del genoma.",
+      "por_que_leerlo": "Presenta un misterio biologico con potencial aplicacion en ingenieria genetica.",
+      "seccion": "ciencia",
+      "tags": [
+        "genetica",
+        "biologia",
+        "adn",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-tiny-worm-deletes-dna-dont.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
+    {
+      "id": 1290,
+      "titulo": "Los VC indios se vuelven mas cautos y golpean a las startups de deep tech",
+      "resumen": "En India, el numero de startups de deep tech que logro su primera ronda de inversion cayo 53% en 2026, evidenciado por las dificultades de financiamiento de la startup Copperhead. El dato revela que los fondos de riesgo prefieren apuestas de menor riesgo pese al impulso gubernamental a la tecnologia profunda.",
+      "por_que_leerlo": "Muestra como el apetito de riesgo de los inversionistas puede frenar sectores estrategicos, una leccion util para emprendedores de deep tech en mercados emergentes.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "capital de riesgo",
+        "deep tech",
+        "india",
+        "financiamiento"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 02:00",
+      "auto_generated": true
+    },
     {
       "id": 1267,
       "titulo": "Vulnerabilidad 'DirtyWrap' permite escalar privilegios en todos los kernels Linux desde la version 4.20",
