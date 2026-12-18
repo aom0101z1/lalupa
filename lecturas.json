@@ -27,6 +27,282 @@
   },
   "lecturas": [
     {
+      "id": 1291,
+      "titulo": "IA de Anthropic y OpenAI resuelven en horas una conjetura matematica de 47 anos",
+      "resumen": "Anthropic publico un articulo de 70 paginas escrito por su modelo Claude con la prueba de la conjetura de Valiant, un problema matematico sin resolver desde hace casi 50 anos; horas despues OpenAI publico resultados similares con su propio modelo.",
+      "por_que_leerlo": "Muestra que la IA ya puede generar matematicas originales y de alto nivel, no solo resolver problemas conocidos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "matematicas",
+        "claude",
+        "openai"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 9,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1292,
+      "titulo": "Un 'reloj de voz' con IA predice el envejecimiento del cerebro y el cuerpo",
+      "resumen": "Cientificos crearon un sistema de IA que analiza patrones de habla para estimar la edad biologica del cerebro; en un estudio con casi 3.000 personas, quienes sonaban mas viejos de lo que eran mostraron senales de envejecimiento acelerado y peor funcion cognitiva.",
+      "por_que_leerlo": "Una herramienta de bajo costo basada en voz podria anticipar deterioro cognitivo antes de que aparezcan sintomas.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "envejecimiento",
+        "salud",
+        "cognicion"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1293,
+      "titulo": "Policia de California recupera chips de Nvidia robados por US$200 millones",
+      "resumen": "Autoridades arrestaron a una banda de ladrones de carga acusada de robar chips de Nvidia valorados en US$200 millones; la empresa logro recuperar la mercancia. El caso ocurre en medio de un escrutinio creciente a Nvidia por el posible contrabando de sus semiconductores hacia China.",
+      "por_que_leerlo": "Muestra como el crimen organizado ya apunta directamente al hardware de IA mas valioso del mercado.",
+      "seccion": "tecnologia",
+      "tags": [
+        "nvidia",
+        "robo",
+        "seguridad",
+        "chips"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1294,
+      "titulo": "NoModem: logran conexión LTE en un ESP32-S3 de 5 dólares sin chip modem ni SIM",
+      "resumen": "Un proyecto de código abierto demuestra que es posible conectarse a redes LTE usando solo un microcontrolador ESP32-S3 de 5 dólares, sin necesidad de un chip modem dedicado ni una tarjeta SIM física. El repositorio en GitHub acumuló cientos de puntos en Hacker News por lo inusual del enfoque y su bajísimo costo de implementación.",
+      "por_que_leerlo": "Muestra una forma radicalmente más barata de conectar dispositivos IoT a redes celulares, útil para quien diseña hardware conectado.",
+      "seccion": "tecnologia",
+      "tags": [
+        "iot",
+        "electronica",
+        "lte",
+        "hardware"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://github.com/jonathanmuller/NoModem"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1295,
+      "titulo": "Verifican formalmente la seguridad de Signal a nivel de código máquina",
+      "resumen": "Un paper académico publicado en arXiv presenta una verificación formal de las garantías criptográficas de Signal directamente sobre el código máquina compilado, un nivel de rigor poco común que descarta errores introducidos por el compilador. El trabajo generó alto interés técnico en Hacker News por su metodología y alcance.",
+      "por_que_leerlo": "Ofrece una de las pruebas más rigurosas hasta ahora de que el protocolo de mensajería más auditado del mundo realmente hace lo que promete.",
+      "seccion": "tecnologia",
+      "tags": [
+        "criptografia",
+        "seguridad",
+        "verificacion formal",
+        "signal"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://arxiv.org/abs/2612.26424"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1296,
+      "titulo": "El telescopio Webb capta posibles 'estrellas primigenias' sin elementos pesados",
+      "resumen": "Astronomos usando el telescopio James Webb identificaron en la galaxia Hebe, formada cuando el universo tenia solo 440 millones de anos, estrellas 'pristinas' sin elementos mas pesados que el hidrogeno y el helio, candidatas a ser parte de la primera generacion estelar del cosmos.",
+      "por_que_leerlo": "Es la primera evidencia observacional directa de como pudieron ser las primeras estrellas del universo.",
+      "seccion": "ciencia",
+      "tags": [
+        "astronomia",
+        "telescopio webb",
+        "estrellas",
+        "universo temprano"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1297,
+      "titulo": "Las paredes de cuevas prehistoricas conservaron ADN humano durante miles de anos",
+      "resumen": "Investigadores descubrieron que la roca de paredes de cuevas puede preservar ADN humano antiguo durante milenios, abriendo la posibilidad de identificar geneticamente a los autores de algunas de las pinturas rupestres mas antiguas de la humanidad.",
+      "por_que_leerlo": "Una tecnica que podria resolver uno de los grandes misterios de la arqueologia: quien pinto el arte rupestre.",
+      "seccion": "ciencia",
+      "tags": [
+        "arqueologia",
+        "adn antiguo",
+        "genetica",
+        "prehistoria"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-16",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1298,
+      "titulo": "Nuevo metodo controla espines nucleares en silicio para mejorar qubits",
+      "resumen": "Fisicos de la Universidad de Rochester desarrollaron una tecnica que usa electrones en movimiento para alinear miles de pequenos imanes atomicos dentro de un chip de silicio, en lugar de usar campos magneticos externos, logrando qubits mas estables.",
+      "por_que_leerlo": "Un avance concreto hacia computadoras cuanticas mas confiables basadas en silicio, el material dominante de la industria de chips.",
+      "seccion": "tecnologia",
+      "tags": [
+        "computacion cuantica",
+        "qubits",
+        "silicio",
+        "fisica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1299,
+      "titulo": "Modelos de fisica explican como crecen los tumores de seno durante anos",
+      "resumen": "Un equipo liderado por la Universidad de Leipzig modelo por primera vez, con datos histologicos de mas de 2.000 pacientes, como se desarrollan los tumores invasivos de mama a lo largo de los anos y como ese patron de crecimiento se relaciona con el pronostico de cada paciente.",
+      "por_que_leerlo": "Aplicar fisica a datos reales de miles de pacientes podria mejorar la prediccion del pronostico del cancer de mama.",
+      "seccion": "ciencia",
+      "tags": [
+        "cancer",
+        "fisica",
+        "medicina",
+        "modelos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1300,
+      "titulo": "Nuevo metodo busca vida en el hielo marciano sin asumir como luce la vida alienigena",
+      "resumen": "El proyecto Agnostic Life Finder (ALF) de la NASA propone extraer, concentrar y analizar de forma autonoma polielectrolitos en hielo marciano para detectar vida, incluso formas desconocidas. Se basa en la Teoria del Polielectrolito del Gen, que sostiene que la evolucion darwiniana requiere universalmente polimeros cargados, y promete mejorar la sensibilidad de deteccion en varios ordenes de magnitud.",
+      "por_que_leerlo": "Muestra un enfoque radicalmente distinto para buscar vida fuera de la Tierra sin asumir que debe parecerse a la vida terrestre.",
+      "seccion": "ciencia",
+      "tags": [
+        "marte",
+        "astrobiologia",
+        "busqueda de vida",
+        "nasa"
+      ],
+      "fuente": {
+        "nombre": "NASA",
+        "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1301,
+      "titulo": "Autofac quiere automatizar la fabricacion de tuberias industriales, un negocio poco vistoso pero enorme",
+      "resumen": "Mientras el capital de riesgo suele enfocarse en productos vistosos como cohetes y reactores nucleares, la startup Autofac apuesta por automatizar la produccion de tuberias metalicas industriales. La tesis es que al bajar al detalle operativo de esas megaindustrias surgen oportunidades menos glamorosas pero igual de grandes, como las lineas de fluidos.",
+      "por_que_leerlo": "Una leccion de como encontrar oportunidades de negocio en los eslabones menos atractivos de industrias de alto perfil.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "manufactura",
+        "startups",
+        "capital de riesgo",
+        "automatizacion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
+      "id": 1302,
+      "titulo": "Lecciones de fabricar tu primer producto de hardware en Shenzhen",
+      "resumen": "Un emprendedor relata de primera mano el proceso de llevar un prototipo de hardware a fabricación en Shenzhen, incluyendo cómo encontrar fábricas, negociar costos y evitar errores comunes de los primerizos. El relato detalla decisiones prácticas sobre moldes, proveedores y control de calidad.",
+      "por_que_leerlo": "Es una guía práctica basada en experiencia real para quien quiere pasar de un prototipo a producción en serie de un producto físico.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "hardware",
+        "manufactura",
+        "shenzhen",
+        "emprendimiento"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 8,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-18 16:41",
+      "auto_generated": true
+    },
+    {
       "id": 1279,
       "titulo": "Crowdfunding veloz vs. opinion experta: que predice mejor el exito de una startup",
       "resumen": "Un estudio compara dos senales distintas para anticipar el exito de empresas que buscan financiacion colectiva: la velocidad con que el publico invierte dinero frente a la evaluacion de un panel de expertos. Los investigadores buscan determinar cual de las dos funciona mejor como indicador temprano de exito a largo plazo.",
