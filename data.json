@@ -221,6 +221,258 @@
   ],
   "casos": [
     {
+      "id": 4177,
+      "titulo": "Banco de la República sube tasas de interés a 12,50% en última reunión del año",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "En su última reunión de 2026, el Banco de la República decidió subir la tasa de interés a 12,50%, en una votación dividida (4 de 7 codirectores a favor). El gerente Leonardo Villar explicó que la decisión responde a la inflación anual de noviembre (6,6%), el alza del salario mínimo para 2027 y el deterioro de las condiciones financieras internacionales.",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Leonardo Villar"
+      ],
+      "entidad": "Banco de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4176,
+      "titulo": "De la Espriella inicia construccion de puente entre Fundacion y Aracataca bajo medidas de seguridad reforzadas",
+      "categoria": "obras",
+      "fecha": "2026-12-18",
+      "descripcion": "El presidente Abelardo de la Espriella encabezo en Fundacion (Magdalena) el inicio de la construccion de un puente que conectara ese municipio con Aracataca. El evento se realizo con medidas de seguridad reforzadas, incluida una capsula de vidrio para proteger al mandatario, quien reconocio que el pais atraviesa una etapa compleja en materia de seguridad.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/abelardo-de-la-espriella-retoma-apariciones-en-cabina-de-vidrio-atentados-OC45038464",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4175,
+      "titulo": "Disidencias de las FARC montan reten ilegal en via Popayan-Pasto y queman tractomula",
+      "categoria": "seguridad",
+      "fecha": "2026-12-18",
+      "descripcion": "Disidencias de las FARC instalaron un reten ilegal en la via que conecta Popayan con Pasto y quemaron una tractomula tipo ninera, en un nuevo hecho de violencia armada en el suroccidente del pais durante el gobierno de Abelardo de la Espriella.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/cali/articulo/disidencias-de-las-farc-montaron-reten-ilegal-en-la-via-popayan-pasto-y-quemaron-tractomula-tipo-ninera/202645/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4174,
+      "titulo": "Mujer secuestrada por el ELN es hallada muerta tras mas de 100 dias de cautiverio",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-11-27",
+      "descripcion": "Una mujer fue hallada sin vida tras permanecer 101 dias secuestrada junto con tres policias por el ELN en el noreste de Colombia. El hallazgo se produjo en medio de los operativos de rescate de las autoridades en la region.",
+      "evidencia": "Reportado por El Mundo",
+      "fuentes": [
+        {
+          "nombre": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/11/27/6b0929b4e4d4d8314a8b4580.html",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "ELN / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4173,
+      "titulo": "Oleada de ataques con drones de grupos guerrilleros deja 6 militares muertos y 15 heridos",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-14",
+      "descripcion": "Colombia enfrenta una inedita oleada de ataques con drones explosivos atribuidos a grupos guerrilleros en los ultimos dias, que dejaron seis militares fallecidos y unos 15 heridos. El presidente Abelardo de la Espriella califico lo ocurrido como uno de los mayores desafios de seguridad nacional de su gobierno.",
+      "evidencia": "Reportado por Diario EL PAIS Uruguay",
+      "fuentes": [
+        {
+          "nombre": "Diario EL PAIS Uruguay",
+          "url": "https://www.elpais.com.uy/mundo/colombia-sufre-una-inedita-oleada-de-drones-mortales-lanzados-por-grupos-guerrilleros-en-los-ultimos-dias",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Ejercito Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4172,
+      "titulo": "Ministerio de Hacienda cierra subastas de TES de largo plazo 2026 con $82,1 billones",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "El Ministerio de Hacienda finalizo las subastas de TES de largo plazo correspondientes a 2026 con emisiones totales por $82,1 billones. Las operaciones se reanudaran el 6 de enero de 2027 con una colocacion en UVR, segun informo el Gobierno Nacional.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/minhacienda-termino-subastas-de-tes-de-largo-plazo-2026-emisiones-821-billones/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4171,
+      "titulo": "Alejandro Ordóñez posesiona a Ceferino Mosquera como presidente de la Acción Comunal nacional",
+      "categoria": "gabinete",
+      "fecha": "2026-12-18",
+      "descripcion": "El ministro del Interior, Alejandro Ordóñez, posesionó a Ceferino Mosquera Murillo como presidente de la Confederación Nacional de Acción Comunal, en un acto realizado en la sede del Ministerio del Interior.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/alejandro-ordonez-posesiono-en-la-presidencia-de-la-accion-comunal-nacional-ceferino",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Alejandro Ordoñez",
+        "Ceferino Mosquera"
+      ],
+      "entidad": "Ministerio del Interior",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4170,
+      "titulo": "Congreso aprueba fin de contratos de prestación de servicios desde 2027 tras facultades a De la Espriella",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "Tras otorgarle facultades extraordinarias al presidente Abelardo de la Espriella en la Ley de Rescate Fiscal, el Congreso anunció que los contratos de prestación de servicios para trabajadores estatales serán eliminados a partir de 2027, como parte de la reestructuración laboral del Estado.",
+      "evidencia": "Reportado por RED+ Noticias",
+      "fuentes": [
+        {
+          "nombre": "RED+ Noticias",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdHQzVHRjZzc4TXB3OUxDNmZ0dFR2WkgwTUdsdGZqbW9nMVBKTVczLTd2eGJVbW5acm5TVXU0VF9sRGMtTGg1YWlPREUzZEZqNjdlX3ZZZGJ2blRGbVVvZHBIcUN0UVRtQnZnbl9mRDZvdkdiRHBzdXZTcHZDZ1B0YjVoZ1lReXVHaFJfQlVOQWpTQ3lHd2ZzSkNKRFhMTkgzMi1QbnU5S3ZzRXZFalFvajZ3djhfVEtJS1VGemc5bjNDYkFSczVhbVB5b3hYUHl4UmZqQWJYRmpTNkg0YXNETlNZQm1jOFFzZ1RtYkZ6NU1EYjU1Vll6cTIwOW81UEFiQ2lJQQ?oc=5",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4169,
+      "titulo": "Gremio ladrillero advierte que impuesto al carbono de la Ley de Rescate encarecería reconstrucción tras el terremoto",
+      "categoria": "dineros",
+      "fecha": "2026-12-18",
+      "descripcion": "El gremio ladrillero advirtió que el impuesto al carbono incluido en la Ley de Rescate Económico del Gobierno de De la Espriella encarecería los materiales de construcción necesarios para la reconstrucción de las zonas afectadas por el terremoto de agosto de 2026, lo que podría retrasar o encarecer las obras de reconstrucción en los departamentos afectados.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNNjdLYmNVX3pHdWZUZVhnU2RiMVhFOE40Y1Q5QW44V0VsWV8tY0Y4MUljRHN5T25KQ3Q5V2tvaVN1ZHIxdTN4Yi1DSXlmYUZ6ZkFpV1JaTDdjUGI1c3hvdXFKUllIQl9yQllsa1hpU1dxQVg5ZTE3M1dzTDNuaU9OV2lUOW1UckMwTlZoZmxUNEJRZFc0c1JhTlRsZmR0Qlo1Vm1Rbzl0OVJPRzkwQ25YWXFpSmlpOGhJTXpnZnRaRkpLMUVTZVMwQU9GUDdIS0gzdWEwVUVvTlBlRmlnR0ZSM2hBTFRrWld1YVhrbUc1aGtEMHZUWnl0X0t4TGczeFhiZmpRdk5RcERHU3JncXdvN2hRdFV5cGhlOVNjN21xN1ZPMzNncGRxRm5pU0pBYmQ3aE1GbnpBRm4waEXSAdYCQVVfeXFMUFNkZ2ctaGl5SC1KdWl1VU01ZUk3ZUFXd0o4Q2R6V3BUM0d5Mi1mTTRFcTk5Zkd2VUZaNUxyWHJJZFppaVZCSWVrTE9zM2RFdWQwWWN5a0xTNmxDNXdndnpKX2RteUpmekRsbzR1Vm9PcXczQnZFT2F4ZzZNdjFINVVrdk02S1A2WndvVEZIMnVzOHl6R3JRLUM1M3NUYXhPQkpoNlk1aG5rNEF4QkxKbDEwbkNXU1VXcnNSaTV4M29MWXZRNWVaUWlVVE9iWGhpSUZ4SjhQRWxCc3ZnQWFJZDVoSXl6YXpxMXVQVktYQ29WaFpLVWMxM0hQVWFRbTFSbXlGbHJMS25pU3hwRGJvdTV6c2lHTXVBZ2Q4MUZNb0pNeXBCRmZ3Zm9IMlpyNmZNa1RPdWNmd2NnVkt0YlJNa2xaelA4b0NpczI2VmJ3MEFWWE4zVWxR?oc=5",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gremio ladrillero / Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
+      "id": 4168,
+      "titulo": "Moody's mantiene calificación negativa de Ecopetrol por vínculos con el Gobierno",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "Moody's mantuvo la calificación de Ecopetrol en Ba2 pero con perspectiva negativa, decisión relacionada con los vínculos crediticios de la petrolera con el Gobierno Nacional y la incertidumbre sobre los pagos pendientes del Fondo de Estabilización de Precios de los Combustibles (FEPC).",
+      "evidencia": "Reportado por La Republica",
+      "fuentes": [
+        {
+          "nombre": "La Republica",
+          "url": "https://www.larepublica.co/economia/moody-s-mantuvo-la-calificacion-de-ecopetrol-en-ba2-pero-sigue-negativa-4550158",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Moody's / Ecopetrol / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4167,
+      "titulo": "Procuraduría paga presuntos sobrecostos en contrato tecnológico con Corporación Colombia Digital",
+      "categoria": "contratos",
+      "fecha": "2026-12-18",
+      "descripcion": "La Procuraduría firmó un contrato de $33.450 millones con la Corporación Colombia Digital que incluyó equipos tecnológicos con precios muy superiores al mercado, como un iPad por $9 millones y cinco pantallas por $691 millones. Se cuestiona también la intermediación de esa corporación, que recibió los recursos y subcontrató a otras empresas para ejecutar los trabajos.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/procuraduria-colombia-digital-presuntos-sobrecostos-ipad-pantallas-contrato-CE45051542",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Procuraduria General de la Nacion / Corporacion Colombia Digital",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 21:38"
+    },
+    {
       "id": 4166,
       "titulo": "Organizaciones alertan por IVA solar incluido en la Ley de Rescate",
       "categoria": "economia",
@@ -97140,7 +97392,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-18",
-    "total_casos": 4077,
+    "total_casos": 4088,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
