@@ -221,6 +221,406 @@
   ],
   "casos": [
     {
+      "id": 4141,
+      "titulo": "Senado aprueba aumento de impuestos a vehículos en Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "El Senado de la Republica aprobó un incremento en los impuestos para algunos vehículos dentro del articulado de la Ley de Rescate Fiscal, medida que busca aumentar el recaudo tributario como parte del ajuste fiscal propuesto por el Gobierno Nacional.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/vehiculos/articulo/senado-aprueba-aumento-de-impuestos-para-algunos-carros-en-colombia-estos-serian-los-vehiculos-afectados/202655/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4140,
+      "titulo": "Red de lavado de $326.000 millones del Clan del Golfo vincula a exgerente del DPS",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-17",
+      "descripcion": "Autoridades identificaron una red de lavado de activos por $326.000 millones vinculada al Clan del Golfo, que usaba empresas fachada y bienes a nombre de terceros. Entre los implicados figura una exgerente del Departamento Administrativo para la Prosperidad Social (DPS), entidad estatal, lo que evidencia posibles vínculos entre funcionarios públicos y estructuras de narcotráfico para ocultar dineros ilícitos mediante bienes de lujo.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/los-millonarios-bienes-de-la-red-que-habria-lavado-326-000-millones-del-clan-del-golfo-habia-una-exgerente-del-dps-quien-es-3610255",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [
+        "Exgerente del DPS"
+      ],
+      "entidad": "Departamento Administrativo para la Prosperidad Social (DPS) / Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58"
+    },
+    {
+      "id": 4139,
+      "titulo": "Colombia amplía conectividad aérea con EE.UU. con nuevas rutas a Cartagena",
+      "categoria": "internacional",
+      "fecha": "2026-12-18",
+      "descripcion": "El gobierno colombiano inauguró dos nuevas rutas aéreas entre Estados Unidos y Cartagena, en un evento en el Aeropuerto de Dulles con participación del ministro de Comercio, Mauricio Gómez Amín, y la embajadora María Consuelo Araújo.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/colombia-amplia-la-conectividad-aerea-con-ee-uu-con-dos-nuevas-rutas-a-cartagena/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Mauricio Gomez Amin",
+        "Maria Consuelo Araujo"
+      ],
+      "entidad": "Ministerio de Comercio, Industria y Turismo / Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4138,
+      "titulo": "Colombia interviene bienes del Clan del Golfo por más de US$200 millones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-18",
+      "descripcion": "El gobierno nacional intervino bienes del Clan del Golfo valorados en más de 200 millones de dólares. El presidente afirmó que cada peso del narcotráfico será perseguido y cada patrimonio construido con dinero manchado de sangre responderá ante la justicia.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/colombia-interviene-bienes-del-clan-del-golfo-valorados-en-mas-de-200-millones-de-dolares/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4137,
+      "titulo": "Fuerza Pública destruye fábrica de explosivos para drones en Bolívar",
+      "categoria": "seguridad",
+      "fecha": "2026-12-18",
+      "descripcion": "Operativo militar destruyó una fábrica de explosivos usados para fabricar drones empleados en ataques contra soldados en Bolívar. El presidente Abelardo De la Espriella celebró el resultado como un golpe a la alianza narcoterrorista.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/destruyen-fabrica-de-explosivos-para-drones-usados-contra-soldados-en-bolivar",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Ejercito Nacional / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4136,
+      "titulo": "Nueva cárcel de Riohacha recibe primeros 363 presos",
+      "categoria": "obras",
+      "fecha": "2026-12-18",
+      "descripcion": "El nuevo Establecimiento de Reclusión del Orden Nacional (ERON) de Riohacha, inaugurado el 25 de noviembre, comenzó a operar con el traslado de 363 internos, de una capacidad proyectada de 1.722 personas. El anuncio fue hecho por el presidente Abelardo de la Espriella.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/363-presos-trasladados-nueva-carcel-riohacha-capacidad-1-722-personas-IA45016349",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "INPEC / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4135,
+      "titulo": "DEA elogia operación antinarcóticos del gobierno De la Espriella",
+      "categoria": "internacional",
+      "fecha": "2026-12-18",
+      "descripcion": "La DEA destacó públicamente una operación del gobierno de Abelardo De la Espriella contra estructuras criminales, calificándola como un golpe al corazón del narcotráfico, en un gesto de reconocimiento a la cooperación bilateral en seguridad.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/mundo/articulo/dea-destaco-operacion-del-presidente-abelardo-de-la-espriella-asesto-un-golpe-al-corazon/202653/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "DEA / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4134,
+      "titulo": "De la Espriella anuncia intervención de la vía Medellín-Bogotá",
+      "categoria": "obras",
+      "fecha": "2026-12-18",
+      "descripcion": "El presidente Abelardo De la Espriella anunció una millonaria inversión para intervenir la vía Medellín-Bogotá, como parte de la agenda de infraestructura de su gobierno.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/presidente-abelardo-de-la-espriella-intervendra-la-via-medellin-bogota-esta-es-la-millonaria-inversion/202659/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4133,
+      "titulo": "17.000 trabajadores no perderán empleo por ajustes en Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "Cerca de 17.000 trabajadores no perderán su empleo en enero de 2027 gracias a la eliminación de ciertos artículos de la Ley de Rescate Fiscal, que mantiene sin cambios los subsidios asociados a sus empleos, según el balance del trámite legislativo.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTkItaVIwcmVKekNNVHpqUVd2RUhXU3N1bklzaF9yVDNjOUYxSUc1WnZEM3k4S19ZN21Ha1FEdW9MaUs1M0ZLS1lxYjR3SUVnMG42WHo4UmNWdHVZNVNpNlYyYnJwNUhCdXpQano5NXZqZHZNOGMybGRZNFFEOGJWOFZqQUJEa295UXJWR203bUhWRm9FLVlrdmV3TWZsSzlzd2NRbDQ2ZG9nYzRPNTZ3Nkp2SVlFY201SllPUXpsTHhNX2pBb0tiYkNFZG5YOF85OGlyX2xWS0RvR1BSbGR2cTNPOU04Rzl3Q2xkWUlKSlpyMjR1LXo0Q0U3OHMwV1MxS0tqX0VHM084WUsxZTBTbGRBMFN4RUNWNkQ3cGhpSGZMY21JeHFj0gHCAkFVX3lxTE5Qc0dZaDJpY29HUlRzZTNoYk5OUG1DQ0pJcDg3Z1hwdXZ1VXJtaDBLcW5CREtqZW03bTY2NVNxV3psLXFJSzhVWEJERV9LSGNGWmltNjlEOWs1T0pzZGh0NUVSY01hT3k3RlZNellmcVltTHdRTG1MNk5tVGdiM0NPTjlXVXZlanVvSnZZSlhzVlctZF9BM2IySHpLREktek1kSWlzdzlIZ01hc0JEbktiVERpM21KNngxS1VjTzJBODB6bWRhU2ZkQ2RZTFZTYWlfdG1DT2JncmdmbV96b0ZVRWJpUVBhUVZRVjlBT25QLUFQTFlHMkY2SG1pMkcxcjdHU0JNN1l3LVc3a2JYQklTMDA5SGJpU0Naa2J5M3Y0dVA2eXZEQXA3b05zRjJZWldUU3BfTGxfc0FoQmEzZ3RSX0E?oc=5",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda / Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4132,
+      "titulo": "Angie Rodríguez retira acusaciones de chantaje contra Laura Sarabia",
+      "categoria": "mentiras",
+      "fecha": "2026-12-17",
+      "descripcion": "La exdirectora del Dapre, Angie Rodríguez, rectificó públicamente las acusaciones que había hecho en tres entrevistas sobre un presunto chantaje de Laura Sarabia a Gustavo Petro, reconociendo que no tenía pruebas para sustentar dichos señalamientos.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/angie-rodriguez-rectifico-acusaciones-en-contra-de-laura-sarabia-retiro-senalamientos-de-chantaje-a-gustavo-petro-y-reconocio-que-no-tenia-pruebas-3610219",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [
+        "Angie Rodriguez",
+        "Laura Sarabia",
+        "Gustavo Petro"
+      ],
+      "entidad": "Dapre",
+      "estado": "Desmentido",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58"
+    },
+    {
+      "id": 4131,
+      "titulo": "Cancillería respalda inclusión de Segunda Marquetalia y Clan del Golfo en lista de terroristas de Argentina",
+      "categoria": "internacional",
+      "fecha": "2026-12-17",
+      "descripcion": "La Cancillería de Colombia respaldó la decisión del gobierno de Argentina de incluir a la Segunda Marquetalia y al Clan del Golfo en su lista de organizaciones terroristas, vinculando la medida a la declaración conjunta del Escudo de las Américas para debilitar las redes de financiación de estos grupos armados.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/cancilleria-de-colombia-respaldo-que-el-gobierno-de-argentina-incluya-a-la-segunda-marquetalia-y-al-clan-del-golfo-en-su-lista-de-terroristas-3610178",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4130,
+      "titulo": "Atentado deja soldado muerto y tres heridos en Valle del Cauca",
+      "categoria": "seguridad",
+      "fecha": "2026-12-18",
+      "descripcion": "Un atentado en el Valle del Cauca dejó al menos un soldado muerto y tres heridos, dos días después de ataques con explosivos contra instalaciones de la Policía en Jamundí y Dagua, atribuidos a disidencias de las Farc que operan en la región.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/al-menos-un-soldado-muerto-y-tres-mas-heridos-deja-un-atentado-en-valle-del-cauca/",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4129,
+      "titulo": "Gobierno anuncia inversiones en agua, vías y vivienda para Antioquia",
+      "categoria": "obras",
+      "fecha": "2026-12-17",
+      "descripcion": "El presidente De la Espriella anunció que el acueducto El Sable, en el Eje Bananero de Antioquia, tiene asegurados sus recursos gracias a rentas de Hidroituango y del IDEA, como parte de un paquete de inversiones en agua potable, vías y vivienda para el departamento.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/gobierno-anuncia-inversiones-en-agua-potable-vias-y-vivienda-para-antioquia-estos-son-los-proyectos/",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional / IDEA / Hidroituango",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4128,
+      "titulo": "Abogados de 'Otoniel' desmienten version sobre declaracion contra Petro y Maduro",
+      "categoria": "mentiras",
+      "fecha": "2026-12-17",
+      "descripcion": "Los abogados de Dairo Antonio Usuga, alias 'Otoniel', desmintieron la version segun la cual el exjefe del Clan del Golfo tendria intencion de declarar ante la justicia de Estados Unidos contra el expresidente Gustavo Petro y el mandatario venezolano Nicolas Maduro, calificando las versiones como infundadas.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/que-hay-detras-de-la-supuesta-intencion-de-alias-otoniel-de-declarar-contra-petro-y-maduro-ya-hablaron-sus-abogados-CO44975153",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [
+        "Dairo Antonio Usuga alias Otoniel",
+        "Gustavo Petro",
+        "Nicolas Maduro"
+      ],
+      "entidad": "Defensa de alias Otoniel",
+      "estado": "Desmentido",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58"
+    },
+    {
+      "id": 4127,
+      "titulo": "Alcaldes de 27 capitales respaldan el ajuste fiscal del Gobierno",
+      "categoria": "economia",
+      "fecha": "2026-12-18",
+      "descripcion": "El alcalde de Bogota y presidente de Asocapitales, Carlos Fernando Galan, expreso el respaldo de las 27 ciudades capitales del pais al proyecto de ley de ajuste fiscal del Gobierno De la Espriella, en una reunion previa al debate legislativo sobre la iniciativa.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/carlos-fernando-galan-y-27-alcaldes-capitales-respaldan-ley-ajuste-fiscal-gobierno-abelardo-de-la-espriella-BA44998283",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "personas_involucradas": [
+        "Carlos Fernando Galan"
+      ],
+      "entidad": "Asocapitales / Alcaldia de Bogota",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4126,
+      "titulo": "Moody's rebaja perspectiva de Colombia a negativa",
+      "categoria": "economia",
+      "fecha": "2026-12-17",
+      "descripcion": "La calificadora Moody's rebajo la perspectiva de la deuda soberana de Colombia a negativa, aunque mantuvo la calificacion en grado de inversion (Baa3). La firma advirtio que el ajuste fiscal del Gobierno De la Espriella podria quedarse corto para frenar el ritmo de endeudamiento y los elevados costos de financiacion.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/atencion-moodys-rebajo-la-perspectiva-de-colombia-a-negativa-pero-mantuvo-la-calificacion-en-grado-de-inversion/",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Moody's / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4125,
+      "titulo": "47 capturados del Clan del Golfo en operativo contra la extorsion en el Atlantico",
+      "categoria": "seguridad",
+      "fecha": "2026-12-17",
+      "descripcion": "Autoridades capturaron a 47 integrantes del Clan del Golfo, 'Los Costeños' y 'Los Pepes' en una ofensiva contra la extorsion en el departamento del Atlantico. Entre los detenidos figura alias 'Caliche', senalado dinamizador de extorsiones y encargado de ocultar armamento, ademas de personas investigadas por homicidios, trafico de estupefacientes y hurtos.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/47-capturados-del-clan-del-golfo-en-ofensiva-contra-la-extorsion-en-el-atlantico",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "personas_involucradas": [
+        "Alias Caliche"
+      ],
+      "entidad": "Policia Nacional / Fiscalia General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-18 03:58",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4124,
       "titulo": "ICP advierte que impuesto a cigarrillos y licores en Ley de Rescate dispararía contrabando",
       "categoria": "economia",
@@ -96162,8 +96562,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-17",
-    "total_casos": 4035,
+    "ultima_actualizacion": "2026-12-18",
+    "total_casos": 4052,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
