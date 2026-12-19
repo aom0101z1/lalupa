@@ -23,9 +23,284 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-18"
+    "ultima_actualizacion": "2026-12-19"
   },
   "lecturas": [
+    {
+      "id": 1303,
+      "titulo": "China mantiene un plasma de fusión a 10 millones de grados durante más de cinco horas",
+      "resumen": "El reactor experimental HH70, desarrollado por la empresa privada china Energy Singularity, logró sostener un plasma a 10 millones de grados durante más de cinco horas continuas, superando una de las principales barreras técnicas para la fusión nuclear comercial. El hito acerca la posibilidad de centrales de fusión capaces de generar energía limpia de forma sostenida.",
+      "por_que_leerlo": "Muestra un avance concreto y medible hacia la energía de fusión, clave para entender hacia dónde va la próxima revolución energética.",
+      "seccion": "tecnologia",
+      "tags": [
+        "fusion nuclear",
+        "energia",
+        "china",
+        "plasma"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 9,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1304,
+      "titulo": "Mayor gasto en I+D aumenta las alertas de quiebra que emiten los auditores",
+      "resumen": "Un estudio encuentra que las empresas que invierten mas en investigacion y desarrollo reciben con mayor frecuencia advertencias de insolvencia por parte de sus auditores, pese a que el gasto total en I+D en EE.UU. supero los US$993.000 millones en 2024. Los auditores tienden a leer la inversion intensiva en innovacion como una senal de mayor riesgo financiero, no de fortaleza futura.",
+      "por_que_leerlo": "entender como los auditores interpretan la inversion en innovacion ayuda a emprendedores e inversionistas a anticipar senales de riesgo financiero.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "i+d",
+        "auditoria",
+        "riesgo financiero",
+        "innovacion"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-greater-companies-prompt-auditors-issue.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1305,
+      "titulo": "Quimicos convierten CO2 del aire en plastico reciclable que atrapa el carbono",
+      "resumen": "Un equipo de quimicos desarrollo un proceso que captura dioxido de carbono del aire y lo transforma en un plastico reciclable. Al reciclar el material, el carbono queda fijado dentro de un mineral, evitando que regrese a la atmosfera.",
+      "por_que_leerlo": "Muestra una via concreta para convertir un gas de efecto invernadero en un material util en vez de solo capturarlo y enterrarlo.",
+      "seccion": "ciencia",
+      "tags": [
+        "quimica",
+        "carbono",
+        "materiales",
+        "reciclaje"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1306,
+      "titulo": "Investigadores logran reciclar cemento endurecido calentándolo a 1.800°C en solo 60 segundos",
+      "resumen": "Un equipo de la Universidad Rice desarrolló un método que regenera cemento ya endurecido aplicando calor mediante corriente eléctrica durante apenas 60 segundos, logrando un mortero con resistencia similar al cemento Portland comercial. El hallazgo, publicado en Energy & Environmental Science, podría reducir la enorme huella de carbono de la industria cementera.",
+      "por_que_leerlo": "Ofrece una solución concreta y medible para uno de los mayores emisores industriales de CO2 del planeta.",
+      "seccion": "tecnologia",
+      "tags": [
+        "cemento",
+        "reciclaje",
+        "materiales",
+        "co2"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1307,
+      "titulo": "La agencia tributaria británica sufrió un hackeo y nunca avisó a 8,5 millones de afectados",
+      "resumen": "HM Revenue and Customs (HMRC) del Reino Unido fue víctima de un ciberataque que expuso datos de 8,5 millones de personas, pero la agencia nunca notificó a las víctimas del robo. El caso revela fallas graves de transparencia en instituciones públicas que manejan información sensible de contribuyentes.",
+      "por_que_leerlo": "Expone cómo una entidad estatal puede ocultar una brecha masiva de datos durante años, una lección sobre la opacidad del sector público.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "filtracion de datos",
+        "gobierno",
+        "privacidad"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1308,
+      "titulo": "Banco de la Republica sube su tasa de interes a 12,50% en su ultima reunion del ano",
+      "resumen": "En su reunion de cierre de 2026, el Banco de la Republica elevo la tasa de intervencion a 12,50%, citando la inflacion anual de noviembre y el alza del salario minimo para 2027 como factores decisivos, segun explico el gerente Leonardo Villar. La decision encarece el credito en el pais y busca anclar las expectativas de precios.",
+      "por_que_leerlo": "Entender el costo del dinero en Colombia es clave para cualquier decision de inversion, ahorro o financiamiento en 2027.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "banco de la republica",
+        "tasas de interes",
+        "inflacion",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1309,
+      "titulo": "El alza del salario mínimo en 2027 golpearía las utilidades de las pymes colombianas",
+      "resumen": "El incremento del salario mínimo para 2027 elevará los costos laborales que deben asumir las pequeñas empresas en Colombia. Un análisis advierte que, si no ajustan sus finanzas, sus utilidades podrían caer casi a la mitad el próximo año.",
+      "por_que_leerlo": "Si manejas una pyme en Colombia, estas cifras te sirven para planear tus costos laborales antes de que empiece 2027.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "salario minimo",
+        "pymes",
+        "costos laborales",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/el-costo-oculto-del-salario-minimo-lo-que-deberan-pagar-las-pequenas-empresas-por-sus-trabajadores-en-2027/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1310,
+      "titulo": "Noviembre de 2026 fue el primer mes con mas de 2°C de calentamiento global y El Nino solo explica parte",
+      "resumen": "En noviembre de 2026 la temperatura superficial promedio del planeta supero por primera vez en el registro moderno los 2°C por encima de niveles preindustriales. Los cientificos senalan que El Nino es apenas un factor parcial detras de este record de calor y tormentas extremas.",
+      "por_que_leerlo": "conocer con datos concretos que tan cerca estamos de los umbrales climaticos mas criticos.",
+      "seccion": "ciencia",
+      "tags": [
+        "cambio climatico",
+        "calentamiento global",
+        "el nino",
+        "clima"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1311,
+      "titulo": "Fisicos hallan una regla fundamental para el conmutado de memorias magneticas",
+      "resumen": "Investigadores de HKUST y Tsinghua desarrollaron una teoria unificada sobre el cambio de estado deterministico en memorias magneticas, que podria servir de base para una nueva generacion de almacenamiento de datos ultrarrapido y eficiente en energia, clave para la IA y el computo de alto rendimiento.",
+      "por_que_leerlo": "entender el avance cientifico detras del almacenamiento de datos que necesitara la proxima generacion de inteligencia artificial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "memoria magnetica",
+        "almacenamiento de datos",
+        "fisica",
+        "ia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1312,
+      "titulo": "NASA logra por primera vez comunicacion cuantica entre un avion y una estacion terrestre",
+      "resumen": "Investigadores de NASA en el Centro Glenn enviaron particulas individuales de luz entre una aeronave y una estacion en tierra, un primer paso hacia integrar sistemas aereos existentes en una futura red nacional de comunicaciones cuanticas seguras.",
+      "por_que_leerlo": "ver como avanza la tecnologia que podria blindar las telecomunicaciones del futuro contra el espionaje.",
+      "seccion": "tecnologia",
+      "tags": [
+        "comunicacion cuantica",
+        "telecomunicaciones",
+        "nasa",
+        "seguridad"
+      ],
+      "fuente": {
+        "nombre": "NASA",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1313,
+      "titulo": "Por que las ecuaciones de la fisica se repiten en areas sin relacion aparente",
+      "resumen": "Formulas de ramas muy distintas de la fisica a menudo se parecen entre si de forma sorprendente. Este ensayo de Quanta Magazine explora si esto se debe a coincidencia, a una verdad matematica universal subyacente, o simplemente a como los humanos eligen describir la naturaleza.",
+      "por_que_leerlo": "una mirada profunda a por que las matematicas funcionan tan bien para describir el mundo fisico.",
+      "seccion": "ciencia",
+      "tags": [
+        "fisica",
+        "matematicas",
+        "filosofia de la ciencia"
+      ],
+      "fuente": {
+        "nombre": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 7,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
+    {
+      "id": 1314,
+      "titulo": "El uso de antibioticos en la infancia se vincula con mayor riesgo de colon irritable en la adultez temprana",
+      "resumen": "Un estudio encontro que el uso repetido de antibioticos durante la infancia y la juventud temprana se asocia con probabilidades significativamente mas altas de desarrollar sindrome de intestino irritable antes de los 24 anos. Los investigadores sospechan que cambios duraderos en el microbioma intestinal explican parte de la relacion, con ciertos antibioticos mostrando asociaciones mas fuertes que otros.",
+      "por_que_leerlo": "un dato de salud respaldado por evidencia para pensar dos veces el uso repetido de antibioticos en ninos.",
+      "seccion": "ciencia",
+      "tags": [
+        "antibioticos",
+        "microbioma",
+        "salud intestinal",
+        "medicina"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-17",
+      "added_date": "2026-12-19 01:57",
+      "auto_generated": true
+    },
     {
       "id": 1291,
       "titulo": "IA de Anthropic y OpenAI resuelven en horas una conjetura matematica de 47 anos",
