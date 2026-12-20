@@ -221,6 +221,195 @@
   ],
   "casos": [
     {
+      "id": 4227,
+      "titulo": "Exdirectora del DAPRE Angie Rodríguez colabora con la justicia de Estados Unidos",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-19",
+      "descripcion": "Angie Rodríguez, exdirectora del Departamento Administrativo de la Presidencia (DAPRE) durante el gobierno Petro, se encuentra en Estados Unidos desde el 17 de diciembre de 2026 realizando colaboración testimonial y probatoria con la justicia de ese país. Aún no se ha revelado sobre qué proceso judicial especifico está colaborando, lo que genera especulacion sobre posibles vinculos con casos de corrupcion del gobierno saliente, como el escandalo UNGRD u otros procesos en curso contra exfuncionarios petristas.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/angie-rodriguez-colabora-con-la-justicia-de-estados-unidos",
+          "fecha": "2026-12-19"
+        }
+      ],
+      "personas_involucradas": [
+        "Angie Rodríguez"
+      ],
+      "entidad": "DAPRE",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39"
+    },
+    {
+      "id": 4226,
+      "titulo": "De la Espriella pide investigar a alcaldesa de San Onofre tras polemica con policias",
+      "categoria": "transparencia",
+      "fecha": "2026-12-19",
+      "descripcion": "El presidente Abelardo De la Espriella solicito investigar a la alcaldesa de San Onofre luego de una polemica que involucro a miembros de la Policia Nacional en el municipio.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-pidio-investigar-a-alcaldesa-de-san-onofre-tras-polemica-con-policias-esto-se-sabe/202615/",
+          "fecha": "2026-12-19"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Alcaldia de San Onofre",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4225,
+      "titulo": "Ataque con drones a estacion de Policia en Arenal del Sur, Bolivar",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "Se denuncio un ataque con drones contra la estacion de Policia de Arenal del Sur, en el departamento de Bolivar, en medio de la escalada de ataques con artefactos explosivos no tripulados atribuidos a grupos armados.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/denuncian-ataque-con-drones-a-la-estacion-de-policia-de-arenal-del-sur-bolivar/202651/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4224,
+      "titulo": "Inauguracion del Supermetro con presencia presidencial",
+      "categoria": "obras",
+      "fecha": "2026-12-20",
+      "descripcion": "El presidente Abelardo De la Espriella protagonizo la inauguracion del Supermetro, dedicando palabras al exfutbolista 'Teo' Gutierrez durante el evento.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/deportes/articulo/abelardo-de-la-espriella-protagoniza-la-inauguracion-del-supermetro-dedico-palabras-a-teo-gutierrez/202608/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Teofilo Gutierrez"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4223,
+      "titulo": "Gobierno reporta golpe al narcotrafico en aguas del Pacifico colombiano",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "El presidente Abelardo De la Espriella reporto un golpe contra el narcotrafico en aguas del Pacifico colombiano, segun nota confidencial de Semana, sin precisar cifras de incautacion ni capturados.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/confidenciales/articulo/presidente-abelardo-de-la-espriella-reporto-golpe-al-narcotrafico-en-aguas-del-pacifico-colombiano/202652/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Armada Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4222,
+      "titulo": "De la Espriella ordena corregir fallas en convocatorias ambientales",
+      "categoria": "transparencia",
+      "fecha": "2026-12-19",
+      "descripcion": "El presidente Abelardo de la Espriella ordenó corregir irregularidades detectadas en convocatorias ambientales dirigidas a entidades territoriales, pueblos indígenas, comunidades negras y zonas de erosión costera, tras hallazgos de fallas en los procesos de asignación de recursos.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/de-la-espriella-ordena-corregir-fallas-en-convocatorias-ambientales",
+          "fecha": "2026-12-19"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional / Ministerio de Ambiente",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4221,
+      "titulo": "Ruptura diplomática con Cuba, Nicaragua y tensión con China",
+      "categoria": "internacional",
+      "fecha": "2026-12-19",
+      "descripcion": "El gobierno de Abelardo de la Espriella concretó una ruptura diplomática con los regímenes de Cuba y Nicaragua y generó tensión con China, como parte de un giro en su política exterior orientado a estrechar relaciones con Washington. El movimiento marca un cambio sustancial respecto a la política exterior del gobierno anterior.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/cuba-nicaragua-y-china-lo-que-hay-detras-de-la-ruptura-diplomatica-de-de-la-espriella-con-los-regimenes-de-centroamerica-y-la-tension-con-pekin-3610521",
+          "fecha": "2026-12-19"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4220,
+      "titulo": "Liberación de exgerente de Prosperidad Social en caso que enfrentó a Petro y al Gobierno De la Espriella",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-19",
+      "descripcion": "Una jueza dejó en libertad a la exgerente de Prosperidad Social, entidad del gobierno Petro, en un proceso judicial que había generado un choque público entre el expresidente Gustavo Petro y el actual Gobierno de Abelardo de la Espriella. El caso sigue bajo investigación judicial tras la captura inicial.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa1V6a0xuMkNxRG9GellWWHVCWk1HOFZzblNHUHJLbE45Z2M1ZWhpdHNybi1iTlA4UUMwZnVjZDJQWC1LaTJzVzVsa29YTF9JRGc0OWd1UVBDNXVybmFoVU1RSDYtWFc0Uzd0NEdnQXNNOUtZZzN2SWtXTjFHMUxnV0x2dURFVFh5Ulo5TDVwUy1oZUVrbnY1dm83RGt6RmlXYXpZX3c4Z3VhN1FydzNyc01GOEVBanZQZEdZSDVYTXdSN1JuQ0VqRC1nT0Q3VlFVLUJfREtZYnhTYXNNOFlfZW1kLXd3ZUV3YVpxeHlWaDFVVnNfcWtLQlY2eTF3aTBkdUE?oc=5",
+          "fecha": "2026-12-19"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro"
+      ],
+      "entidad": "Prosperidad Social",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 03:39"
+    },
+    {
       "id": 4219,
       "titulo": "Nuevas escalas tarifarias del impuesto de renta tras aprobacion de reforma tributaria",
       "categoria": "economia",
@@ -98371,8 +98560,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-19",
-    "total_casos": 4130,
+    "ultima_actualizacion": "2026-12-20",
+    "total_casos": 4138,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
