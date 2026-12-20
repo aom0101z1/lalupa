@@ -221,6 +221,168 @@
   ],
   "casos": [
     {
+      "id": 4243,
+      "titulo": "Minagricultura alerta por competencia del arroz de EE.UU. tras cambios al TLC",
+      "categoria": "economia",
+      "fecha": "2026-12-20",
+      "descripcion": "El Ministerio de Agricultura calculó que una carga de arroz importada de EE.UU. llegaría $13.000 más barata que la producida en Colombia tras cambios al TLC, y anunció medidas de apoyo para fortalecer la competitividad de los arroceros nacionales.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/agro/carga-de-arroz-de-ee-uu-llegaria-13-000-mas-barata-que-la-colombiana-calcula-minagricultura-ante-cambios-al-tlc-508682",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Comercio, Industria y Turismo / Ministerio de Agricultura",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4242,
+      "titulo": "De la Espriella ordena intensificar controles en cárceles con decomisos de armas y drogas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "El presidente Abelardo De la Espriella reportó un operativo de control en cárceles que dejó el decomiso de 34 armas artesanales, 12 armas cortopunzantes, marihuana, cocaína, seis tarjetas SIM, 32 cargadores y licor.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/de-la-espriella-ordeno-intensificar-controles-en-carceles",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "INPEC / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4241,
+      "titulo": "Ministerio de Educación refuerza vigilancia del PAE en 21 territorios",
+      "categoria": "transparencia",
+      "fecha": "2026-12-20",
+      "descripcion": "El Ministerio de Educación amplió la vigilancia del Programa de Alimentación Escolar (PAE) en 21 territorios, mientras el programa alcanzó cobertura de más de 5,9 millones de estudiantes y se trabaja en actualizar criterios de asignación de raciones.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/ministerio-de-educacion-fortalece-vigilancia-del-pae-en-21-territorios",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Educacion Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4240,
+      "titulo": "Gobierno negocia exclusión del impuesto al carbono para fertilizantes en Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-20",
+      "descripcion": "El Ministerio de Agricultura, liderado por Indalecio Dangond Baquero, adelantó conversaciones con bancadas del Senado y la Cámara para excluir de la Ley de Rescate Económico los artículos que gravaban los fertilizantes con impuesto al carbono.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/impuesto-al-carbono-para-fertilizantes-saldria-de-la-ley-de-rescate",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Indalecio Dangond Baquero"
+      ],
+      "entidad": "Ministerio de Agricultura y Desarrollo Rural",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4239,
+      "titulo": "Fiscalía imputa a 'Niño Sebastián' por atentado contra casa del alcalde de Calamar",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "La Fiscalía General de la Nación imputó cargos a alias 'Niño Sebastián', señalado explosivista de las disidencias de las Farc, por el atentado de octubre de 2025 contra la vivienda del alcalde de Calamar, Guaviare, que dejó cuatro personas heridas. El caso avanza en el marco de la persecución judicial a estructuras armadas ilegales.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-imputo-a-nino-sebastian-senalado-explosivista-de-las-disidencias-por-atentado-contra-la-casa-del-alcalde-de-calamar-3610757",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Niño Sebastián"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4238,
+      "titulo": "De la Espriella anuncia nuevos nombramientos diplomaticos por merito",
+      "categoria": "gabinete",
+      "fecha": "2026-12-20",
+      "descripcion": "El presidente Abelardo de la Espriella anuncio nuevos nombramientos en cargos diplomaticos, enfatizando que las designaciones se realizaron bajo criterios de merito, en contraste con practicas de nombramientos politicos de gobiernos anteriores.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/confidenciales/articulo/abelardo-de-la-espriella-anuncia-nuevos-nombramientos-diplomaticos-por-merito/202634/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4237,
+      "titulo": "Congreso define excepciones al recorte de contratistas por prestacion de servicios en 2027",
+      "categoria": "economia",
+      "fecha": "2026-12-20",
+      "descripcion": "El Congreso de la Republica anuncio que solo algunos contratistas por prestacion de servicios quedaran exentos del recorte de personal dispuesto por el gobierno De la Espriella para la vigencia 2027, en el marco de la politica de austeridad del gasto publico.",
+      "evidencia": "Reportado por RED+ Noticias",
+      "fuentes": [
+        {
+          "nombre": "RED+ Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaEZ3aVlrdmlxRk9scTRlV004czVTVGpXOU4wRVZtMkQtSXZFYnlKaUhnUXA1T00zVktBY205VDR0dktKUzBSM1Mza3gxTF9sUFpscmx4YnNkMW9xc3ZyaFFHb1k4c2hNZkI4UDhlVnAtRUx0Z0V6a1hBTDZhOUwtUS1xTzNjQ1RBWEViOFNJZmNtTXFLYzVmUVdCQmdYMUNXUnp3ampxUUc0WWtzYkNzcTlPdHBVSnN2a25hU0JvZHIydzd4Q0ktdmlRZTd4aWFBN0RnNFhjV2lZVHhCWElKN0ktRHJVVlI3ejFkMERaLUdvSVNjT09nWEtFQU9fZ2VCTHBaSjlSTW0xczA?oc=5",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 21:06",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4236,
       "titulo": "Senado de EE.UU. rechaza nominación de embajador en Colombia pese a apoyo de De la Espriella",
       "categoria": "internacional",
@@ -98775,7 +98937,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-20",
-    "total_casos": 4147,
+    "total_casos": 4154,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
