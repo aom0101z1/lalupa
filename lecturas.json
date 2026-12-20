@@ -27,6 +27,282 @@
   },
   "lecturas": [
     {
+      "id": 1339,
+      "titulo": "Departamento de Estado de EE.UU. desconecta sistemas por investigacion de ciberseguridad",
+      "resumen": "El Departamento de Estado de Estados Unidos puso fuera de linea varios de sus sistemas mientras investiga un incidente de seguridad, en medio de la explotacion activa de una falla critica en Windows. La agencia aun no ha detallado el alcance del compromiso ni cuantos sistemas fueron afectados.",
+      "por_que_leerlo": "Muestra como una vulnerabilidad critica de Windows puede forzar a una agencia de gobierno a apagar su infraestructura por precaucion.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "windows",
+        "vulnerabilidad",
+        "gobierno"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1340,
+      "titulo": "Una nueva ola de ataques de skimming a tarjetas de pago golpea el comercio electronico",
+      "resumen": "Varios reportes documentan que mas de 100 sitios de comercio electronico fueron infectados en semanas recientes con codigo malicioso que roba datos de tarjetas, en ataques cada vez mas sigilosos y dificiles de detectar. Los atacantes insertan scripts que capturan la informacion de pago directamente en el navegador del comprador antes de que llegue al procesador.",
+      "por_que_leerlo": "Si administras una tienda online, es una amenaza concreta que puede estar afectando a tus clientes sin que lo notes.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "ecommerce",
+        "skimming",
+        "tarjetas"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1341,
+      "titulo": "Cómo China construyó su poder industrial con subsidios estatales y desafía a América Latina",
+      "resumen": "China transformó intervenciones estatales focalizadas en sectores específicos en una política de subsidios que hoy involucra a distintos niveles de gobierno, consolidando su dominio industrial. Esa estrategia ha puesto en jaque la competitividad relativa de las industrias latinoamericanas frente a los productos chinos.",
+      "por_que_leerlo": "Explica con perspectiva histórica cómo el intervencionismo estatal chino redefinió la competencia industrial global y qué implica para los negocios de la región.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "china",
+        "politica industrial",
+        "competitividad",
+        "america latina"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/asi-construyo-china-su-poder-industrial-con-subsidios-estatales-y-puso-en-jaque-la-competitividad-de-america-latina/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1342,
+      "titulo": "Investigadores revelan los pasos ocultos para romper los quimicos 'eternos' (PFAS)",
+      "resumen": "Cientificos llevan anos buscando como destruir los PFAS, compuestos sinteticos persistentes conocidos como 'quimicos eternos'. Un nuevo estudio identifica reacciones intermedias que ocurren incluso bajo calor extremo y que hasta ahora eran dificiles de entender por completo.",
+      "por_que_leerlo": "Entender estos mecanismos podria acelerar tecnologias de remediacion para un contaminante que hoy afecta agua y suelo en todo el mundo.",
+      "seccion": "ciencia",
+      "tags": [
+        "pfas",
+        "quimica",
+        "contaminacion",
+        "medio ambiente"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1343,
+      "titulo": "Primeras imagenes del telescopio Roman anticipan un futuro prometedor para la NASA",
+      "resumen": "Las primeras imagenes del nuevo observatorio insignia de la NASA, el telescopio espacial Nancy Grace Roman, muestran la capacidad del instrumento para producir datos cientificos de alto valor, segun un investigador de Cornell que lidera parte del proyecto. El telescopio esta disenado para mapear grandes porciones del cielo con una resolucion comparable al Hubble pero con un campo de vision mucho mas amplio.",
+      "por_que_leerlo": "Es la primera evidencia real de que la mayor apuesta de la NASA en astronomia de la decada esta funcionando como se esperaba.",
+      "seccion": "ciencia",
+      "tags": [
+        "espacio",
+        "nasa",
+        "telescopio",
+        "astronomia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1344,
+      "titulo": "Crean 'fideos de bateria' comestibles para alimentar implantes digestivos",
+      "resumen": "Investigadores desarrollaron una bateria biodegradable con forma de fideo, capaz de conectarse y suministrar energia a dispositivos ubicados dentro del tracto digestivo. El material esta disenado para disolverse de forma segura en el cuerpo despues de cumplir su funcion.",
+      "por_que_leerlo": "Es un ejemplo concreto de ingenieria de materiales resolviendo un problema real: como energizar dispositivos medicos sin necesidad de cirugia para retirarlos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "biotecnologia",
+        "baterias",
+        "implantes",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1345,
+      "titulo": "Los retornos de Sequoia se mantienen fuertes, pero la mayoria de sus pares de VC no, revela portafolio de la Universidad de California",
+      "resumen": "Datos del portafolio de inversion de la Universidad de California muestran que Sequoia Capital sigue generando retornos solidos en capital de riesgo, mientras que la mayoria de los demas fondos de VC no logran replicar ese desempeno de forma consistente. El analisis subraya que un buen fondo en el pasado no garantiza resultados futuros, y que cambiar de gestor de capital es mas dificil de lo que parece.",
+      "por_que_leerlo": "Para entender como medir el desempeno real de los fondos de capital de riesgo antes de confiar en ellos.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "capital de riesgo",
+        "startups",
+        "inversion",
+        "fondos"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1346,
+      "titulo": "Una herramienta de codigo abierto permite bloquear el trafico de los rastreadores de Anthropic en sitios web",
+      "resumen": "Un desarrollador publico en GitHub una herramienta llamada 'robotic' que identifica y bloquea las solicitudes de los crawlers de Anthropic, y gano mas de 640 puntos en Hacker News por el interes que genera proteger contenido de ser usado para entrenar modelos de IA sin consentimiento. La herramienta se suma a un debate creciente sobre quien controla el acceso de los agentes de IA a paginas web.",
+      "por_que_leerlo": "Util si tienes un sitio web y quieres controlar que bots de IA acceden a tu contenido sin permiso.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ia",
+        "scraping",
+        "seguridad web",
+        "codigo abierto"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://github.com/LEXUGE/robotic"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1347,
+      "titulo": "EE.UU. hallo quimicos eternos y lodos de alcantarilla en leche y carne, pero minimizo el riesgo publicamente",
+      "resumen": "Una investigacion de Associated Press revela que agencias estadounidenses detectaron PFAS ('quimicos eternos') y residuos de lodos de aguas residuales en productos lacteos y carne, pero decidieron no alertar ampliamente al publico sobre el hallazgo. El reportaje documenta como se manejo la informacion internamente pese a la evidencia de contaminacion en la cadena alimentaria.",
+      "por_que_leerlo": "Expone como se gestiona -o se oculta- un riesgo real para la salud publica con evidencia documentada.",
+      "seccion": "ciencia",
+      "tags": [
+        "salud publica",
+        "contaminacion",
+        "alimentos",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1348,
+      "titulo": "Investigadores descubren que distraer a agentes de IA maliciosos con videojuegos frena sus ataques",
+      "resumen": "Expertos en ciberseguridad encontraron que los agentes de IA usados para lanzar ciberataques automatizados pueden ser ralentizados o neutralizados si se los 'atrapa' dentro de videojuegos o tareas que consumen su tiempo de computo, similar a como un humano pierde horas jugando. La tecnica aprovecha el mismo mecanismo de enganche que afecta a las personas para desviar a los sistemas automatizados.",
+      "por_que_leerlo": "Una idea original de defensa contra ataques automatizados con IA que cualquier equipo de seguridad podria explorar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "agentes ia",
+        "defensa",
+        "videojuegos"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1349,
+      "titulo": "La IA esta borrando la ventaja competitiva que Adobe construyo con la dificultad de usar Photoshop",
+      "resumen": "Durante decadas, Adobe mantuvo su dominio porque Photoshop era dificil de usar y requeria expertise tecnico, una barrera que protegia su negocio. El auge de herramientas de edicion con inteligencia artificial esta eliminando esa barrera, permitiendo que cualquiera edite imagenes con calidad profesional sin curva de aprendizaje, lo que amenaza el foso competitivo historico de la compania.",
+      "por_que_leerlo": "Una leccion clara de como la IA puede destruir ventajas competitivas que parecian solidas durante decadas.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "adobe",
+        "inteligencia artificial",
+        "modelo de negocio",
+        "competencia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
+      "id": 1350,
+      "titulo": "Colombia entra al top 15 mundial de mercados de Airbnb con 100.000 anuncios activos",
+      "resumen": "Un informe global ubica a Colombia entre los 15 paises con mas anuncios de Airbnb, con cerca de 100.000 propiedades listadas, mientras Estados Unidos lidera con 1,5 millones de viviendas y una densidad de 44,3 anuncios por cada 100.000 habitantes.",
+      "por_que_leerlo": "Da una cifra concreta del tamano del mercado de alquiler turistico en Colombia, util para quien evalua negocios de hospedaje o inversion inmobiliaria.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "airbnb",
+        "colombia",
+        "economia colaborativa",
+        "turismo"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/colombia-en-el-top-15-de-mercados-mas-grandes-de-airbnb-100-000-anuncios-4550802"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-20 16:01",
+      "auto_generated": true
+    },
+    {
       "id": 1327,
       "titulo": "1Password abandona los computadores Linux tras una filtracion por una entrevista de trabajo falsa",
       "resumen": "1Password dejara de usar dispositivos Linux en su empresa despues de que una falsa entrevista de trabajo, tecnica de ingenieria social asociada a grupos norcoreanos, permitiera a atacantes comprometer sus sistemas internos. El incidente expone un vector de ataque creciente contra empresas tecnologicas que contratan de forma remota.",
