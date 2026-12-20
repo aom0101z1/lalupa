@@ -23,9 +23,284 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-19"
+    "ultima_actualizacion": "2026-12-20"
   },
   "lecturas": [
+    {
+      "id": 1327,
+      "titulo": "1Password abandona los computadores Linux tras una filtracion por una entrevista de trabajo falsa",
+      "resumen": "1Password dejara de usar dispositivos Linux en su empresa despues de que una falsa entrevista de trabajo, tecnica de ingenieria social asociada a grupos norcoreanos, permitiera a atacantes comprometer sus sistemas internos. El incidente expone un vector de ataque creciente contra empresas tecnologicas que contratan de forma remota.",
+      "por_que_leerlo": "Explica un vector de ataque real y creciente que cualquier empresa que contrata remoto deberia conocer.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "ingenieria social",
+        "linux",
+        "corea del norte"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1328,
+      "titulo": "La historia de los 'lobos terribles' resucitados por Colossal empieza a desmoronarse",
+      "resumen": "Nuevas revisiones periodisticas cuestionan las afirmaciones de Colossal Biosciences sobre haber 'revivido' al lobo terrible extinto mediante edicion genetica, senalando omisiones clave sobre que tan cerca estan realmente los animales del linaje original. El caso reabre el debate sobre el marketing cientifico en la industria de la desextincion.",
+      "por_que_leerlo": "Pone en perspectiva critica una de las promesas mas publicitadas de la biotecnologia reciente.",
+      "seccion": "ciencia",
+      "tags": [
+        "biotecnologia",
+        "desextincion",
+        "genetica",
+        "periodismo cientifico"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1329,
+      "titulo": "El jefe de interpretabilidad de IA de Google DeepMind renuncia y advierte de un 'Chernóbil de la IA'",
+      "resumen": "Neel Nanda, quien dirigió durante tres años el equipo que investiga la caja negra de los modelos de Google (Gemini), anunció su renuncia advirtiendo que el campo de la IA no avanza a tiempo para resolver sus problemas de seguridad e interpretabilidad. Es la segunda renuncia pública de un investigador de seguridad de Google en poco tiempo.",
+      "por_que_leerlo": "Una voz técnica de primera línea alerta sobre riesgos reales de la IA justo cuando la industria acelera su despliegue.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "seguridad ia",
+        "google deepmind"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1330,
+      "titulo": "Cuánto tardan las fintech en llegar a US$100 millones de ingresos: Nubank, Revout y Pomelo",
+      "resumen": "Estas tres fintech, con fuerte presencia en Colombia y la región, tomaron menos de cinco años en alcanzar una base de ingresos anuales recurrentes de US$100 millones, marcando un referente de velocidad de crecimiento para startups financieras en América Latina.",
+      "por_que_leerlo": "Da una vara concreta para medir el ritmo de crecimiento esperado de una fintech ambiciosa en la región.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fintech",
+        "startups",
+        "crecimiento",
+        "america latina"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/fintech-us100-millones-nubank-revout-pomelo/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1331,
+      "titulo": "Motai levanta US$110 millones para financiar motos de trabajo en Colombia",
+      "resumen": "La startup colombiana Motai cerro una ronda de financiacion por US$110 millones destinada a financiar motocicletas de trabajo, en un mercado donde se matricularon 1.259.561 motos nuevas entre enero y noviembre de 2026 segun ANDI y Fenalco con datos del RUNT. En los nueve paises de la Alianza MotoLatam se vendieron mas de 2,15 millones de unidades entre enero y julio, un 22% mas que el ano anterior.",
+      "por_que_leerlo": "Muestra como una fintech latinoamericana encontro una necesidad de credito gigante y desatendida en el mercado de motos de trabajo.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fintech",
+        "motos",
+        "financiamiento",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Contxto",
+        "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1332,
+      "titulo": "Confirman 100 nuevas senales de ondas gravitacionales que iluminan el origen de los agujeros negros",
+      "resumen": "Un equipo internacional de astrofisicos, incluidos investigadores de la Universidad de Birmingham, confirmo 100 nuevas detecciones de ondas gravitacionales. Los datos ofrecen pistas nuevas sobre como se forman, crecen y colisionan los agujeros negros, ampliando significativamente el catalogo de eventos conocidos.",
+      "por_que_leerlo": "Para entender, con datos duros, como se forman los agujeros negros y por que el catalogo de ondas gravitacionales crece tan rapido.",
+      "seccion": "ciencia",
+      "tags": [
+        "ondas gravitacionales",
+        "agujeros negros",
+        "astrofisica",
+        "astronomia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1333,
+      "titulo": "Las nuevas reglas que limpiaron el combustible naval podrian estar acelerando el calentamiento global",
+      "resumen": "Desde 2020, la Organizacion Maritima Internacional redujo en un 80% las emisiones de azufre de los barcos para mejorar la calidad del aire, pero esto elimino particulas de sulfato que reflejaban luz solar y enfriaban el planeta. Estudios recientes sugieren que esta perdida de enfriamiento esta contribuyendo mas de lo esperado al calentamiento global medido.",
+      "por_que_leerlo": "Muestra como una politica ambiental bien intencionada puede tener efectos climaticos inesperados y contraintuitivos.",
+      "seccion": "ciencia",
+      "tags": [
+        "cambio climatico",
+        "contaminacion",
+        "transporte maritimo",
+        "clima"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1334,
+      "titulo": "ADN siberiano en una mujer enterrada en Francia hace 23.000 anos revela contactos a larga distancia en la Edad de Hielo",
+      "resumen": "El analisis genetico de restos humanos hallados en Francia, de 23.000 anos de antiguedad, muestra ascendencia siberiana, evidencia de que poblaciones humanas mantuvieron contacto o migraron a traves de miles de kilometros durante el maximo glacial, cuando gran parte de Europa estaba cubierta de hielo y tundra.",
+      "por_que_leerlo": "Reescribe lo que se sabia sobre el aislamiento de las poblaciones humanas durante la ultima glaciacion.",
+      "seccion": "ciencia",
+      "tags": [
+        "adn antiguo",
+        "genetica",
+        "prehistoria",
+        "migraciones"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1335,
+      "titulo": "Olas de calor seguidas de lluvias extremas se vuelven mucho mas frecuentes en el este de Asia",
+      "resumen": "Un estudio encontro que los eventos climaticos compuestos de ola de calor seguida de lluvias intensas, que antes ocurrian una vez cada 223 anos, ahora podrian repetirse cada decada debido al cambio climatico. Si la temperatura global sube 3 grados sobre niveles preindustriales, la peninsula de Corea enfrentaria estos desastres con mucha mayor frecuencia.",
+      "por_que_leerlo": "Cuantifica con cifras concretas como el cambio climatico multiplica el riesgo de desastres compuestos, no solo eventos aislados.",
+      "seccion": "ciencia",
+      "tags": [
+        "cambio climatico",
+        "clima extremo",
+        "asia",
+        "desastres naturales"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-18",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1336,
+      "titulo": "Controlador aereo de EE.UU. denuncia que la IA del sistema SMART confunde al personal de la FAA",
+      "resumen": "Un denunciante interno de la Administracion Federal de Aviacion asegura que la implementacion apresurada de SMART, un sistema de inteligencia artificial para control de trafico aereo, ha dejado a los controladores 'confundidos y frustrados'. El caso ilustra los riesgos de desplegar IA en entornos de alta seguridad sin suficiente capacitacion.",
+      "por_que_leerlo": "Muestra de primera mano los riesgos reales de meter IA en operaciones criticas sin la preparacion adecuada.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "aviacion",
+        "seguridad operativa",
+        "automatizacion"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1337,
+      "titulo": "Corea del Norte financia barcos de guerra con una app movil que grava a sus ciudadanos",
+      "resumen": "Aunque se proclamo en 1974 como el primer pais 'libre de impuestos' del mundo, Corea del Norte recauda ahora recursos para su expansion naval -10 buques de guerra en cinco anos- a traves de una aplicacion movil que cobra a sus ciudadanos. El caso muestra como un regimen autoritario adapta mecanismos de recaudacion informal cuando no puede usar impuestos formales.",
+      "por_que_leerlo": "Una leccion de historia economica sobre como los estados encuentran formas de extraer recursos incluso sin sistemas tributarios formales.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "corea del norte",
+        "historia economica",
+        "impuestos",
+        "autoritarismo"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
+    {
+      "id": 1338,
+      "titulo": "Como pagar menos que las tarifas oficiales de la API de Claude",
+      "resumen": "Un desarrollador documenta metodos para acceder a los modelos de Claude de Anthropic a un costo menor que las tarifas publicadas de la API, generando una discusion tecnica de casi 200 comentarios en Hacker News sobre arbitraje de precios en servicios de IA. El post detalla las rutas tecnicas y sus limitaciones practicas.",
+      "por_que_leerlo": "Util para quien construye productos con IA y quiere optimizar costos de infraestructura.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "api",
+        "costos",
+        "anthropic"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-20 01:44",
+      "auto_generated": true
+    },
     {
       "id": 1315,
       "titulo": "Anthropic ofrece hasta US$100 millones para que cientificos prueben conjeturas de biologia generadas por IA",
