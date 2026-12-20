@@ -221,6 +221,148 @@
   ],
   "casos": [
     {
+      "id": 4236,
+      "titulo": "Senado de EE.UU. rechaza nominación de embajador en Colombia pese a apoyo de De la Espriella",
+      "categoria": "internacional",
+      "fecha": "2026-12-20",
+      "descripcion": "El Senado de Estados Unidos rechazó la nominación de Nate Morris como embajador en Colombia, con 54 votos en contra y 44 a favor, luego de que siete republicanos se unieran a los demócratas para bloquear al empresario de Kentucky, pese al respaldo del presidente Abelardo de la Espriella. Colombia continuará sin embajador estadounidense y la representación diplomática seguirá a cargo de un encargado de negocios.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/20/colombia-seguira-sin-embajador-de-estados-unidos-congreso-de-ese-pais-rechazo-postulacion-de-nate-morris-pese-a-apoyo-de-abelardo-de-la-espriella/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "Nate Morris"
+      ],
+      "entidad": "Cancilleria de Colombia / Senado de Estados Unidos",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 16:50",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4235,
+      "titulo": "Megatoma en cárcel de La Dorada contra redes de extorsión",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "El Gobierno Nacional ordenó una megatoma en la cárcel de La Dorada (Caldas) como parte de un operativo contra redes de extorsión que operaban desde el centro penitenciario, en el marco de la política de seguridad del gobierno De la Espriella.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/megatoma-en-la-carcel-de-la-dorada-asi-fue-el-operativo-ordenado-por-el-gobierno-contra-las-redes-de-extorsion/202649/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "INPEC / Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 16:50",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4234,
+      "titulo": "Gobierno refuerza seguridad en el Catatumbo tras explosiones con drones",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "El presidente Abelardo De La Espriella ordenó reforzar el despliegue de seguridad en la región del Catatumbo luego de que se reportaran múltiples explosiones con drones atribuidas a grupos armados en la zona, en medio de la escalada de ataques con artefactos explosivos no tripulados contra la Fuerza Pública.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/presidente-de-la-espriella-ordena-reforzar-seguridad-en-el-catatumbo-tras-multiples-explosiones-con-drones/202620/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Fuerza Publica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-20 16:50",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4233,
+      "titulo": "Masacre en Risaralda deja ocho muertos y siete heridos",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-20",
+      "descripcion": "Una masacre en el departamento de Risaralda dejo ocho muertos y siete heridos. Hasta el momento se desconoce el grupo armado responsable del atentado, aunque en la region hacen presencia el Clan del Golfo y otras bandas criminales locales.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/risaralda-masacre-deja-ocho-muertos-y-siete-heridos/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobernacion de Risaralda / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-20 16:50",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4232,
+      "titulo": "Abogado de Olmedo López alerta por nuevo traslado carcelario del testigo clave de UNGRD",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-20",
+      "descripcion": "El abogado Jose Moreno Caballero, defensor de Olmedo López, testigo clave del caso UNGRD, alertó sobre un nuevo traslado carcelario de su cliente y pidió explicaciones al Ministerio de Justicia y al INPEC, solicitando evaluar un eventual impedimento del ministro Ivan Cancino, argumentando que 'Colombia necesita un testigo vivo'.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/jose-moreno-caballero-abogado-de-olmedo-lopez-alerta-por-nuevo-traslado-carcelario-del-testigo-del-caso-ungrd-colombia-necesita-un-testigo-vivo-3610751",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Jose Moreno Caballero",
+        "Olmedo Lopez",
+        "Ivan Cancino"
+      ],
+      "entidad": "Ministerio de Justicia / INPEC",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-20 16:50"
+    },
+    {
+      "id": 4231,
+      "titulo": "Cali implosiona edificios afectados por el terremoto como parte de la reconstrucción",
+      "categoria": "avances",
+      "fecha": "2026-12-20",
+      "descripcion": "La Alcaldía de Cali implosionó dos edificios afectados por el sismo de magnitud 7,4 del 10 de agosto de 2026, activando un operativo con organismos de socorro y cierres viales como parte del proceso de reconstrucción de la ciudad.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/20/cali-implosiono-dos-edificios-afectados-por-el-terremoto-del-10-de-agosto-todo-quedo-en-video/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Alcaldia de Cali",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-20 16:50",
+      "seccion": "terremoto",
+      "region": "cali",
+      "signo": "positivo"
+    },
+    {
       "id": 4230,
       "titulo": "Armada incauta casi 800 kilos de marihuana en operativo naval en el Pacífico",
       "categoria": "seguridad",
@@ -98633,7 +98775,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-20",
-    "total_casos": 4141,
+    "total_casos": 4147,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
