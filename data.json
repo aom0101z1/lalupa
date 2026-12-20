@@ -221,6 +221,78 @@
   ],
   "casos": [
     {
+      "id": 4230,
+      "titulo": "Armada incauta casi 800 kilos de marihuana en operativo naval en el Pacífico",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "Unidades de la Armada Nacional interceptaron una embarcación que transportaba cerca de 800 kilogramos de marihuana durante un operativo de control marítimo contra el narcotráfico en aguas del Pacífico colombiano.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/armada-nacional-incauta-casi-800-kilos-de-marihuana-en-operacion-naval-contra-el-narcotrafico-en-el-pacifico/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Armada Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 11:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4229,
+      "titulo": "De la Espriella condecora a 114 uniformados por rescates y acciones de seguridad en CACOM 3",
+      "categoria": "seguridad",
+      "fecha": "2026-12-20",
+      "descripcion": "El presidente Abelardo De la Espriella encabezó una ceremonia en el Comando Aéreo de Combate No. 3 (CACOM 3) de la Fuerza Aeroespacial Colombiana, donde 114 integrantes de las Fuerzas Militares y la Policía Nacional recibieron condecoraciones por rescates y acciones de seguridad.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/de-la-espriella-condecora-a-uniformados-por-rescates-y-acciones-de-seguridad/",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Fuerza Aeroespacial Colombiana / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-20 11:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4228,
+      "titulo": "Gerente del Fondo Milagro responde por cuestionamientos en la gestion de la reconstruccion",
+      "categoria": "gestion-nacional",
+      "fecha": "2026-12-20",
+      "descripcion": "Cuatro meses despues del terremoto del 10 de agosto, gran parte de los 480.000 damnificados sigue esperando ayudas del Gobierno Nacional. Luis Felipe Henao, gerente del Fondo Milagro -mecanismo creado por el Gobierno de Abelardo de la Espriella para la reconstruccion- responde a cuestionamientos sobre su gestion, entre ellos la alta nomina de la entidad, que motivo cambios desde el 26 de noviembre. Henao defiende el avance senalando que por cada cuatro pesos destinados a la reconstruccion, el aporta uno.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/luis-felipe-henao-gerente-del-fondo-milagro-responde-por-su-gestion-recursos-disponibles-reconstruccion-terremoto-AJ45086996",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Felipe Henao"
+      ],
+      "entidad": "Fondo Milagro / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-20 11:39",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "neutro"
+    },
+    {
       "id": 4227,
       "titulo": "Exdirectora del DAPRE Angie Rodríguez colabora con la justicia de Estados Unidos",
       "categoria": "corrupcion",
@@ -98561,7 +98633,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-20",
-    "total_casos": 4138,
+    "total_casos": 4141,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
