@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-20"
+    "ultima_actualizacion": "2026-12-21"
   },
   "lecturas": [
+    {
+      "id": 1351,
+      "titulo": "El telescopio Gaia revela miles de posibles nuevos exoplanetas en una sola entrega de datos",
+      "resumen": "El 2 de diciembre de 2026 el telescopio espacial Gaia liberó un enorme conjunto de datos que identificó miles de candidatos a exoplanetas, muy por encima del ritmo habitual de cientos de descubrimientos al año. El hallazgo amplía drásticamente el catálogo conocido de mundos fuera del sistema solar.",
+      "por_que_leerlo": "Un solo lote de datos multiplica el número de mundos candidatos conocidos y abre años de trabajo para confirmarlos.",
+      "seccion": "ciencia",
+      "tags": [
+        "exoplanetas",
+        "gaia",
+        "astronomia",
+        "telescopio espacial"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1352,
+      "titulo": "Una filtración expone en vivo los títulos de chats privados de Gemini",
+      "resumen": "Un desarrollador descubrió que podía ver en tiempo real los títulos de las conversaciones de otros usuarios en Gemini, el asistente de IA de Google, revelando una falla de privacidad en su infraestructura. El hallazgo generó fuerte debate técnico, con más de 460 puntos y 144 comentarios en Hacker News.",
+      "por_que_leerlo": "Entender cómo una falla de este tipo ocurre ayuda a cualquiera que construya productos con IA a evitar errores similares de exposición de datos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "privacidad",
+        "inteligencia artificial",
+        "seguridad",
+        "google"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1353,
+      "titulo": "Un agente de IA completó toda una carrera universitaria y obtuvo el título",
+      "resumen": "Riley Walz diseñó un experimento en el que un agente de inteligencia artificial asistió a clases virtuales, hizo tareas y presentó exámenes en su nombre durante toda una carrera, hasta graduarse con un título oficial. El caso expone qué tan lejos puede llegar la automatización en procesos educativos formales.",
+      "por_que_leerlo": "Muestra un caso real de hasta dónde pueden llegar los agentes de IA suplantando tareas humanas complejas y qué implica para la educación y la verificación de credenciales.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "agentes ia",
+        "educacion",
+        "automatizacion"
+      ],
+      "fuente": {
+        "nombre": "Hipertextual",
+        "url": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1354,
+      "titulo": "Inteligencia artificial detecta miles de terremotos ocultos cerca de Puerto Rico",
+      "resumen": "Un equipo liderado por la Universidad SMU combinó varias herramientas de aprendizaje automático y más que duplicó el número de sismos detectados en una zona sísmicamente activa al norte de Puerto Rico y las Islas Vírgenes. Los resultados revelan un vacío en la sismicidad profunda que sugiere una posible fractura en una placa tectónica bajo la región.",
+      "por_que_leerlo": "Muestra cómo el aprendizaje automático está destapando riesgos sísmicos que antes pasaban desapercibidos en el Caribe.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "sismologia",
+        "puerto rico",
+        "tectonica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1355,
+      "titulo": "Nueva óptica adaptativa corrige el desenfoque atmosférico en telescopios terrestres",
+      "resumen": "Investigadores desarrollaron un sistema óptico que compensa la turbulencia de la atmósfera, el mismo efecto que hace borroso un objeto en el fondo de una piscina, para nitidizar las imágenes captadas por telescopios en tierra. La técnica busca acercar la calidad de observación terrestre a la de los telescopios espaciales a menor costo.",
+      "por_que_leerlo": "Explica una solución de ingeniería que puede reducir la brecha entre observatorios terrestres y espaciales.",
+      "seccion": "tecnologia",
+      "tags": [
+        "optica adaptativa",
+        "telescopios",
+        "ingenieria",
+        "astronomia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-19",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1356,
+      "titulo": "En India las apps de astrología superan a las de citas impulsadas por IA",
+      "resumen": "Entre enero y noviembre de 2026 las descargas de apps de astrología en India crecieron más de 100% interanual, mientras las de apps de citas cayeron 15%, un giro de consumo potenciado por funciones de inteligencia artificial. El dato revela un mercado digital de consumo masivo en plena reconfiguración.",
+      "por_que_leerlo": "Revela un cambio de comportamiento de consumidores digitales con cifras concretas, útil para pensar en nuevos mercados de apps en economías emergentes.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "india",
+        "apps",
+        "mercado digital",
+        "inteligencia artificial"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-21",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1357,
+      "titulo": "La nueva API 'Content Mapper' de TypeScript cambia las reglas del tipado",
+      "resumen": "TypeScript introdujo una API llamada Content Mapper que, segun desarrolladores, resuelve limitaciones de tipado que llevaban anos sin solucion clara. El ensayo generó gran debate tecnico, con 545 puntos y 140 comentarios en Hacker News.",
+      "por_que_leerlo": "Si programas con TypeScript, esta mejora puede simplificar tu codigo y evitar errores de tipos en tus proyectos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "typescript",
+        "programacion",
+        "desarrollo de software",
+        "tipado"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1358,
+      "titulo": "Un equipo español usa IA y tomografías para detectar a tiempo la desnutrición en pacientes con cáncer",
+      "resumen": "La desnutrición afecta hasta al 50% de los pacientes con cáncer digestivo y al 46% de quienes tienen tumores de cabeza y cuello, pero suele diagnosticarse demasiado tarde. Un equipo de investigadores españoles desarrolla un sistema de inteligencia artificial que analiza tomografías (TAC) para identificar signos tempranos de desnutrición y pérdida muscular.",
+      "por_que_leerlo": "Muestra cómo la IA aplicada a imágenes médicas puede anticipar un problema clínico que hoy se detecta demasiado tarde.",
+      "seccion": "ciencia",
+      "tags": [
+        "inteligencia artificial",
+        "salud",
+        "cancer",
+        "diagnostico"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1359,
+      "titulo": "La plaga que acabó con el plátano más vendido en los años 50 amenaza ahora al olivo",
+      "resumen": "Casi todos los plátanos de exportación mundial son clones de la variedad Cavendish, que reemplazó a otra variedad arrasada por una enfermedad en los años 50. Un grupo de investigadores advierte que el olivo, dominado por pocas variedades genéticamente similares, podría enfrentar un riesgo de epidemia agrícola parecido.",
+      "por_que_leerlo": "Explica por qué la falta de diversidad genética en cultivos clave puede poner en riesgo cadenas de suministro agrícolas enteras, algo relevante para economías exportadoras como la colombiana.",
+      "seccion": "ciencia",
+      "tags": [
+        "agricultura",
+        "biodiversidad",
+        "cadena de suministro",
+        "ciencia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1360,
+      "titulo": "Investigación revela que algunos televisores solo mejoran su rendimiento cuando detectan que están siendo evaluados",
+      "resumen": "Una investigación del medio especializado Rtings encontró, al examinar el software interno de varios televisores de marcas como LG, menciones explícitas a los equipos de prueba de la prensa especializada, lo que sugiere que algunos modelos ajustan su comportamiento al reconocer que están siendo analizados para reviews.",
+      "por_que_leerlo": "Un caso concreto de cómo las empresas pueden manipular benchmarks, útil para pensar en la confiabilidad de cualquier métrica de producto.",
+      "seccion": "tecnologia",
+      "tags": [
+        "tecnologia",
+        "consumo",
+        "etica empresarial",
+        "benchmarks"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1361,
+      "titulo": "Sandvik compra firma peruana de software minero para su división digital",
+      "resumen": "El grupo sueco Sandvik acordó adquirir MS4M, una empresa de software con sede en Lima y 170 trabajadores, para reforzar su división digital dedicada a la minería. La operación incorpora capacidades tecnológicas latinoamericanas a un grupo industrial global.",
+      "por_que_leerlo": "Es un ejemplo de cómo una startup tecnológica latinoamericana de nicho logra ser adquirida por un gigante industrial global.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fusiones y adquisiciones",
+        "software minero",
+        "peru",
+        "industria"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/sandvik-acuerda-compra-de-empresa-peruana-de-software-minero-y-reforzara-su-operacion-4551051"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
+    {
+      "id": 1362,
+      "titulo": "La empresa brasileña que superó a Dior y Armani en ventas de perfumes",
+      "resumen": "Una cadena de cosméticos brasileña, controlada por una familia con medio siglo fabricando perfumes, desplazó a marcas de lujo como Dior y Armani en ventas minoristas de fragancias en su mercado. Su línea Malbec, inspirada en el vino y añejada en barricas de roble francés, es clave en su estrategia de diferenciación.",
+      "por_que_leerlo": "Es un caso de negocio latinoamericano que compitió con gigantes globales del lujo mediante una propuesta de marca distinta, útil para pensar en diferenciación de producto.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "branding",
+        "perfumes",
+        "brasil",
+        "estrategia de negocio"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/la-empresa-brasilena-que-destrono-a-dior-y-armani-en-perfumes-4550977"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-20",
+      "added_date": "2026-12-21 01:51",
+      "auto_generated": true
+    },
     {
       "id": 1339,
       "titulo": "Departamento de Estado de EE.UU. desconecta sistemas por investigacion de ciberseguridad",
