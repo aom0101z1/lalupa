@@ -27,6 +27,282 @@
   },
   "lecturas": [
     {
+      "id": 1387,
+      "titulo": "Crean una computadora que usa bacterias para resolver problemas complejos",
+      "resumen": "Investigadores desarrollaron una computadora viva que usa bacterias en rapida multiplicacion para explorar simultaneamente miles de posibilidades matematicas, con muchos menos recursos que las computadoras convencionales. El avance podria ayudar a resolver problemas extremadamente complejos en inteligencia artificial, criptografia y biologia molecular.",
+      "por_que_leerlo": "Muestra una forma radicalmente distinta de computar que podria resolver problemas hoy inabordables con chips tradicionales.",
+      "seccion": "tecnologia",
+      "tags": [
+        "computacion",
+        "bacterias",
+        "biotecnologia",
+        "inteligencia artificial"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-21",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1388,
+      "titulo": "Potenciar una proteina del cerebro ayuda a eliminar placas de Alzheimer en ratones",
+      "resumen": "Cientificos identificaron un mecanismo natural de limpieza cerebral que, al potenciarse, elimina placas ya existentes asociadas al Alzheimer y preserva la funcion cognitiva en ratones. El hallazgo abre la puerta a terapias que aprovechen las celulas de soporte del cerebro para revertir el dano, no solo frenarlo.",
+      "por_que_leerlo": "Apunta a una posible terapia que revierte el Alzheimer en lugar de solo detener su avance.",
+      "seccion": "ciencia",
+      "tags": [
+        "alzheimer",
+        "neurociencia",
+        "medicina",
+        "cerebro"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-21",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1389,
+      "titulo": "Nueva API gratuita entrega datos bursátiles de Europa gracias a una regulación financiera",
+      "resumen": "Un desarrollador construyó una API gratuita con datos post-negociación de las bolsas de la Unión Europea y el Reino Unido, aprovechando que la normativa MiFID II obliga a los mercados a publicar esa información sin costo. El proyecto, iniciado en 2025, busca servir a quienes construyen aplicaciones financieras o hacen backtesting con datos del mercado europeo.",
+      "por_que_leerlo": "Es útil para quien construye calculadoras financieras o apps de inversión y quiere datos de mercado sin pagar licencias costosas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "finanzas",
+        "api",
+        "datos abiertos",
+        "regulacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://sparcero.com/apis/eu-uk-exchanges/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-21",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1390,
+      "titulo": "Tecnológica colomboargentina Lovelytics es comprada por firma del S&P 500 en US$525 millones",
+      "resumen": "Lovelytics, una empresa de analítica de datos con raíces colombianas y argentinas, fue adquirida por una compañía del S&P 500 en una transacción valorada en US$525 millones. La firma había crecido 118% desde que completó un proceso de fusión en enero de 2025.",
+      "por_que_leerlo": "Muestra una ruta real de salida (exit) para startups tecnológicas latinoamericanas y las cifras de crecimiento que la hicieron atractiva para un comprador global.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "fusiones y adquisiciones",
+        "latinoamerica",
+        "datos"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/lovelytics-tecnologica-adquirida-sp-500/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1391,
+      "titulo": "Citi advierte que el alivio fiscal de la Ley de Rescate en Colombia no durará",
+      "resumen": "Citi Research calcula que Colombia necesitará recortes adicionales de gasto por COP$8 billones en 2027 y nuevas medidas para evitar que la deuda neta llegue a 72,9% del PIB en 2030, pese a la ley fiscal recién aprobada.",
+      "por_que_leerlo": "Da cifras concretas para entender el riesgo fiscal del país y como podría afectar impuestos o tasas futuras.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "deuda publica",
+        "colombia",
+        "fiscal",
+        "macroeconomia"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-citi-research-advierte-que-alivio-fiscal-perdera-fuerza-y-deuda-superaria-el-limite/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1392,
+      "titulo": "Un truco sencillo engana a las camaras de IA que guian robots agricolas",
+      "resumen": "Investigadores demostraron que las camaras con inteligencia artificial usadas en robots agricolas para identificar troncos, frutas y estimar cosechas pueden ser enganadas con metodos simples de manipulacion visual. El hallazgo expone una vulnerabilidad de seguridad en sistemas que cada vez dependen mas de vision por computador en el campo.",
+      "por_que_leerlo": "Revela un riesgo de seguridad poco conocido en la automatizacion agricola que depende de inteligencia artificial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "seguridad",
+        "agricultura",
+        "robotica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-simple-ai-cameras-farm-robots.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1393,
+      "titulo": "Rocas lunares selladas desde 1972 revelan una firma quimica sin equivalente en la Tierra",
+      "resumen": "El analisis de muestras del Apolo 17, guardadas sin abrir durante mas de 50 anos, encontro una firma de azufre que no se parece a nada conocido en la Tierra. Los cientificos creen que podria ser evidencia de la antigua atmosfera de la Luna o un rastro quimico del choque planetario que la origino.",
+      "por_que_leerlo": "Un hallazgo que podria reescribir la historia de como se formo la Luna, guardado medio siglo en un laboratorio.",
+      "seccion": "ciencia",
+      "tags": [
+        "luna",
+        "apolo",
+        "geoquimica",
+        "espacio"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1394,
+      "titulo": "Muestras de asteroides sugieren que la mitad del mercurio de la Tierra vino del sistema solar exterior",
+      "resumen": "Nuevas simulaciones basadas en muestras de asteroides indican que, aunque la mayor parte del material que formo la Tierra vino del sistema solar interior, el mercurio pudo haber llegado en gran parte desde regiones mucho mas lejanas. El hallazgo cambia lo que se sabia sobre el origen de los elementos quimicos de nuestro planeta.",
+      "por_que_leerlo": "Ofrece una pista nueva y sorprendente sobre de donde vinieron los materiales que componen la Tierra.",
+      "seccion": "ciencia",
+      "tags": [
+        "asteroides",
+        "sistema solar",
+        "geoquimica",
+        "planetas"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1395,
+      "titulo": "Compuestos hallados en ascidias marinas revierten senales de envejecimiento en ratones",
+      "resumen": "Cientificos de Stanford descubrieron que compuestos naturales presentes en ascidias, un animal marino, mejoraron la memoria, redujeron la inflamacion cerebral y estimularon el crecimiento de cabello juvenil en ratones de edad avanzada. Los hallazgos sugieren que estos plasmalogenos podrian ayudar a revertir el deterioro cognitivo asociado a la edad.",
+      "por_que_leerlo": "Presenta una posible via natural para revertir el envejecimiento cerebral respaldada por datos experimentales.",
+      "seccion": "ciencia",
+      "tags": [
+        "envejecimiento",
+        "neurociencia",
+        "biologia marina",
+        "longevidad"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1396,
+      "titulo": "EFF lanza extension que elimina los resumenes de IA de Google y Bing",
+      "resumen": "La Electronic Frontier Foundation desarrollo una extension de navegador que filtra los resumenes generados por IA en los resultados de busqueda de Google y Bing, dejando solo los enlaces organicos. La herramienta conserva las funciones utiles de busqueda sin la capa de IA que muchos usuarios consideran invasiva o poco confiable.",
+      "por_que_leerlo": "Si construyes herramientas web, esta extension te muestra como evitar que la IA generativa interfiera en tus busquedas y flujos de trabajo.",
+      "seccion": "tecnologia",
+      "tags": [
+        "privacidad",
+        "busqueda",
+        "ia",
+        "herramientas"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-21",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1397,
+      "titulo": "Nuevas guias cardiovasculares cambian como los medicos calculan tu riesgo de enfermedad cardiaca",
+      "resumen": "Las nuevas directrices ponen mayor enfasis en prevenir la enfermedad cardiovascular a lo largo de toda la vida, no solo en edades avanzadas, y modifican las formulas que los medicos usan para estimar el riesgo individual. Esto implica cambios concretos en cuando iniciar tratamientos preventivos y que habitos priorizar segun la edad.",
+      "por_que_leerlo": "Te da una guia actualizada y respaldada por evidencia para evaluar tu propio riesgo cardiovascular y decidir que medidas preventivas tomar.",
+      "seccion": "ciencia",
+      "tags": [
+        "salud",
+        "medicina",
+        "prevencion",
+        "corazon"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-21",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
+      "id": 1398,
+      "titulo": "Restricciones de laboratorios de IA a la criptografia reabren la guerra por el control del cifrado",
+      "resumen": "Grandes laboratorios de inteligencia artificial impusieron restricciones al uso de sus modelos para tareas de criptoanalisis, lo que genero rechazo en la comunidad criptografica estadounidense. El conflicto se percibe como la ultima version de una disputa historica sobre quien controla el cifrado y el acceso a herramientas de analisis de seguridad.",
+      "por_que_leerlo": "Entiende por que las nuevas reglas de IA podrian limitar herramientas clave de seguridad informatica y por que la comunidad tecnica se esta organizando en contra.",
+      "seccion": "tecnologia",
+      "tags": [
+        "criptografia",
+        "ia",
+        "seguridad",
+        "cifrado"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-22 17:54",
+      "auto_generated": true
+    },
+    {
       "id": 1375,
       "titulo": "Red de satelites de la NASA predice la llegada de una tormenta solar con 30 minutos de precision",
       "resumen": "Un conjunto de cuatro sondas solares logro anticipar el momento exacto de llegada de una tormenta solar con un margen de error de apenas 30 minutos, segun un estudio de Craig DeForest del Southwest Research Institute. Durante decadas los pronosticadores espaciales solo contaban con una vision limitada del viento solar, lo que dificultaba anticipar estos eventos capaces de danar satelites y redes electricas.",
