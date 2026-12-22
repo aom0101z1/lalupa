@@ -221,6 +221,400 @@
   ],
   "casos": [
     {
+      "id": 4273,
+      "titulo": "Congreso frena alzas por rezago catastral a partir de 2027",
+      "categoria": "economia",
+      "fecha": "2026-12-21",
+      "descripcion": "El Congreso de la Republica aprobo una medida que congela las alzas por rezago catastral a partir de 2027, dejando sin vigencia las metodologias de reajuste aplicadas recientemente. Los propietarios no podran solicitar devoluciones de dinero por los cobros ya realizados bajo las metodologias anteriores.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/economia/congreso-frena-las-alzas-por-rezago-catastral-partir-del-ano-2027",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Congreso de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4272,
+      "titulo": "Defensa de Olmedo Lopez pide evaluar impedimento del minJusticia Cancino en caso UNGRD",
+      "categoria": "conflicto-interes",
+      "fecha": "2026-12-20",
+      "descripcion": "La defensa de Olmedo Lopez, testigo clave del caso UNGRD, solicito evaluar un posible impedimento del ministro de Justicia Ivan Cancino tras ordenarse un nuevo traslado carcelario del exfuncionario. La defensa argumenta que la decision podria afectar las garantias procesales de Lopez dentro de la investigacion por corrupcion en la entidad de gestion del riesgo.",
+      "evidencia": "Reportado por Revista Semana",
+      "fuentes": [
+        {
+          "nombre": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1l1N0Z4RGxyOWdZZV9oR2psZnlnUzdESGF1MjA1RVFfc1R1d1hpWVZkVFBVODlLdDJ2RDN3ekZaQXFkOTd0Qm9CSTd6M0JGUzM5cUtMazlXZGpueHplWEdzcGZ4UmdrZHJhVGxqN05lUk5WeEFiZ2t3T0MzOWM5c0t5TzBVazJ6QU1kVmlHQmVqQ2FTblJLLWRMYmtkcTdtblZHUzZXTk81aUtfSi1DdnhIQkJtVTh1TlNLeWpvT0xLTHNTNlhyUEpfcjlPbTh3ZEZHSWhwb0JtYjFFY04yaVd5VkxWTFE?oc=5",
+          "fecha": "2026-12-20"
+        }
+      ],
+      "personas_involucradas": [
+        "Olmedo Lopez",
+        "Ivan Cancino"
+      ],
+      "entidad": "Ministerio de Justicia / INPEC",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05"
+    },
+    {
+      "id": 4271,
+      "titulo": "Fiscalia captura a oficial (r) de la Policia socio de 'Papa Pitufo' en red de contrabando",
+      "categoria": "seguridad",
+      "fecha": "2026-12-21",
+      "descripcion": "La Fiscalia capturo a un oficial retirado de la Policia senalado de ser socio de Diego Marin, alias 'Papa Pitufo', en un entramado de contrabando que habria operado por mas de 30 anos. El ente acusador logro ademas una nueva circular de Interpol contra Marin y adelanta acciones de extincion de dominio sobre su fortuna.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-capturo-a-oficial-de-la-policia-que-seria-socio-de-papa-pitufo-el-entramado-de-contrabando-delinquiria-desde-hace-30-anos-3610891",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Diego Marin"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4270,
+      "titulo": "Juzgado ordena separar a exfiscal Angelica Monsalve de otros presos por seguridad",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-21",
+      "descripcion": "Un juzgado ordeno que la exfiscal Angelica Monsalve permanezca en un pabellon para servidores publicos o en un area separada de la poblacion penitenciaria comun, por razones de seguridad, en el marco de un proceso judicial en curso contra la exfuncionaria.",
+      "evidencia": "Reportado por La Silla Vacia",
+      "fuentes": [
+        {
+          "nombre": "La Silla Vacia",
+          "url": "https://www.lasillavacia.com/en-vivo/juzgado-ordena-separar-a-angelica-monsalve-de-otros-presos-por-seguridad/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Angelica Monsalve"
+      ],
+      "entidad": "Rama Judicial",
+      "estado": "Juicio",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05"
+    },
+    {
+      "id": 4269,
+      "titulo": "Gobierno anuncia plan de $5,3 billones para La Mojana y cierre de Caregato",
+      "categoria": "obras",
+      "fecha": "2026-12-21",
+      "descripcion": "El Gobierno Nacional presento un plan de inversion de 5,3 billones de pesos para transformar la region de La Mojana y cerrar el centro Caregato, buscando mejorar la coordinacion entre entidades con responsabilidades en la zona.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/gobierno-anuncia-plan-de-53-billones-para-transformar-la-mojana-y-cerrar-caregato/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4268,
+      "titulo": "MinHacienda anticipa nuevo ajuste fiscal con recortes de gasto tras la Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-21",
+      "descripcion": "El Ministerio de Hacienda califico la reforma tributaria aprobada como una 'cuota inicial' y anuncio que la estrategia fiscal del gobierno se enfocara en adelante en la reduccion del tamano del Estado y en nuevas medidas presupuestales dentro del Plan de Desarrollo.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/reforma-tributaria-es-una-cuota-inicial-minhacienda-anticipa-ajuste-fiscal-con-recortes-de-gasto-y-plan-de-desarrollo/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4267,
+      "titulo": "Corte Constitucional revisa facultades extraordinarias de la Ley de Rescate Economico",
+      "categoria": "transparencia",
+      "fecha": "2026-12-21",
+      "descripcion": "Al menos cinco magistrados de la Corte Constitucional analizan las facultades extraordinarias otorgadas al presidente De la Espriella mediante la Ley de Rescate Economico para reorganizar el Estado, recortar entidades y modificar la estructura administrativa del gobierno.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/corte-constitucional-pone-la-lupa-sobre-la-ley-de-rescate-economico",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Corte Constitucional",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4266,
+      "titulo": "Cambios en la Casa Militar: salida del contraalmirante John Henry Ruiz",
+      "categoria": "gabinete",
+      "fecha": "2026-12-21",
+      "descripcion": "El presidente Abelardo De La Espriella ordenó la salida del contraalmirante John Henry Ruiz de la Casa Militar, designando ya a su reemplazo, en el marco de ajustes en el equipo cercano de seguridad presidencial.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/cambios-en-la-casa-militar-abelardo-de-la-espriella-ordeno-salida-del-contraalmirante-john-henry-ruiz-ya-tiene-su-reemplazo/202657/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "John Henry Ruiz",
+        "Abelardo De La Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Casa Militar",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4265,
+      "titulo": "Gobierno suspende elección del director de la OCCRE en San Andrés por falta de garantías",
+      "categoria": "transparencia",
+      "fecha": "2026-12-21",
+      "descripcion": "El Gobierno Nacional suspendió el proceso de elección del director de la OCCRE (Oficina de Control de Circulación y Residencia) en San Andrés, citando falta de garantías en el proceso electoral de la entidad.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/gobierno-suspende-eleccion-del-director-de-la-occre-en-san-andres-por-falta-de-garantias/202608/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / OCCRE",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4264,
+      "titulo": "Captura de red de trata de personas con operaciones en Colombia, España y Francia",
+      "categoria": "seguridad",
+      "fecha": "2026-12-21",
+      "descripcion": "Autoridades colombianas desarticularon una red de trata de personas que operaba desde Colombia, España y Francia utilizando centros de llamadas clandestinos y plataformas digitales para coordinar explotación sexual de mujeres. Se reportan 14 personas capturadas.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/cae-red-de-trata-de-personas-que-delinquia-desde-colombia-espana-y-francia-hay-14-capturados-3610874",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fiscalia General de la Nacion / Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4263,
+      "titulo": "Gobierno realiza bombardeo número 13 contra grupos armados, esta vez contra la Segunda Marquetalia",
+      "categoria": "seguridad",
+      "fecha": "2026-12-21",
+      "descripcion": "El presidente Abelardo De La Espriella anunció el bombardeo número 13 contra estructuras armadas ilegales desde el inicio de su gobierno, esta vez dirigido contra la Segunda Marquetalia. El Gobierno ha realizado estas operaciones en nueve departamentos en poco mas de cuatro meses de mandato.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/presidente-abelardo-de-la-espriella-anuncia-el-bombardeo-13-contra-grupos-armados-esta-vez-fue-contra-la-segunda-marquetalia-3611004",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De La Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Fuerza Publica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4262,
+      "titulo": "Cambios en administración del subsidio al desempleo por Ley de Rescate",
+      "categoria": "economia",
+      "fecha": "2026-12-21",
+      "descripcion": "La Ley de Rescate Económico introduce cambios en la administración de los recursos del subsidio al desempleo en Colombia, afectando la forma en que se gestionan estos fondos para los trabajadores desempleados.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/subsidio-al-desempleo-en-colombia-el-cambio-que-trae-la-ley-de-rescate-economico/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda / Ministerio del Trabajo",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4261,
+      "titulo": "Ley permite venta de activos del Estado para obtener recursos fiscales",
+      "categoria": "economia",
+      "fecha": "2026-12-21",
+      "descripcion": "El Gobierno De la Espriella recibió nuevas facultades legales para vender activos estatales como mecanismo de consecución de recursos fiscales. La norma establece controles y fija una destinación específica para los dineros obtenidos, en el marco del ajuste fiscal del nuevo gobierno.",
+      "evidencia": "Reportado por Valora Analitik",
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik",
+          "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-podra-vender-activos-del-estado-para-conseguir-recursos-asi-sera-el-plan/",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Gobierno Nacional / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4260,
+      "titulo": "Fiscalia expide nueva orden de captura contra 'Papa Pitufo' por lavado de activos",
+      "categoria": "seguridad",
+      "fecha": "2026-12-21",
+      "descripcion": "La Fiscalia obtuvo nuevas ordenes de captura contra Diego Marin Buitrago, alias 'Papa Pitufo', y contra Jose Manuel Velasco y Luis Alberto Nieto, dentro de una investigacion por presuntas actividades de lavado de activos y enriquecimiento ilicito, por los delitos de concierto para delinquir agravado y lavado de activos agravado.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/fiscalia-nueva-orden-captura-contra-papa-pitufo-KA45109553",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Diego Marin Buitrago",
+        "Jose Manuel Velasco",
+        "Luis Alberto Nieto"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4259,
+      "titulo": "Captura de alias Liviston, maximo cabecilla de Los Shottas en Buenaventura",
+      "categoria": "seguridad",
+      "fecha": "2026-12-21",
+      "descripcion": "La Policia Nacional capturo en Cali a Liviston Arboleda Lerma, alias Liviston, senalado como maximo cabecilla de la banda Los Shottas en Buenaventura, en desarrollo de la operacion Hunter. Sobre el pesaba orden de captura por desaparicion forzada, homicidio agravado y concierto para delinquir.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/liviston-jefe-de-los-shottas-cayo-en-cali-en-un-operativo-de-la-policia-CB45114886",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Liviston Arboleda Lerma"
+      ],
+      "entidad": "Policia Nacional",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4258,
+      "titulo": "Gobierno ordena terminar comisiones militares en el exterior heredadas del Gobierno Petro",
+      "categoria": "empalme",
+      "fecha": "2026-12-21",
+      "descripcion": "El Gobierno de Abelardo de la Espriella ordeno terminar las comisiones militares en el exterior que fueron establecidas durante el Gobierno Petro, como parte de medidas de austeridad y revision del gasto en el sector defensa heredado de la administracion anterior.",
+      "evidencia": "Reportado por CAMBIO Colombia",
+      "fuentes": [
+        {
+          "nombre": "CAMBIO Colombia",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYkhSRjQ1UC1LMklVTVJxYWoyRnhRVmM5Um1qRl9aNE5GSWJtbHhvaUszWmp4UC1JQnlvZ2M2UXAyWnZPMzB0d2U2bUczLVZwby1QZjhyRUFwVlR1V0Y4cjJIRDFfRWZBZWFhdllJb3JZVlBEUkdWcVFoaXVwYmRyaUtjNm5iaEY4eTdNVjlJQVdxMElQbWlNQlhFNENjeTRreVNUTnZVNUFucFFMRkJha3RaZWVtOU1XdDBKQXlJRGg1S0M2Z1R0eVVTTFlpeTZQaFVUd05XZV9LYW01a1I4cnhBQUlqdHR5RGZ1NjdrQ2tWWmlrdndwV1A0bGcyZw?oc=5",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Ministerio de Defensa",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4257,
+      "titulo": "Canciller Bula denuncia negligencia en embajadas en balance de 100 dias",
+      "categoria": "empalme",
+      "fecha": "2026-12-21",
+      "descripcion": "El canciller Rodrigo Bula presento un balance de los primeros 100 dias del Gobierno De la Espriella, en el que denuncio negligencia en el manejo de embajadas heredadas del gobierno anterior y senalo que el principal desafio es rescatar el aparato diplomatico antes de proyectar de nuevo a Colombia en el escenario internacional.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/el-canciller-bula-denuncia-negligencia-en-embajadas-en-su-primer-balance-de-los-primeros",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "personas_involucradas": [
+        "Rodrigo Bula"
+      ],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-22 00:05",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4256,
       "titulo": "20 municipios de Cundinamarca y Boyaca en alerta por falta de agua",
       "categoria": "gestion-emergencia",
@@ -99232,8 +99626,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-21",
-    "total_casos": 4167,
+    "ultima_actualizacion": "2026-12-22",
+    "total_casos": 4184,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
