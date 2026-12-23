@@ -6,7 +6,103 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:07:41 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:48:06 -0000</lastBuildDate>
+    <item>
+      <title>Investigadores logran una prueba condicional del problema del milenio de Yang-Mills con ayuda de IA</title>
+      <link>https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1411</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Un equipo logró una prueba condicional de la brecha de masa de Yang-Mills, uno de los siete Problemas del Milenio del Instituto Clay, publicada como preprint en arXiv. Cada resultado numerado del trabajo fue verificado automáticamente con el asistente de pruebas Lean 4, combinando matemáticas avanzadas con inteligencia artificial. Por que leerlo: Muestra cómo la IA ya participa en resolver los problemas matemáticos más difíciles del mundo. (Phys.org, 6 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Cloudflare registra un aumento del 3.000% en llamadas de emergencia por ciberataques impulsados con IA</title>
+      <link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
+      <guid isPermaLink="false">lalupa-lectura-1412</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Cloudflare reporto que las solicitudes de ayuda tras ciberataques se dispararon 3.000% en diciembre, impulsadas por herramientas de hacking con inteligencia artificial que usan tanto criminales comunes como actores estatales. La IA esta acelerando campanas de ataque y permitiendo explotar fallas de seguridad que antes pasaban desapercibidas. Por que leerlo: Da una cifra concreta de como la IA esta cambiando la escala y velocidad del cibercrimen, clave para cualquiera que proteja un negocio digital. (TechCrunch, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un motor de inferencia en Rust logra correr un modelo de 95.000 millones de parametros en solo 23 GB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="false">lalupa-lectura-1413</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Inferrax es un motor de inferencia de codigo abierto escrito en Rust y Metal 4.1 que permite ejecutar un modelo de lenguaje tipo Mixture-of-Experts de 95B parametros usando apenas 23 GiB de memoria. El proyecto genero fuerte interes tecnico en Hacker News, con mas de 200 puntos y decenas de comentarios. Por que leerlo: Muestra una optimizacion de ingenieria que podria permitir correr modelos de IA grandes en hardware mucho mas modesto. (Hacker News, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>La deuda para financiar la IA crecería 40% en 2027, hasta US$940.000 millones</title>
+      <link>https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones/</link>
+      <guid isPermaLink="false">lalupa-lectura-1414</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Morgan Stanley proyecta que la deuda usada para financiar infraestructura de inteligencia artificial crecerá 40% en 2027 y podría llegar a US$940.000 millones. El banco anticipa que 2027 marcará el pico de emisiones de los gigantes de la nube en este ciclo, con los chips ganando peso como respaldo del financiamiento. Por que leerlo: Revela cuanto apalancamiento hay detras del boom de la IA y que tan sostenible podria ser. (Bloomberg Linea, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Copper Giant proyecta invertir US$2.240 millones en una mina de cobre en Putumayo</title>
+      <link>https://www.bloomberglinea.com/latinoamerica/colombia/mineria-en-la-amazonia-colombiana-copper-giant-proyecta-inversiones-por-us2240-millones-en-putumayo/</link>
+      <guid isPermaLink="false">lalupa-lectura-1415</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La canadiense Copper Giant planea desarrollar en tres etapas una mina de cobre y molibdeno a cielo abierto en la Amazonía colombiana, con una inversión de US$2.240 millones. El proyecto podría multiplicar por 15 la producción cuprífera de Colombia, aunque todavía requiere licencia ambiental. Por que leerlo: Explica una apuesta minera de gran escala que podria cambiar el mapa productivo de Colombia y sus implicaciones ambientales. (Bloomberg Linea, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Electrodo de dos átomos logra producción estable de hidrógeno con mínima cantidad de platino</title>
+      <link>https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1416</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Investigadores desarrollaron un electrodo de platino-cobalto a escala atómica que permite producir hidrógeno de forma eficiente y estable a altas densidades de corriente, usando una carga ultrabaja de platino. El avance podría abaratar la producción de hidrógeno como fuente de energía limpia al reducir el uso de metales costosos. Por que leerlo: Da una pista concreta sobre cómo podría bajar el costo del hidrógeno verde en los próximos años. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Cornell halla cientos de miles de citas academicas 'alucinadas' por IA en articulos cientificos</title>
+      <link>https://phys.org/news/2026-12-ai-credit-due-citations.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1417</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Investigadores de la Universidad de Cornell detectaron cientos de miles de referencias falsas o inexistentes atribuidas por sistemas de IA en publicaciones academicas ya revisadas por pares. El hallazgo pone en duda la fiabilidad de las herramientas de IA usadas para redactar o verificar literatura cientifica. Por que leerlo: Advierte sobre un riesgo concreto de usar IA para investigacion o contenido profesional sin verificar las fuentes. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Cientificos suecos convierten madera comun en un material transparente y flexible tan resistente como el aluminio</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261219011211.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1418</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un equipo sueco transformo madera liviana en un material transparente, flexible y con una relacion resistencia-peso comparable al aluminio. El desarrollo podria sustituir ciertos plasticos convencionales con una alternativa sostenible derivada de un recurso renovable. Por que leerlo: Presenta una innovacion de materiales con potencial real para reemplazar plasticos en productos cotidianos. (ScienceDaily, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Una estrella en orbita extrema alrededor del agujero negro de la Via Lactea podria poner a prueba la relatividad de Einstein</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261216074042.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1419</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Astronomos descubrieron una estrella con una orbita extremadamente cercana al agujero negro supermasivo del centro de la Via Lactea, Sagitario A*. Su trayectoria ofrece una oportunidad unica para buscar fallas sutiles en la teoria de la relatividad general de Einstein. Por que leerlo: Ofrece una ventana real para probar los limites de una de las teorias fisicas mas importantes de la historia. (ScienceDaily, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Lucid envia su primer lote de robotaxis a California, 18 meses despues de aliarse con Uber y Nuro</title>
+      <link>https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/</link>
+      <guid isPermaLink="false">lalupa-lectura-1420</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>El fabricante de vehiculos electricos de lujo Lucid comenzo a producir en la misma planta tanto sus autos premium como los robotaxis desarrollados con Uber y Nuro, y ya envio el primer lote listo para uso comercial en California. El hito llega menos de 18 meses despues de anunciarse la alianza entre las tres empresas. Por que leerlo: Ilustra como una automotriz tradicional pivotea hacia la conduccion autonoma compartiendo linea de produccion, una leccion util sobre diversificacion de negocio. (TechCrunch, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Camion electrico chino SuperPanther promete baterias de un millon de kilometros y ya recorrio 70.000 en Europa</title>
+      <link>https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa</link>
+      <guid isPermaLink="false">lalupa-lectura-1421</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La startup china SuperPanther, con capital chino y produccion en Europa, inicio operaciones en febrero tras cuatro anos de desarrollo y ya acumula 70.000 kilometros recorridos por carreteras europeas. La compania apuesta por baterias disenadas para durar hasta un millon de kilometros, buscando competir en el mercado europeo de camiones electricos. Por que leerlo: Es un caso real de como una startup entra a un mercado maduro y regulado con una promesa tecnica concreta, util para quien piensa en escalar un negocio industrial. (Xataka, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Mistral se alia con el CERN y ASML para competir en investigacion de IA sin el presupuesto de los gigantes</title>
+      <link>https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml</link>
+      <guid isPermaLink="false">lalupa-lectura-1422</guid>
+      <pubDate>Wed, 23 Dec 2026 17:48:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La startup europea de IA Mistral creo una division de investigacion cientifica, Mistral Discovery, que arranca con una docena de cientificos y planea crecer con fuerza en 2027. Sus socios iniciales son el CERN, operador del mayor acelerador de particulas del mundo, y ASML, fabricante de las maquinas que producen los chips mas avanzados. Por que leerlo: Ilustra una estrategia alterna para competir en IA cuando no se tiene el capital de OpenAI o Google: alianzas con instituciones cientificas de punta. (Xataka, 4 min, interes 7/10)</description>
+    </item>
     <item>
       <title>SpaceX recupera las dos etapas de Starship en un mismo vuelo por primera vez</title>
       <link>https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial</link>
@@ -390,102 +486,6 @@
       <pubDate>Mon, 21 Dec 2026 20:07:00 -0000</pubDate>
       <category>Tecnología</category>
       <description>Investigadores de JFrog hallaron cerca de 4.000 'skills' maliciosas publicadas en el sitio skills.sh que, al ser instaladas por agentes de IA, entregan un infostealer para Windows. La campaña, bautizada 'LeaderboardCoup', explota la confianza en los repositorios de extensiones para agentes autónomos. Por que leerlo: Alerta sobre un nuevo vector de ataque que compromete directamente las herramientas de IA que muchos desarrolladores usan a diario. (Hacker News, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>El telescopio Gaia revela miles de posibles nuevos exoplanetas en una sola entrega de datos</title>
-      <link>https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1351</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>El 2 de diciembre de 2026 el telescopio espacial Gaia liberó un enorme conjunto de datos que identificó miles de candidatos a exoplanetas, muy por encima del ritmo habitual de cientos de descubrimientos al año. El hallazgo amplía drásticamente el catálogo conocido de mundos fuera del sistema solar. Por que leerlo: Un solo lote de datos multiplica el número de mundos candidatos conocidos y abre años de trabajo para confirmarlos. (Phys.org, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Una filtración expone en vivo los títulos de chats privados de Gemini</title>
-      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <guid isPermaLink="false">lalupa-lectura-1352</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un desarrollador descubrió que podía ver en tiempo real los títulos de las conversaciones de otros usuarios en Gemini, el asistente de IA de Google, revelando una falla de privacidad en su infraestructura. El hallazgo generó fuerte debate técnico, con más de 460 puntos y 144 comentarios en Hacker News. Por que leerlo: Entender cómo una falla de este tipo ocurre ayuda a cualquiera que construya productos con IA a evitar errores similares de exposición de datos. (Hacker News, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Un agente de IA completó toda una carrera universitaria y obtuvo el título</title>
-      <link>https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/</link>
-      <guid isPermaLink="false">lalupa-lectura-1353</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Riley Walz diseñó un experimento en el que un agente de inteligencia artificial asistió a clases virtuales, hizo tareas y presentó exámenes en su nombre durante toda una carrera, hasta graduarse con un título oficial. El caso expone qué tan lejos puede llegar la automatización en procesos educativos formales. Por que leerlo: Muestra un caso real de hasta dónde pueden llegar los agentes de IA suplantando tareas humanas complejas y qué implica para la educación y la verificación de credenciales. (Hipertextual, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Inteligencia artificial detecta miles de terremotos ocultos cerca de Puerto Rico</title>
-      <link>https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1354</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Un equipo liderado por la Universidad SMU combinó varias herramientas de aprendizaje automático y más que duplicó el número de sismos detectados en una zona sísmicamente activa al norte de Puerto Rico y las Islas Vírgenes. Los resultados revelan un vacío en la sismicidad profunda que sugiere una posible fractura en una placa tectónica bajo la región. Por que leerlo: Muestra cómo el aprendizaje automático está destapando riesgos sísmicos que antes pasaban desapercibidos en el Caribe. (Phys.org, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Nueva óptica adaptativa corrige el desenfoque atmosférico en telescopios terrestres</title>
-      <link>https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1355</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Investigadores desarrollaron un sistema óptico que compensa la turbulencia de la atmósfera, el mismo efecto que hace borroso un objeto en el fondo de una piscina, para nitidizar las imágenes captadas por telescopios en tierra. La técnica busca acercar la calidad de observación terrestre a la de los telescopios espaciales a menor costo. Por que leerlo: Explica una solución de ingeniería que puede reducir la brecha entre observatorios terrestres y espaciales. (Phys.org, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>En India las apps de astrología superan a las de citas impulsadas por IA</title>
-      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-      <guid isPermaLink="false">lalupa-lectura-1356</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Entre enero y noviembre de 2026 las descargas de apps de astrología en India crecieron más de 100% interanual, mientras las de apps de citas cayeron 15%, un giro de consumo potenciado por funciones de inteligencia artificial. El dato revela un mercado digital de consumo masivo en plena reconfiguración. Por que leerlo: Revela un cambio de comportamiento de consumidores digitales con cifras concretas, útil para pensar en nuevos mercados de apps en economías emergentes. (TechCrunch, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La nueva API 'Content Mapper' de TypeScript cambia las reglas del tipado</title>
-      <link>https://colinhacks.com/essays/typescript-content-mappers</link>
-      <guid isPermaLink="false">lalupa-lectura-1357</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>TypeScript introdujo una API llamada Content Mapper que, segun desarrolladores, resuelve limitaciones de tipado que llevaban anos sin solucion clara. El ensayo generó gran debate tecnico, con 545 puntos y 140 comentarios en Hacker News. Por que leerlo: Si programas con TypeScript, esta mejora puede simplificar tu codigo y evitar errores de tipos en tus proyectos. (Hacker News, 6 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Un equipo español usa IA y tomografías para detectar a tiempo la desnutrición en pacientes con cáncer</title>
-      <link>https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes</link>
-      <guid isPermaLink="false">lalupa-lectura-1358</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>La desnutrición afecta hasta al 50% de los pacientes con cáncer digestivo y al 46% de quienes tienen tumores de cabeza y cuello, pero suele diagnosticarse demasiado tarde. Un equipo de investigadores españoles desarrolla un sistema de inteligencia artificial que analiza tomografías (TAC) para identificar signos tempranos de desnutrición y pérdida muscular. Por que leerlo: Muestra cómo la IA aplicada a imágenes médicas puede anticipar un problema clínico que hoy se detecta demasiado tarde. (Xataka, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La plaga que acabó con el plátano más vendido en los años 50 amenaza ahora al olivo</title>
-      <link>https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual</link>
-      <guid isPermaLink="false">lalupa-lectura-1359</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Casi todos los plátanos de exportación mundial son clones de la variedad Cavendish, que reemplazó a otra variedad arrasada por una enfermedad en los años 50. Un grupo de investigadores advierte que el olivo, dominado por pocas variedades genéticamente similares, podría enfrentar un riesgo de epidemia agrícola parecido. Por que leerlo: Explica por qué la falta de diversidad genética en cultivos clave puede poner en riesgo cadenas de suministro agrícolas enteras, algo relevante para economías exportadoras como la colombiana. (Xataka, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Investigación revela que algunos televisores solo mejoran su rendimiento cuando detectan que están siendo evaluados</title>
-      <link>https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban</link>
-      <guid isPermaLink="false">lalupa-lectura-1360</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Una investigación del medio especializado Rtings encontró, al examinar el software interno de varios televisores de marcas como LG, menciones explícitas a los equipos de prueba de la prensa especializada, lo que sugiere que algunos modelos ajustan su comportamiento al reconocer que están siendo analizados para reviews. Por que leerlo: Un caso concreto de cómo las empresas pueden manipular benchmarks, útil para pensar en la confiabilidad de cualquier métrica de producto. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Sandvik compra firma peruana de software minero para su división digital</title>
-      <link>https://www.larepublica.co/globoeconomia/sandvik-acuerda-compra-de-empresa-peruana-de-software-minero-y-reforzara-su-operacion-4551051</link>
-      <guid isPermaLink="false">lalupa-lectura-1361</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>El grupo sueco Sandvik acordó adquirir MS4M, una empresa de software con sede en Lima y 170 trabajadores, para reforzar su división digital dedicada a la minería. La operación incorpora capacidades tecnológicas latinoamericanas a un grupo industrial global. Por que leerlo: Es un ejemplo de cómo una startup tecnológica latinoamericana de nicho logra ser adquirida por un gigante industrial global. (La Republica, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La empresa brasileña que superó a Dior y Armani en ventas de perfumes</title>
-      <link>https://www.larepublica.co/globoeconomia/la-empresa-brasilena-que-destrono-a-dior-y-armani-en-perfumes-4550977</link>
-      <guid isPermaLink="false">lalupa-lectura-1362</guid>
-      <pubDate>Mon, 21 Dec 2026 01:51:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Una cadena de cosméticos brasileña, controlada por una familia con medio siglo fabricando perfumes, desplazó a marcas de lujo como Dior y Armani en ventas minoristas de fragancias en su mercado. Su línea Malbec, inspirada en el vino y añejada en barricas de roble francés, es clave en su estrategia de diferenciación. Por que leerlo: Es un caso de negocio latinoamericano que compitió con gigantes globales del lujo mediante una propuesta de marca distinta, útil para pensar en diferenciación de producto. (La Republica, 4 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>
