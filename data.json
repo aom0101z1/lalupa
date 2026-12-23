@@ -221,6 +221,240 @@
   ],
   "casos": [
     {
+      "id": 4303,
+      "titulo": "Registraduria reporta ataque masivo de hackers contra bases de datos electorales",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-23",
+      "descripcion": "El registrador nacional, Hernan Penagos, denuncio un ataque sistematico de hackers que intento apoderarse de las bases de datos de la Registraduria, con mas de 300 millones de intentos de acceso a informacion sensible. Segun Penagos, la intencion era sabotear las jornadas electorales del pais.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/hubo-ataque-sistematico-de-hackers-para-apoderarse-de-bases-de-datos-penagos",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [
+        "Hernan Penagos"
+      ],
+      "entidad": "Registraduria Nacional del Estado Civil",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4302,
+      "titulo": "Cerebro del desfalco a las regalías en el caso Aremca permanece detenido",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-22",
+      "descripcion": "Gustavo Bolaños Pastrana, señalado de liderar el llamado nuevo cartel de las regalías conocido como caso Aremca, continuará detenido en la cárcel La Picota tras negarse su solicitud de sustituir la detención por arresto domiciliario. Un juez de control de garantías consideró que la Fiscalía tiene pruebas contundentes de que, desde su residencia, podría obstruir la investigación.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/cerebro-del-escandalo-por-desfalco-a-las-regalias-de-aremca-seguira-en-la-carcel-JI45185419",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Bolaños Pastrana"
+      ],
+      "entidad": "Fiscalia General de la Nacion / Rama Judicial",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47"
+    },
+    {
+      "id": 4301,
+      "titulo": "Gobierno no respalda candidatura de María Ángela Holguín a la Secretaría General de la ONU",
+      "categoria": "internacional",
+      "fecha": "2026-12-23",
+      "descripcion": "El embajador de Colombia ante la ONU, Mauricio Gaona, confirmó que el Gobierno de Abelardo de la Espriella no respalda la aspiración de la excanciller María Ángela Holguín a la Secretaría General de Naciones Unidas, argumentando que ya hay tres aspirantes de America Latina y el Caribe recibiendo votos y que apoyar una cuarta candidatura podría dividir el respaldo regional.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/por-que-el-gobierno-no-apoya-a-maria-angela-holguin-excanciller-de-santos-para-estar-al-frente-de-la-onu-BI45187987",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [
+        "Maria Angela Holguin",
+        "Mauricio Gaona"
+      ],
+      "entidad": "Cancilleria de Colombia / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4300,
+      "titulo": "Disputa entre Petro y Angie Rodríguez sobre su paradero el día del asesinato de Miguel Uribe Turbay",
+      "categoria": "mentiras",
+      "fecha": "2026-12-23",
+      "descripcion": "Angie Rodríguez afirmó que el día del asesinato de Miguel Uribe Turbay, el entonces presidente Gustavo Petro se encontraba en un 'estado lamentable'. Petro respondió calificando la afirmación de 'mentirota' y relató qué hacía ese día, generando una disputa pública sobre la veracidad de su versión de los hechos en un momento de crisis nacional.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/que-mentirota-petro-respondio-a-angie-rodriguez-y-dijo-que-hacia-el-dia-de-la-muerte-de-miguel-uribe-turbay/202650/",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Angie Rodriguez",
+        "Miguel Uribe Turbay"
+      ],
+      "entidad": "Presidencia de la Republica (periodo Petro)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47"
+    },
+    {
+      "id": 4299,
+      "titulo": "Bombardeo deja cinco presuntos guerrilleros muertos, entre ellos cabecilla Ramírez Ortiz",
+      "categoria": "seguridad",
+      "fecha": "2026-12-23",
+      "descripcion": "Un bombardeo autorizado por el Gobierno de Abelardo de la Espriella dejó cinco presuntos guerrilleros muertos. Según el presidente, alias Ramírez Ortiz tenía más de 26 años de trayectoria criminal y comandaba una facción de más de 180 hombres dentro de grupos disidentes.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/cinco-presuntos-guerrilleros-mueren-en-un-bombardeo-autorizado-por-el-gobierno-colombiano/",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [
+        "Ramírez Ortiz"
+      ],
+      "entidad": "Presidencia de la Republica / Fuerza Publica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4298,
+      "titulo": "Canciller Bula se reúne con presidente Noboa de Ecuador por energía, seguridad y comercio",
+      "categoria": "internacional",
+      "fecha": "2026-12-23",
+      "descripcion": "El canciller Omar Bula Escobar se reunió en Quito con el presidente ecuatoriano Daniel Noboa para tratar temas de energía, seguridad fronteriza y comercio, en un acercamiento bilateral tras las tensiones del gobierno Petro. Se evalúa la reapertura de pasos fronterizos entre ambos países.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/energia-seguridad-y-comercio-marcan-cita-entre-noboa-y-el-canciller-de-colombia-en-quito/",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Cancilleria de Colombia / Gobierno de Ecuador",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4297,
+      "titulo": "Incautacion de 3,4 toneladas de marihuana en camion de alimentos en Caldas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-23",
+      "descripcion": "Autoridades incautaron 3,4 toneladas de marihuana que eran transportadas ocultas en un camion de alimentos, interceptado en el sector La Estrella-El Palo, municipio de Neira, Caldas. Una persona fue capturada luego de que un conductor alertara sobre el fuerte olor que despedia el cargamento.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/incautan-34-toneladas-de-marihuana-ocultas-en-un-camion-que-transportaba-alimentos-en-caldas/",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4296,
+      "titulo": "Eva Ferrer declara ante fiscales de EE.UU. que Petro y Alcocer no querian salir 'con las manos vacias'",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-22",
+      "descripcion": "La exconsejera presidencial Eva Ferrer declaro ante fiscales de Estados Unidos que Gustavo Petro y Veronica Alcocer no querian abandonar la Casa de Nariño 'con las manos vacias', calificandolos de integrar una 'banda de criminales'. Segun su testimonio, existieron conversaciones donde se evidenciaban las ambiciones economicas de la entonces pareja presidencial y su circulo cercano antes de dejar el poder.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/veronica-y-petro-no-querian-salir-como-salieron-de-la-alcaldia-con-las-manos-vacias-eva-ferrer-ante-fiscales-gringos-BI45183673",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Veronica Alcocer",
+        "Eva Ferrer"
+      ],
+      "entidad": "Fiscalia de Estados Unidos / Fiscalia General de la Nacion",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47"
+    },
+    {
+      "id": 4295,
+      "titulo": "Mitad de registros del censo economico del gobierno Petro no cumple condiciones tecnicas",
+      "categoria": "empalme",
+      "fecha": "2026-12-22",
+      "descripcion": "La nueva administracion del DANE encontro que la mitad de los registros del censo economico realizado durante el gobierno de Gustavo Petro no cumplen las condiciones tecnicas requeridas. Las fallas y vacios detectados llevaron a que el caso fuera puesto en conocimiento de la Contraloria General de la Republica para su revision.",
+      "evidencia": "Reportado por Portafolio",
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/exclusivo-mitad-de-registros-del-censo-economico-que-hizo-el-gobierno-petro-aun-no-cumplen-condiciones-tecnicas-508851",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Departamento Administrativo Nacional de Estadistica (DANE) / Contraloria General de la Republica",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4294,
+      "titulo": "Combates dejan presunto cabecilla de disidencias abatido en Valle del Cauca",
+      "categoria": "seguridad",
+      "fecha": "2026-12-22",
+      "descripcion": "Fuertes combates entre el Ejercito Nacional y disidencias de las Farc en el Valle del Cauca habrian dejado abatido a un presunto cabecilla del grupo armado, segun reportes preliminares de las autoridades. Las operaciones se suman a la ofensiva militar del Gobierno De la Espriella contra grupos armados ilegales en el occidente del pais.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeWgxc0QzelE5WVNmUk42OHBnWFBMczI4eEZZeVFuakJzbU9QOEJkTmY5OWx3M1Zuc0ZUMG1vTXRLUjlyTml3RjBrRTNzSnpkdXgtRlFFX1BNSV80QTkxZ0RpOFQ5aUV5OWQ3LXpoZ0YzMXJoYjFycEQ3Y0FnSERBQ01BcmFjeU9iNTF5LXNmbk1WLW10c3lvai1aUlUzYWotVXc2SHMxSGVPdTBibUxoY1kxUThTUkJTNFpYV1BOYmZvbTZvajRUeHMzT2h2WkVPS0ZPYjA5clZRRllRNWRTaVJWbmt1YW5TZ1U4Q0Y3RFc3X3RVVDhWRDlZSDZHLUdWMk1GR0ZHMlI1a0tfLXEyUNIBqwJBVV95cUxQeUpjM2dJczRBM0Y5SDlOU0NLT25kTmY0Z0ZlWnNjMnJtbXF4Qy1uYUJoOHUzS21GUU4tcE0wWjU0eGdCa0RyLUVMVklKLWhRME5fMnpFSmVZaW5Id2FidUNoWF8xdE4zTVdtZ19SMnQ0UFhRTGJTc19UMWxQR29pbXFxTWppdTJZQ2stNFJsRkpjeFY5NEU4Vk9RejJPbGJ0MFZVcHlQSWgtS0hXcU02cXRfWDBFMFJxeGl3X3FONzJ1RjhQZHJWdjRNbm1tWURjcjhJdTFpR0tXX051cDlyX0k0RjNfYkJydXZDWThmTE5ubVpNYVcwSmlyU2tlSkg3VDFHTTJoQ2VCX05MZUZ4RnV0al81b1Q2VUFEMGxZaW5xYXZnMHF1Rko0TQ?oc=5",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-23 04:47",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4293,
       "titulo": "RTVC responde a denuncia de Catherine Juvinao por compras millonarias de reloj, televisores y computadores",
       "categoria": "recursos-publicos",
@@ -100098,8 +100332,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-22",
-    "total_casos": 4204,
+    "ultima_actualizacion": "2026-12-23",
+    "total_casos": 4214,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
