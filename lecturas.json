@@ -23,9 +23,284 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-22"
+    "ultima_actualizacion": "2026-12-23"
   },
   "lecturas": [
+    {
+      "id": 1399,
+      "titulo": "SpaceX recupera las dos etapas de Starship en un mismo vuelo por primera vez",
+      "resumen": "En el vuelo 16, Starship logró recuperar simultáneamente el propulsor Super Heavy y la nave Ship 43, además de desplegar 24 satélites Starlink V3. Es la primera vez que ambas etapas se recuperan en el mismo lanzamiento, un hito clave para la reutilización completa del cohete.",
+      "por_que_leerlo": "Entender por qué este hito acerca la reutilización total de cohetes y reduce drásticamente el costo de acceso al espacio.",
+      "seccion": "tecnologia",
+      "tags": [
+        "spacex",
+        "starship",
+        "espacio",
+        "reutilizacion"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 9,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1400,
+      "titulo": "SpaceX logra un hito clave en la reutilizacion total de cohetes en Starbase",
+      "resumen": "SpaceX alcanzo en sus instalaciones de Boca Chica, Texas, lo que medios especializados describen como el 'santo grial' de la coheteria: un avance central hacia la reutilizacion completa de sus vehiculos de lanzamiento. El hito se dio en las instalaciones de Starbase, en el sur del estado, y marca un paso relevante en la carrera por abaratar el acceso al espacio.",
+      "por_que_leerlo": "Entiende hacia donde va la carrera por cohetes totalmente reutilizables y que ventaja competitiva sigue construyendo SpaceX.",
+      "seccion": "tecnologia",
+      "tags": [
+        "spacex",
+        "cohetes",
+        "reutilizacion",
+        "ingenieria aeroespacial"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1401,
+      "titulo": "Hallan 29 posibles glaciares subterráneos ocultos cerca del ecuador de Marte",
+      "resumen": "Un estudio identificó 29 glaciares subterráneos potenciales en cráteres y fosas cerca del volcán Alba Patera, en el ecuador marciano, una zona donde no se esperaba encontrar agua. El hallazgo podría ser clave para futuras misiones tripuladas por su cercanía logística a posibles zonas de aterrizaje.",
+      "por_que_leerlo": "Revela que el agua en Marte podría estar donde menos se buscaba, cambiando la estrategia para futuras misiones humanas.",
+      "seccion": "ciencia",
+      "tags": [
+        "marte",
+        "agua",
+        "glaciares",
+        "exploracion espacial"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1402,
+      "titulo": "ByteDance, Alibaba y Tencent comprarían más de 2 millones de chips de IA de Intel",
+      "resumen": "Gigantes chinos de tecnología habrían comprometido la compra de más de dos millones de chips Crescent Island de Intel, un negocio valorado entre US$16.000 y US$22.000 millones, ante las restricciones de EE.UU. a los chips más potentes de Nvidia. Intel no reemplaza a los Blackwell vetados, pero gana terreno en el mercado chino de IA.",
+      "por_que_leerlo": "Muestra cómo las restricciones geopolíticas están redibujando el mapa de proveedores de hardware de IA y abriendo oportunidades para competidores de Nvidia.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "chips",
+        "china",
+        "intel"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1403,
+      "titulo": "Google reconoce que sus resúmenes de IA están reduciendo el tráfico hacia los sitios web",
+      "resumen": "Google admitió que los buscadores con inteligencia artificial generan cada vez menos clics hacia los enlaces originales cuando ofrecen la respuesta directamente en la búsqueda. La compañía luego matizó sus declaraciones tras la polémica generada.",
+      "por_que_leerlo": "Clave para cualquiera que dependa del tráfico orgánico de Google para su negocio o producto digital.",
+      "seccion": "tecnologia",
+      "tags": [
+        "google",
+        "inteligencia artificial",
+        "trafico web",
+        "seo"
+      ],
+      "fuente": {
+        "nombre": "Hipertextual",
+        "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1404,
+      "titulo": "Chips inspirados en el cerebro logran que una IA use 96% menos energía",
+      "resumen": "Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que permite ejecutar un modelo de lenguaje con apenas el 4% de la energía que requiere un enfoque convencional, usando chips neuromórficos. El avance apunta a reducir drásticamente el costo energético de operar modelos de IA.",
+      "por_que_leerlo": "Una pista concreta de hacia dónde va la eficiencia energética de la IA, clave para quien construye o escala productos basados en modelos de lenguaje.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "chips neuromorficos",
+        "eficiencia energetica"
+      ],
+      "fuente": {
+        "nombre": "Hipertextual",
+        "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1405,
+      "titulo": "Colombia declara el tungsteno mineral estratégico tras hallazgo en Caldas, clave para fabricar chips",
+      "resumen": "Colombia declaró el tungsteno como mineral estratégico después de confirmarse un hallazgo en el departamento de Caldas. El metal es esencial para fabricar los semiconductores y servidores que sostienen la infraestructura de inteligencia artificial, lo que podría atraer inversión minera y abrir una nueva fuente de ingresos para el país.",
+      "por_que_leerlo": "Muestra cómo un recurso minero colombiano puede conectarse con la cadena global de suministro de chips e IA.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "tungsteno",
+        "minería",
+        "chips",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/el-tungsteno-clave-en-la-fabricacion-de-chips-colombia-lo-declara-estrategico-y-su-hallazgo-en-caldas-cobra-relevancia/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1406,
+      "titulo": "Nanoparticulas que se ensamblan dentro de celulas tumorales activan inmunidad antitumoral",
+      "resumen": "Cientificos del Instituto Hefei de Ciencias Fisicas y la Universidad de Ciencia y Tecnologia de China desarrollaron nanoparticulas funcionales que se construyen directamente dentro de las mitocondrias de celulas tumorales, provocando piroptosis (una forma de muerte celular inflamatoria) y activando una respuesta inmune antitumoral duradera.",
+      "por_que_leerlo": "Conoce una nueva estrategia de inmunoterapia contra el cancer que ataca la celula tumoral desde adentro.",
+      "seccion": "ciencia",
+      "tags": [
+        "cancer",
+        "inmunoterapia",
+        "nanoparticulas",
+        "biomedicina"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1407,
+      "titulo": "Los artropodos gigantes del Carbonifero crecieron por falta de depredadores, no por exceso de oxigeno",
+      "resumen": "Milpies mas grandes que cocodrilos (Arthropleura) y libelulas con alas del tamano de gaviotas (Meganeura) vivieron hace entre 360 y 300 millones de anos. Un nuevo analisis sugiere que su tamano gigante no se debio a la alta concentracion de oxigeno atmosferico de la epoca, como se creia, sino a la ausencia de depredadores capaces de limitar su crecimiento.",
+      "por_que_leerlo": "Cambia una idea aceptada desde hace decadas sobre por que existieron los artropodos mas grandes de la historia.",
+      "seccion": "ciencia",
+      "tags": [
+        "paleontologia",
+        "evolucion",
+        "artropodos",
+        "carbonifero"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1408,
+      "titulo": "Simulaciones climaticas preven un aumento del 30% en tornados en EE.UU. para mediados de siglo",
+      "resumen": "Un estudio de la Universidad de Illinois Urbana-Champaign publicado en npj Natural Hazards proyecta que la ocurrencia de tornados en Estados Unidos aumentara en promedio un 30% entre 2040 y 2059 bajo un escenario de altas emisiones. El modelo tambien anticipa que mas tormentas apareceran en el sureste del pais, fuera de la tradicional 'Tornado Alley'.",
+      "por_que_leerlo": "Entiende, con datos de un modelo climatico, como el cambio climatico podria redibujar el mapa de riesgo de tornados.",
+      "seccion": "ciencia",
+      "tags": [
+        "cambio climatico",
+        "tornados",
+        "clima",
+        "estados unidos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1409,
+      "titulo": "Wompi cierra 2026 con $250 billones movilizados y 725 millones de transacciones en Colombia",
+      "resumen": "La pasarela de pagos colombiana Wompi proyecta cerrar el año con $250 billones de pesos movilizados y 725 millones de transacciones procesadas. Su base de comercios activos superó los 120.000 negocios, casi cuatro veces más que en el periodo anterior.",
+      "por_que_leerlo": "Muestra con cifras concretas la escala real que puede alcanzar una fintech de pagos en Colombia, util como referencia para quien construye negocios digitales.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fintech",
+        "pagos",
+        "colombia",
+        "emprendimiento"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/finanzas/wompi-cerrara-2026-con-250-billones-movilizados-y-725-millones-de-transacciones-4552475"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
+    {
+      "id": 1410,
+      "titulo": "La economía argentina se estanca y el desempleo sube a 8,3% antes de la reelección de Milei",
+      "resumen": "El desempleo en Argentina subió a 8,3% en el tercer trimestre, frente al 5,7% registrado cuando Milei asumió el cargo a finales de 2023. Los datos llegan justo cuando el presidente busca la reelección, mostrando un freno en la recuperación economica que su gobierno había prometido.",
+      "por_que_leerlo": "Ofrece datos duros para evaluar si el experimento de ajuste fiscal y liberalizacion de Milei esta funcionando realmente en la economia real.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "argentina",
+        "desempleo",
+        "milei",
+        "macroeconomia"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/la-economia-argentina-se-estanca-antes-de-la-candidatura-a-la-reeleccion-de-milei-4552318"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-23 03:07",
+      "auto_generated": true
+    },
     {
       "id": 1387,
       "titulo": "Crean una computadora que usa bacterias para resolver problemas complejos",
