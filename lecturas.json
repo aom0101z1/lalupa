@@ -23,9 +23,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-23"
+    "ultima_actualizacion": "2026-12-24"
   },
   "lecturas": [
+    {
+      "id": 1423,
+      "titulo": "Una falla sin corregir desde hace 8 anos en el nucleo de Linux permite obtener acceso root",
+      "resumen": "Investigadores de seguridad identificaron una vulnerabilidad de escalamiento de privilegios en el kernel de Linux que existe desde diciembre de 2018 y permite a un atacante obtener acceso root. El fallo, apodado 'Dirty Wrap', se suma a una serie reciente de vulnerabilidades criticas descubiertas en el kernel.",
+      "por_que_leerlo": "Alerta sobre un riesgo de seguridad que puede afectar servidores y sistemas que el lector administre o use.",
+      "seccion": "tecnologia",
+      "tags": [
+        "seguridad informatica",
+        "linux",
+        "vulnerabilidad",
+        "ciberseguridad"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1424,
+      "titulo": "Esparcir roca molida en cultivos puede capturar CO2 sin convertirse en una nueva fuente de emisiones",
+      "resumen": "Agricultores que aplican piedra caliza o basalto triturado sobre sus campos equilibran la acidez del suelo y aceleran una reaccion quimica que consume CO2 atmosferico, segun un estudio reciente. La tecnica, llamada meteorizacion de rocas mejorada, no libera de vuelta el carbono capturado, lo que la convierte en una opcion viable de remocion de carbono a escala agricola.",
+      "por_que_leerlo": "Explica una tecnica agricola barata y escalable para capturar carbono que cualquier productor podria aplicar.",
+      "seccion": "ciencia",
+      "tags": [
+        "captura de carbono",
+        "agricultura",
+        "clima",
+        "meteorizacion de rocas"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1425,
+      "titulo": "Como los antiguos mesopotamicos crearon las primeras redes comerciales del mundo",
+      "resumen": "Investigadores analizan como emergieron en Mesopotamia los primeros mercados, estados e instituciones a gran escala hace miles de anos, un debate central en historia economica sobre el origen del comercio organizado. El estudio conecta la aparicion de estas redes con la necesidad de coordinar intercambios entre comunidades sin autoridad central previa.",
+      "por_que_leerlo": "Ofrece pistas sobre como surgen las instituciones de mercado desde cero, util para entender por que unas sociedades prosperan comerciando y otras no.",
+      "seccion": "ciencia",
+      "tags": [
+        "historia economica",
+        "instituciones",
+        "comercio",
+        "mesopotamia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1426,
+      "titulo": "Una interfaz cuantica conecta mas de 100 atomos individuales a una sola fibra optica",
+      "resumen": "Cientificos japoneses lograron acoplar mas de 100 atomos de cesio, cada uno direccionable por separado, a una misma fibra optica nanometrica, permitiendo excitar atomos especificos con laser y capturar sus fotones emitidos. El avance resuelve un cuello de botella clave para construir redes cuanticas mas grandes y escalables.",
+      "por_que_leerlo": "Muestra un paso concreto hacia internet cuantico y computadoras cuanticas en red, con cifras claras de escalabilidad.",
+      "seccion": "tecnologia",
+      "tags": [
+        "computacion cuantica",
+        "fotonica",
+        "redes cuanticas",
+        "fisica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1427,
+      "titulo": "Descubren un extrano cancer contagioso que se transmite entre bagres",
+      "resumen": "Cientificos hallaron un tipo de cancer que se propaga directamente de pez a pez en bagres, con celulas tumorales vivas que se comportan como parasitos infecciosos. La enfermedad podria existir desde hace siglos y sugiere que los canceres contagiosos son mas comunes en la naturaleza de lo que se pensaba.",
+      "por_que_leerlo": "Desafia la idea de que el cancer no se contagia y abre preguntas sobre su evolucion en otras especies.",
+      "seccion": "ciencia",
+      "tags": [
+        "cancer",
+        "biologia",
+        "enfermedades infecciosas",
+        "evolucion"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-22",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1428,
+      "titulo": "SpaceX detalla ante el Congreso de EE.UU. sus restricciones a Starlink en Ucrania",
+      "resumen": "SpaceX revelo que impuso limites al uso militar de Starlink por parte de drones ucranianos, y afirma que la Fuerza Aerea de EE.UU. estuvo de acuerdo con esas restricciones. La revelacion llega en medio de indagaciones del Congreso sobre el control que la empresa ejerce sobre infraestructura critica usada en un conflicto activo.",
+      "por_que_leerlo": "Muestra el poder geopolitico que una empresa privada de tecnologia puede ejercer sobre un conflicto armado real.",
+      "seccion": "tecnologia",
+      "tags": [
+        "starlink",
+        "spacex",
+        "seguridad",
+        "geopolitica"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1429,
+      "titulo": "La mision BepiColombo a Mercurio enfrenta un fallo por su propia complejidad tecnica",
+      "resumen": "La sonda europea BepiColombo no logro desprender por completo su escudo solar durante una maniobra critica rumbo a Mercurio, un problema atribuido a la complejidad del diseno de la nave. Los ingenieros evaluan el impacto limitado que esto podria tener sobre los objetivos cientificos de la mision.",
+      "por_que_leerlo": "Es un caso real de como la complejidad de ingenieria puede fallar incluso en misiones espaciales multimillonarias, una leccion para cualquier proyecto tecnico ambicioso.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ingenieria espacial",
+        "mercurio",
+        "fallas tecnicas",
+        "esa"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1430,
+      "titulo": "Cientos de articulos cientificos contienen datos generados aleatoriamente",
+      "resumen": "Investigadores hallaron que cientos de estudios publicados incluyen conjuntos de datos generados al azar en lugar de mediciones reales, aunque solo una parte de los casos los presenta como datos autenticos. El hallazgo reabre el debate sobre la integridad de la revision por pares y el control de calidad en las revistas cientificas.",
+      "por_que_leerlo": "Expone cuan vulnerable es el proceso de publicacion cientifica a datos fabricados, algo clave para quien evalua evidencia antes de confiar en un estudio.",
+      "seccion": "ciencia",
+      "tags": [
+        "integridad cientifica",
+        "fraude academico",
+        "datos falsos",
+        "revision por pares"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1431,
+      "titulo": "La escasez de chips se agravaria en 2027 por una posible guerra comercial de Trump",
+      "resumen": "Analistas advierten que una represion china sobre tierras raras, sumada a amenazas de Trump de una 'guerra comercial a gran escala', podria frenar aun mas la produccion mundial de semiconductores en 2027. La tension se suma a una cadena de suministro ya ajustada por la demanda de chips para IA.",
+      "por_que_leerlo": "Ayuda a anticipar cuellos de botella que podrian encarecer o retrasar el acceso a hardware de IA y otros productos tecnologicos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "semiconductores",
+        "guerra comercial",
+        "tierras raras",
+        "cadena de suministro"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1432,
+      "titulo": "Falla en el sistema de refrigeracion obliga a la ISS a programar paseos espaciales de emergencia",
+      "resumen": "Un circuito externo de refrigeracion de la Estacion Espacial Internacional fallo, lo que llevo a la NASA a planificar tres paseos espaciales para repararlo antes de que las consecuencias se agraven. El otro circuito de refrigeracion sigue operando con normalidad, por lo que la tripulacion no corre peligro inmediato.",
+      "por_que_leerlo": "Muestra en tiempo real como la NASA gestiona fallas criticas de ingenieria en una estacion que ya tiene fecha de retiro.",
+      "seccion": "ciencia",
+      "tags": [
+        "estacion espacial",
+        "nasa",
+        "mantenimiento espacial",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1433,
+      "titulo": "Tarifas del transporte marítimo caerían 25% en 2027 pese a riesgos geopolíticos",
+      "resumen": "Un informe proyecta una caída del 25% en las tarifas de fletes marítimos para 2027, aunque advierte que las tensiones geopolíticas y comerciales podrían alterar las condiciones de rutas específicas. La baja impactaría directamente los costos logísticos del comercio internacional.",
+      "por_que_leerlo": "Ofrece una proyección con cifras sobre costos logísticos futuros clave para quienes importan o exportan mercancía.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "logistica",
+        "comercio internacional",
+        "fletes",
+        "costos"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/tarifas-de-transporte-maritimo-caerian-25-en-2027-pero-persistirian-riesgos-para-el-comercio-mundial/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
+    {
+      "id": 1434,
+      "titulo": "Colombia prepara cambios en tasa de usura, nuevos ETF y comisionistas extranjeros para 2027",
+      "resumen": "La Unidad de Regulación Financiera (URF) alista un proyecto de decreto que ajustará la tasa de usura, habilitará nuevos ETF y permitirá el ingreso de comisionistas de bolsa extranjeros al mercado colombiano. La propuesta se presentaría en el segundo trimestre de 2027.",
+      "por_que_leerlo": "Anticipa cambios regulatorios que podrían abrir nuevas opciones de inversión y crédito en Colombia.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "inversion",
+        "etf",
+        "regulacion financiera",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/tasa-de-usura-nuevos-etf-y-comisionistas-extranjeros-los-cambios-que-prepara-la-urf-en-colombia-para-2027/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-24 03:04",
+      "auto_generated": true
+    },
     {
       "id": 1411,
       "titulo": "Investigadores logran una prueba condicional del problema del milenio de Yang-Mills con ayuda de IA",
