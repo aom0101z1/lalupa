@@ -221,6 +221,173 @@
   ],
   "casos": [
     {
+      "id": 4348,
+      "titulo": "Audio revela que Veronica Alcocer llamaba 'amiguita hermosa' a Eva Ferrer pese a negar cercania",
+      "categoria": "mentiras",
+      "fecha": "2026-12-24",
+      "descripcion": "Veronica Alcocer afirmo que Eva Ferrer no era una persona de su confianza, pero un audio revelado por Semana la muestra llamandola 'amiguita hermosa', contradiciendo su version en medio del escandalo de corrupcion y testimonios de Ferrer ante fiscales de EE.UU. sobre el entorno de Gustavo Petro.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/veronica-alcocer-dijo-que-eva-ferrer-no-era-una-persona-de-confianza-pero-aparece-audio-en-el-que-le-dice-amiguita-hermosa/202643/",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Veronica Alcocer",
+        "Eva Ferrer"
+      ],
+      "entidad": "Fiscalia de Estados Unidos",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15"
+    },
+    {
+      "id": 4347,
+      "titulo": "De la Espriella confirma nuevo jefe de la Casa Militar",
+      "categoria": "gabinete",
+      "fecha": "2026-12-24",
+      "descripcion": "Durante un acto en Quibdó, el presidente Abelardo De la Espriella confirmó la llegada de un nuevo contraalmirante afrocolombiano como jefe de la Casa Militar en la Casa de Nariño, destacando su trayectoria dentro de la Fuerza Pública.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-destaca-trayectoria-del-nuevo-jefe-de-la-casa-militar-a-ese-hombre-le-toco-mas-dificil-que-a-todo-el-mundo-3611682",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo De la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4346,
+      "titulo": "Pereira continúa retiro de estructuras en riesgo tras el terremoto",
+      "categoria": "avances",
+      "fecha": "2026-12-24",
+      "descripcion": "La Alcaldía de Pereira reportó que continúan las labores de demolición y retiro de edificaciones en riesgo de colapso en los sectores de Providencia y Jardines de la Villa, como parte de las intervenciones posteriores al terremoto del 10 de agosto de 2026.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/pereira-retira-estructuras-en-riesgo-tras-los-danos-del-terremoto/",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Alcaldia de Pereira",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15",
+      "seccion": "terremoto",
+      "region": "pereira",
+      "signo": "positivo"
+    },
+    {
+      "id": 4345,
+      "titulo": "Ley de Rescate reduciría déficit fiscal de 2027 en $42 billones",
+      "categoria": "economia",
+      "fecha": "2026-12-23",
+      "descripcion": "Según El Nuevo Siglo, el ajuste fiscal derivado de la Ley de Rescate reduciría las necesidades de financiamiento para 2027, dejando un déficit a cubrir de $158 billones, cifra menor en $42 billones frente a los $200 billones estimados inicialmente por el Ministerio de Hacienda al presentar la reforma tributaria.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/economia/ajuste-fiscal-con-ley-de-rescate-reduciria-necesidades-de-financiamiento-para-2027",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4344,
+      "titulo": "Fiscalía imputa cargos a exgerente y aliados de campaña de Iván Cepeda por financiación irregular",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-24",
+      "descripcion": "La Fiscalía General de la Nación imputó cargos el 23 de diciembre de 2026 al exgerente de la campaña de Iván Cepeda, Carlos Saúl Garzón Urrea, y a otras cuatro personas, por presuntas irregularidades en la financiación y rendición de cuentas de la campaña en la consulta del Pacto Histórico de 2025. Es una escalada frente a la indagación previa, donde los señalados no habían aceptado cargos.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/que-paso-campana-ivan-cepeda-fiscalia-imputo-cargos-LA45238740",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Ivan Cepeda",
+        "Carlos Saul Garzon Urrea"
+      ],
+      "entidad": "Fiscalia General de la Nacion",
+      "estado": "Imputado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15"
+    },
+    {
+      "id": 4343,
+      "titulo": "Semana revela chats y audios entre Petro, Alcocer y Eva Ferrer",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-24",
+      "descripcion": "Semana publicó chats y mensajes de audio entre Gustavo Petro, Verónica Alcocer y Eva Ferrer, en los que esta última expresa rechazo ('me da mucho asco esto') frente a presuntas conductas o pedidos vinculados a la pareja presidencial. El material se suma a las declaraciones de Ferrer ante fiscales de EE.UU. sobre el manejo de dineros durante el gobierno Petro.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/los-chats-y-mensajes-de-audio-entre-gustavo-petro-veronica-alcocer-y-eva-ferrer-me-da-mucho-asco-esto/202612/",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Veronica Alcocer",
+        "Eva Ferrer"
+      ],
+      "entidad": "Fiscalia de Estados Unidos",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15"
+    },
+    {
+      "id": 4342,
+      "titulo": "De la Espriella anuncia inversión de $1,2 billones para el desarrollo del Chocó",
+      "categoria": "obras",
+      "fecha": "2026-12-24",
+      "descripcion": "El presidente Abelardo de la Espriella anunció inversiones por $1,2 billones para el desarrollo del Chocó, en el marco del encuentro 'Tecnologías para Educar' realizado en la Institución Educativa MÍA en Quibdó, enfocado en infraestructura educativa y tecnológica para la región.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/de-la-espriella-anuncia-inversiones-por-12-billones-y-una-nueva-apuesta-por-el-desarrollo-del-choco/",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-24 13:15",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4341,
       "titulo": "FMI destaca aprobación de la Ley de Rescate como paso para estabilizar deuda",
       "categoria": "economia",
@@ -101203,7 +101370,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-24",
-    "total_casos": 4252,
+    "total_casos": 4259,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
