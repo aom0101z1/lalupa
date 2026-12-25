@@ -221,6 +221,28 @@
   ],
   "casos": [
     {
+      "id": 4366,
+      "titulo": "Operativo militar destruye nueve excavadoras usadas en minería ilegal en el río Naya, Cauca",
+      "categoria": "seguridad",
+      "fecha": "2026-12-24",
+      "descripcion": "Fuerzas de seguridad destruyeron nueve excavadoras utilizadas para extracción ilegal de oro en el río Naya, Cauca. La operación afectó las finanzas de la Estructura Jaime Martínez en aproximadamente $364 millones, correspondientes a recursos provenientes del cobro a quienes desarrollaban la actividad ilegal.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/cauca-destruyen-nueve-excavadoras-por-extraer-oro-ilegal-en-rio-naya",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Fuerza Publica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-25 13:03",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4365,
       "titulo": "Ataque con dron explosivo deja dos muertos; De la Espriella reacciona",
       "categoria": "seguridad",
@@ -101779,7 +101801,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-25",
-    "total_casos": 4276,
+    "total_casos": 4277,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
