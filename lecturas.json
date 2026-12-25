@@ -23,9 +23,262 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-24"
+    "ultima_actualizacion": "2026-12-25"
   },
   "lecturas": [
+    {
+      "id": 1447,
+      "titulo": "Una conversación de 5 minutos con IA cambió de opinión a 1 de cada 3 personas",
+      "resumen": "Un estudio encontró que una charla de solo cinco minutos con un chatbot de IA logró que cerca de un tercio de los participantes abandonara una creencia falsa. Sorprendentemente, el chatbot fue más persuasivo cuando los participantes creían estar hablando con un experto humano.",
+      "por_que_leerlo": "Es un dato clave para entender el poder, y los riesgos, de usar IA conversacional para persuadir o educar a las personas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "persuasión",
+        "chatbots",
+        "psicología"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1448,
+      "titulo": "Científicos de Stanford revierten la pérdida de memoria en ratones restaurando la conexión intestino-cerebro",
+      "resumen": "Investigadores hallaron que el envejecimiento de las bacterias intestinales interrumpe una vía de comunicación crítica entre el intestino y el cerebro, acelerando el deterioro de la memoria en ratones. Al restaurar esa conexión, lograron revertir la pérdida de memoria, lo que sugiere una nueva vía para combatir el envejecimiento cognitivo.",
+      "por_que_leerlo": "Abre una pista inesperada, el microbioma intestinal, para tratar el deterioro cognitivo asociado a la edad.",
+      "seccion": "ciencia",
+      "tags": [
+        "microbioma",
+        "memoria",
+        "envejecimiento",
+        "neurociencia"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1449,
+      "titulo": "Investigadores revelan una cadena de ataque AirDrop de cero clics por un fallo en TLS",
+      "resumen": "Investigadores de seguridad documentaron una cadena de ataque de cero clics que aprovecha un fallo en la implementacion de TLS para comprometer dispositivos via AirDrop sin ninguna interaccion del usuario. La vulnerabilidad expone un riesgo critico en el protocolo de intercambio de archivos de Apple usado por millones de dispositivos.",
+      "por_que_leerlo": "Conocer un riesgo de seguridad critico en dispositivos Apple que vale la pena vigilar o parchar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "seguridad informatica",
+        "apple",
+        "vulnerabilidad",
+        "airdrop"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://calif.io/research/airdrop"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1450,
+      "titulo": "Descubren una puerta trasera oculta en anacron desde diciembre de 2025",
+      "resumen": "Investigadores de seguridad hallaron una puerta trasera en el paquete anacron, presente en distribuciones Linux desde diciembre de 2025, que permitio acceso no autorizado sin ser detectada durante casi un año. El hallazgo reaviva la preocupacion por ataques a la cadena de suministro del software libre.",
+      "por_que_leerlo": "Entender como un ataque a la cadena de suministro puede pasar desapercibido durante meses en herramientas de uso comun.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "backdoor",
+        "linux",
+        "cadena de suministro"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1451,
+      "titulo": "Vaca Muerta bate récords de producción y atrae más de US$100.000 millones en inversiones",
+      "resumen": "Las exportaciones argentinas de crudo podrían crecer casi 40% en volumen durante 2027, impulsadas por nuevos oleoductos y el inicio de las exportaciones de GNL. El yacimiento se consolida como motor energético del país gracias al régimen de incentivos RIGI, que ya canaliza inversiones superiores a US$100.000 millones.",
+      "por_que_leerlo": "Muestra cómo un país de la región convierte un recurso natural en un boom exportador con reglas de inversión claras, una leccion util sobre politica energetica en America Latina.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "energia",
+        "argentina",
+        "petroleo",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1452,
+      "titulo": "Proteínas diseñadas guían el crecimiento de cristales con precisión atómica",
+      "resumen": "Investigadores del Institute for Protein Design de la Universidad de Washington crearon proteínas sintéticas capaces de dirigir el crecimiento de minerales con precisión a nivel atómico. El hallazgo abre la puerta a programar la formación de materiales inorgánicos usando herramientas de diseño molecular, un paso clave hacia la fabricación de materiales a medida.",
+      "por_que_leerlo": "Muestra cómo el diseño de proteínas podría convertirse en una nueva forma de fabricar materiales avanzados a medida.",
+      "seccion": "ciencia",
+      "tags": [
+        "diseño de proteínas",
+        "materiales",
+        "biotecnología",
+        "ingeniería molecular"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1453,
+      "titulo": "Capturan la primera imagen atómica de la enzima que produce la mayor parte del metano del planeta",
+      "resumen": "Tras casi 40 años de búsqueda, un equipo científico logró capturar la estructura activa de la enzima microbiana responsable de la mayor parte del metano producido en la Tierra, componente clave del gas natural, la segunda fuente de energía más usada en Estados Unidos. El hallazgo detalla cómo opera este proceso bioquímico a nivel atómico.",
+      "por_que_leerlo": "Revela el mecanismo molecular detrás de una de las principales fuentes de energía y gases de efecto invernadero del planeta.",
+      "seccion": "ciencia",
+      "tags": [
+        "metano",
+        "bioquímica",
+        "energía",
+        "enzimas"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1454,
+      "titulo": "Nuevo método de recocido permite escalar módulos solares de perovskita con menores pérdidas",
+      "resumen": "Un nuevo proceso de recocido reduce las pérdidas de eficiencia al fabricar módulos solares de perovskita a mayor escala, una tecnología fotovoltaica emergente que promete mayor eficiencia de conversión y costos de manufactura más bajos que los paneles solares convencionales.",
+      "por_que_leerlo": "Es una pista concreta sobre cómo la próxima generación de paneles solares podría abaratarse y escalar su producción.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energía solar",
+        "perovskita",
+        "fabricación",
+        "fotovoltaica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1455,
+      "titulo": "Sam Altman propone crear una agencia federal para regular la seguridad de la IA",
+      "resumen": "Sam Altman afirmo que los modelos de IA ya superan a los humanos en aspectos importantes y propuso crear una agencia federal dedicada a la seguridad de la inteligencia artificial. El planteamiento llega en medio de crecientes llamados a regular el sector antes de que la tecnologia avance mas alla del control gubernamental.",
+      "por_que_leerlo": "Entender hacia donde podria moverse la regulacion de la IA que afecta a cualquier negocio que la use.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "regulacion",
+        "openai",
+        "seguridad"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-23",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1456,
+      "titulo": "Nueva tecnologia diagnostica cuatro enfermedades mortales en una hora con poca sangre",
+      "resumen": "Un equipo desarrollo una tecnologia capaz de diagnosticar cuatro enfermedades mortales en apenas una hora usando una pequeña muestra de sangre, acelerando drasticamente los tiempos de deteccion frente a los metodos tradicionales. La herramienta busca facilitar diagnosticos tempranos en contextos con recursos limitados.",
+      "por_que_leerlo": "Ver como la medicina de punto de atencion puede acortar drasticamente el tiempo de diagnostico de enfermedades graves.",
+      "seccion": "ciencia",
+      "tags": [
+        "diagnostico medico",
+        "biotecnologia",
+        "salud",
+        "innovacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
+    {
+      "id": 1457,
+      "titulo": "Minutas del Banco de la República revelan división por subir la tasa hasta 12,75%",
+      "resumen": "Las minutas de la junta directiva del Banco de la República muestran una fuerte división interna sobre elevar la tasa de interés hasta 12,75% ante una inflación persistente, choques de oferta y un crecimiento que se desacelera.",
+      "por_que_leerlo": "Anticipa hacia donde podrian moverse las tasas de credito e inversion en Colombia durante 2027.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "banrep",
+        "tasas de interes",
+        "inflacion",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/junta-del-banrep-considero-elevar-la-tasa-de-interes-hasta-el-1275-segun-las-minutas/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 02:56",
+      "auto_generated": true
+    },
     {
       "id": 1435,
       "titulo": "El año en que la inteligencia artificial transformó las matemáticas",
