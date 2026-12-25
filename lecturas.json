@@ -27,6 +27,282 @@
   },
   "lecturas": [
     {
+      "id": 1458,
+      "titulo": "Coinbase confirma el robo de más de US$80 millones en fondos corporativos",
+      "resumen": "Coinbase confirmó que atacantes sustrajeron más de 80 millones de dólares en fondos corporativos de la plataforma, en un nuevo golpe a la seguridad de los grandes exchanges de criptomonedas. La empresa investiga el incidente y aún no revela el vector exacto del ataque.",
+      "por_que_leerlo": "Permite dimensionar el riesgo de seguridad al que están expuestas incluso las plataformas cripto más grandes del mundo.",
+      "seccion": "tecnologia",
+      "tags": [
+        "criptomonedas",
+        "ciberseguridad",
+        "coinbase",
+        "hackeo"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1459,
+      "titulo": "Restos antiguos sugieren que los neandertales quizas no eran tan canibales como se pensaba",
+      "resumen": "Un nuevo estudio publicado en Science Advances revisa la evidencia detras de la fama canibal de los neandertales. Los investigadores argumentan que, aunque pudo ocurrir en casos puntuales, la interpretacion generalizada de canibalismo ritual podria estar sobrestimada por marcas oseas mal interpretadas.",
+      "por_que_leerlo": "Para ver como la ciencia revisa con nueva evidencia forense un mito asentado sobre nuestros ancestros.",
+      "seccion": "ciencia",
+      "tags": [
+        "neandertales",
+        "paleontologia",
+        "evolucion humana",
+        "canibalismo"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1460,
+      "titulo": "Nuevo mapa cerebral de raton ofrece la vision mas clara de como se conectan los cerebros de mamiferos",
+      "resumen": "Un equipo internacional liderado por investigadores de George Mason University completo un mapa detallado de las conexiones neuronales del cerebro de raton. El avance busca entender como miles de millones de celulas interconectadas producen movimiento, memoria y comportamiento.",
+      "por_que_leerlo": "Porque mapear el cerebro con este nivel de detalle es un paso clave para entender enfermedades neurologicas y el funcionamiento de la mente.",
+      "seccion": "ciencia",
+      "tags": [
+        "neurociencia",
+        "cerebro",
+        "mapeo neuronal",
+        "mamiferos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1461,
+      "titulo": "Un parasito unicelular revela una forma desconocida de regular la produccion de proteinas",
+      "resumen": "Investigadores del Whitehead Institute descubrieron que un parasito unicelular fabrica proteinas con una maquinaria regulatoria distinta a la de las celulas humanas, pese a que este proceso es casi identico en la mayoria de los organismos vivos. El hallazgo revela un mecanismo de control genetico no reconocido previamente.",
+      "por_que_leerlo": "Porque abre una via inesperada para entender patogenos unicelulares y posibles blancos terapeuticos.",
+      "seccion": "ciencia",
+      "tags": [
+        "biologia molecular",
+        "parasitos",
+        "proteinas",
+        "genetica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1462,
+      "titulo": "Estudio de 700 especies de mamiferos cuestiona por que algunos tienen pupilas verticales",
+      "resumen": "Durante decadas se penso que las pupilas verticales ayudaban a animales nocturnos a protegerse de la luz o a depredadores emboscadores a calcular distancias a su presa. Un nuevo analisis de mas de 700 especies de mamiferos encontro poca evidencia que respalde ninguna de esas dos explicaciones clasicas.",
+      "por_que_leerlo": "Porque muestra como una idea aceptada durante decadas en biologia puede caer ante datos a gran escala.",
+      "seccion": "ciencia",
+      "tags": [
+        "biologia evolutiva",
+        "mamiferos",
+        "vision animal",
+        "pupilas"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1463,
+      "titulo": "Las bacterias pueden compartir defensas contra virus, un obstaculo para la terapia con fagos",
+      "resumen": "Investigadores encontraron que las bacterias pueden transferirse entre si mecanismos de defensa contra virus bacteriofagos, lo que complica el uso terapeutico de estos virus para combatir infecciones resistentes a antibioticos. El hallazgo ayuda a explicar por que algunas terapias con fagos fallan en la practica clinica.",
+      "por_que_leerlo": "Porque la terapia con fagos es una alternativa prometedora a los antibioticos y entender sus limites importa para la medicina del futuro.",
+      "seccion": "ciencia",
+      "tags": [
+        "fagos",
+        "bacterias",
+        "resistencia antibiotica",
+        "microbiologia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1464,
+      "titulo": "Descubren una puerta trasera en NixOS disfrazada de servicio de actualización",
+      "resumen": "Un usuario detectó un backdoor en su laptop con NixOS que se hacía pasar por un servicio legítimo de actualización del sistema, lo que encendió alarmas sobre un posible ataque a la cadena de suministro del gestor de paquetes. El hallazgo, publicado en el foro oficial de NixOS, generó cientos de comentarios técnicos analizando cómo se infiltró el malware.",
+      "por_que_leerlo": "Expone un nuevo vector real de ataque a la cadena de suministro de software que cualquier desarrollador debería vigilar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "nixos",
+        "backdoor",
+        "seguridad",
+        "cadena de suministro"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1465,
+      "titulo": "Discord y Xbox reescriben sus apps en Rust y logran arranques hasta 6 veces más rápidos",
+      "resumen": "La app de Xbox para PC pasó de tardar 10,7 segundos en cargar a solo 1,7 segundos tras reescribirse en Rust, apenas días después de que Discord lanzara su propia versión rehecha en el mismo lenguaje. El cambio llega en medio de una crisis de precios de memoria RAM, lo que hace más valiosa cualquier optimización en el consumo de recursos.",
+      "por_que_leerlo": "Muestra con cifras concretas por qué Rust se está imponiendo para optimizar software que millones de personas usan a diario.",
+      "seccion": "tecnologia",
+      "tags": [
+        "rust",
+        "ingenieria de software",
+        "optimizacion",
+        "discord"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1466,
+      "titulo": "La inteligencia artificial ya hace en minutos tareas legales que antes tomaban horas",
+      "resumen": "Abogados españoles reportan que tareas como redactar un burofax, que antes tomaban horas, ahora se resuelven en cinco minutos gracias a la IA, porque el derecho se basa en lenguaje estructurado y reglas concretas, similar a la programación o las matemáticas. El sector legal se perfila como una de las profesiones más transformadas por la automatización con modelos de lenguaje.",
+      "por_que_leerlo": "Ilustra con un caso concreto cómo la IA gana terreno en profesiones basadas en reglas, una lección aplicable a otros negocios de servicios.",
+      "seccion": "tecnologia",
+      "tags": [
+        "inteligencia artificial",
+        "automatizacion",
+        "derecho",
+        "productividad"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1467,
+      "titulo": "Jensen Huang acepta preparar su sucesión en Nvidia, pero aún no elige heredero entre 60 candidatos",
+      "resumen": "Tras más de tres décadas al mando de Nvidia, Jensen Huang admitió que la compañía necesita un plan de sucesión, aunque sigue resistiéndose a nombrar un sucesor y maneja una lista de 60 candidatos internos. El cambio de postura llega en un momento clave para la empresa, que lidera el mercado de chips de IA.",
+      "por_que_leerlo": "Da una ventana a cómo piensa la sucesión de liderazgo una de las empresas más valiosas del mundo en plena carrera por la IA.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "nvidia",
+        "liderazgo",
+        "sucesion",
+        "inteligencia artificial"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1468,
+      "titulo": "3 de cada 10 colombianos ha sido víctima de estafas en compras por internet",
+      "resumen": "Una encuesta de Avast a más de 13.000 adultos en 12 países encontró que cerca del 30% de los colombianos ha caído en alguna estafa al comprar en línea. El estudio detalla cómo reaccionan las víctimas y qué tipo de fraudes son los más comunes durante la temporada de compras.",
+      "por_que_leerlo": "Da cifras concretas sobre un riesgo real al que se expone cualquiera que compre o venda por internet en Colombia.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "estafas",
+        "e-commerce",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/internet-economy/colombianos-estafados-en-internet-4554396"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
+      "id": 1469,
+      "titulo": "Colombia permite más pisos y viviendas prefabricadas sin licencia en zonas de reconstrucción",
+      "resumen": "El decreto del Gobierno De la Espriella, tras el terremoto, autoriza aumentar el número de pisos en edificios afectados y permite instalar viviendas prefabricadas sin necesidad de licencia de construcción. La medida busca acelerar la reconstrucción en las zonas golpeadas.",
+      "por_que_leerlo": "Muestra cómo una desregulación puntual puede destrabar la construcción y abrir oportunidades para empresas de vivienda prefabricada.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "construcción",
+        "desregulación",
+        "vivienda",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-cambia-reglas-para-reconstruir-edificios-y-viviendas/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-24",
+      "added_date": "2026-12-25 17:32",
+      "auto_generated": true
+    },
+    {
       "id": 1447,
       "titulo": "Una conversación de 5 minutos con IA cambió de opinión a 1 de cada 3 personas",
       "resumen": "Un estudio encontró que una charla de solo cinco minutos con un chatbot de IA logró que cerca de un tercio de los participantes abandonara una creencia falsa. Sorprendentemente, el chatbot fue más persuasivo cuando los participantes creían estar hablando con un experto humano.",
