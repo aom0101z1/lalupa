@@ -221,6 +221,176 @@
   ],
   "casos": [
     {
+      "id": 4365,
+      "titulo": "Ataque con dron explosivo deja dos muertos; De la Espriella reacciona",
+      "categoria": "seguridad",
+      "fecha": "2026-12-10",
+      "descripcion": "Mediante un comunicado divulgado por la Embajada de Colombia en Costa Rica, el presidente Abelardo de la Espriella se refirio a un ataque con dron explosivo que dejo dos personas fallecidas, afirmando que el hecho 'no va a doblegar su voluntad'.",
+      "evidencia": "Reportado por Nacion.com",
+      "fuentes": [
+        {
+          "nombre": "Nacion.com",
+          "url": "https://www.nacion.com/el-mundo/presidente-de-colombia-reacciona-a-ataque/D3ULLSHXANH2FE733S3NSTU3BA/story/",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Embajada de Colombia en Costa Rica",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4364,
+      "titulo": "De la Espriella divulga resultados de examen toxicológico",
+      "categoria": "transparencia",
+      "fecha": "2026-12-24",
+      "descripcion": "El presidente Abelardo De la Espriella publicó los resultados de su examen médico y toxicológico anual, en el que declaró 'jamás he consumido una sola droga', como medida de transparencia tras someterse voluntariamente a la prueba junto con la primera dama.",
+      "evidencia": "Reportado por CAMBIO Colombia",
+      "fuentes": [
+        {
+          "nombre": "CAMBIO Colombia",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTc1Q1JHOUw5ZUtnZ1htZmM2S0l1M1JjRUhjMDU1bjV5ZGVBV1JEMEp1MWhoWjNjZjFLSllCdFpNWDljSGlDR29naV9JSFl3N0NuRXd2YXdYN2hxLXFCV2ZyLUhkeGRPZXBjUVFZOGhlUTI5T1c2ZWxvdFc1NVRpYV9fbmxHbm82MTNTZS11SjB0SW5tMnRpQmxEUGRTV0hsOGxSTHVmeF9IMnVBVW40czFuOVZaQnlzNklVYW9YVEk4eWNjYUc4d0kyM2VNaGN2MUZhQkNuLTdqRlFwUHVpUGRDV0gxUXBJNW1B?oc=5",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica",
+      "estado": "Comprobado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4363,
+      "titulo": "Captura de alias Chichón por suministro de explosivos a minería ilegal en Boyacá",
+      "categoria": "seguridad",
+      "fecha": "2026-12-24",
+      "descripcion": "Autoridades capturaron a alias Chichón, señalado de abastecer de explosivos a operaciones de minería ilegal en Boyacá. Fue detenido en una vivienda donde se almacenaban y manipulaban los explosivos destinados a la extracción ilegal.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/delitos/alias-chichon-senalado-de-abastecer-de-explosivos-a-minas-ilegales-de-boyaca-fue-capturado-3611795",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Alias Chichón"
+      ],
+      "entidad": "Fuerza Publica",
+      "estado": "Imputado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4362,
+      "titulo": "UNGRD despliega capacidades para sofocar incendio en Sopó por orden presidencial",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-25",
+      "descripcion": "El presidente Abelardo De la Espriella ordenó a la UNGRD desplegar todas sus capacidades operativas para atender un incendio forestal en el municipio de Sopó, Cundinamarca, en una emergencia distinta al terremoto de agosto.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/regionales/articulo/incendio-en-sopo-abelardo-de-la-espriella-ordeno-a-la-ungrd-desplegar-todas-las-capacidades-para-sofocarlo/202606/",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "UNGRD / Presidencia de la Republica",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4361,
+      "titulo": "Presidente De la Espriella sanciona la Ley de Rescate Fiscal",
+      "categoria": "economia",
+      "fecha": "2026-12-25",
+      "descripcion": "El presidente Abelardo de la Espriella sancionó oficialmente la 'Ley de Rescate Fiscal', tras su aprobación en el Congreso, convirtiéndola en norma vigente. La ley busca estabilizar las finanzas públicas y reducir el déficit fiscal heredado del gobierno anterior, luego de que el Congreso redujera a la mitad su alcance fiscal proyectado para 2028 y de que entidades como el FMI y Fitch Ratings emitieran valoraciones sobre su impacto.",
+      "evidencia": "Reportado por Boyaca Radio",
+      "fuentes": [
+        {
+          "nombre": "Boyaca Radio",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PWTI3SGtiaWlkV3BMZWpqb1V1NHc4MzQxUW1wbWRpcTd2QjViTzAySV9kTThnVTVOdEw3dlAteUJPeHpnZUVzOUJYV0gtR2lpSzcyaktSQU04Ni1P?oc=5",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Presidencia de la Republica / Ministerio de Hacienda",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4360,
+      "titulo": "Luis Fernando Velasco señala otros hechos de corrupción en la Ungrd pero descarta vínculo de Petro",
+      "categoria": "corrupcion",
+      "fecha": "2026-12-25",
+      "descripcion": "El exministro del Interior Luis Fernando Velasco cuestionó a la Fiscalía por no investigar otros presuntos hechos de corrupción en la Ungrd más allá de los ya conocidos (casos de Olmedo Lopez y Sneyder Pinilla), pero aseguró que no tiene ningún elemento para vincular al expresidente Gustavo Petro con esos hechos. Las declaraciones reabren el debate sobre el alcance de las investigaciones en curso sobre los contratos de la entidad durante el gobierno Petro.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQTDI1eHR6TTlfWGRiS1ZxNmI4TEhUVlNpRUdJMTNWUXY4eG9CSEtjNHdOT09nUkE2STVJdUVFN2lGcE1mc184SE1SWXlQNVd6RXp6YzFlRjl5VV9sNkRLZkNwRFFwT0JEVTVVbmZsQ0hpd09YVktJdEpZRTJId1R1bk1QNDE0ZnlfLV9PY2FzeEdlV0FhMV9XWHlXMnRCWWpudHdBNkNtWlRobGE2RjcxVjY2RTE3WnE3cWZoYlZpTm15eUlEQUF4Q1NPY1JCVUdqdWhJMmFOOU12V05ySHJuWUh4enV6ckRGMkZRNnpQSGFtYUFwc1RGRUE5RmhDc2d5V2Jka3EzbGJ0bmdWazRiVlg4YXJ1d1JxZWfSAbQCQVVfeXFMTzJkY2E1ajE0WmljY2hISGZhSnowdkdsSHJrd3RrTU5IbjAwSDFSYndSYXJpN29kSVQ5RnFfQTV1d3NCUjNTSkVubmRnZlFuWGtkUktneXd4eXh2bUR5eDVLb08zTkNsWWszbVEwUnd2YTRPZlZuTWsyUVNmb2xaaTVUaWJURlBiMGZwQ0FzbElkbGhEMlY4WldzUzlsampmOTlMZXRPWUk2RkxINVBUVHEzZ1dlZmZZc2c3UmxXdjR0Qno2aG5qMzlxNWdPVkgyeDdqVVBfZUJHNGczc2VyNEF0aXVicGdET0p5YlFFVkFPRU5xV1dBblNMdnFLR2JKQjNscUxxVVVxYXBxSlNWME9wRU5ndzNFYkxDOU9fQ1pqRVFTWXFRMVQxZzMtQmxrTzRPWGY?oc=5",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Fernando Velasco",
+        "Gustavo Petro"
+      ],
+      "entidad": "Unidad Nacional para la Gestion del Riesgo de Desastres (UNGRD) / Fiscalia General de la Nacion",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39"
+    },
+    {
+      "id": 4359,
+      "titulo": "Firma asesora de demoliciones del Fondo Milagro habría usado experiencia de socio fallecido en 2021 para acreditarse",
+      "categoria": "contratacion",
+      "fecha": "2026-12-24",
+      "descripcion": "Se revela que la empresa Cortés y Mora Ingenieros, contratada por el Fondo Milagro para asesorar demoliciones tras el terremoto del 10 de agosto, habría acreditado experiencia usando la hoja de vida de un socio fallecido en 2021. Pese a cuestionamientos y a que la Procuraduría pidió evaluar la suspensión de nuevos contratos, la firma recibió tres contratos adicionales por un total de $163 millones para asesorar la demolición de una docena de edificios y más de 20 casas en Cali, y de dos torres en Dosquebradas, Risaralda. El gerente del Fondo Milagro, Luis Felipe Henao, respondió a los cuestionamientos y anunció revisión del contrato.",
+      "evidencia": "Reportado por Infobae",
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWlhsNnhYa3RQSklFTlhBRkVuSGJTME8wSWowY1FMa1lRbFdCdHd0WDNOcW05SGpLdEVVaGY0SW5BRWJJTnVacmFyNk5YZ3VCVWxnaXQ1WF96MUpjU0JjXzhqaDNEc1YxbVpORDFRQnJVeS1jQlhkVWE5dEF3SGNKSWpiaEJMNzBZQXRLTVc5X2VvVTd1MWlfSF9zOGNLUGJ0OThDZDk2TUpTN2NwMmpQV1hEUmpVMnp5aDNMVE5EVWU4d05Sby1IYkl0NklIYU93MGxXbklpZXFhbHFOUTh0enFCYjVsQ1ozWHJMRjhTcWNTUjgyeEJ5emtWTS1vU3NHUWdkMjlybGRMSEVQcm94cGhKVlNER2lMUFE3b3VQMzNOTzBacmFidmtaUFJtQUUyS2htR29CQdIB0gJBVV95cUxQNHpqUEFzb0VlNjF3U3MwR1U3QTl1SXpjUkVIeWFwUEpqcjh2TldEc0pyeFdkNndSZk5fV2xhelBNZ19BaVJoeC0yUENuZVVYT2d6aGlUdG9WOVZRd2ZfckhMQ1pNNEcxOFJLMU5kMlNhWjBkU1lBNG1HTG01X1dUZ2NzZVI2ZE0zdDZJOU1zWXB3VVNPY2gxMlluUVNLWnFMS0ZTNTR1UVBWN2laVHlNLXRhei1pSEN4ZWZ1bkNZZnl5T0xlbWNyTGpsV044eDJYdll6WWNHbThWcjdoR05RMlV0UF8wZTNKRURnYXo3Q0dxNmxHLUduOTNWYnVqblI2YTNqblJjVnhkMEZHZmU5OWEtb0xuYXlHejdyOVdnQzE5THBZN1Q3MldLT1hQUGUtdEJ4TEJrUTJaMVczczJodnRVaTFzN3BaNjE5aFAtQVVqQQ?oc=5",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Luis Felipe Henao"
+      ],
+      "entidad": "Fondo Milagro",
+      "estado": "En investigacion",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-25 04:39",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
       "id": 4358,
       "titulo": "Colombia y Ucrania pactan cooperación en drones y desminado humanitario",
       "categoria": "internacional",
@@ -101608,8 +101778,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-24",
-    "total_casos": 4269,
+    "ultima_actualizacion": "2026-12-25",
+    "total_casos": 4276,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
