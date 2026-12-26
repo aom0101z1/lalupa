@@ -67,6 +67,9 @@ SECCIONES = {
     },
 }
 SECCIONES_LECTURAS_FALLBACK = {
+    "ia": {"nombre": "Inteligencia Artificial", "color": "#2456C9"},
+    "oportunidades": {"nombre": "Oportunidades", "color": "#B4232C"},
+    "investigacion": {"nombre": "Investigación", "color": "#4A6B1F"},
     "emprendimiento": {"nombre": "Emprendimiento", "color": "#0F7B6C"},
     "ciencia": {"nombre": "Ciencia", "color": "#7A3E9D"},
     "tecnologia": {"nombre": "Tecnología", "color": "#B8620B"},
@@ -562,11 +565,11 @@ def build_lecturas(data):
         )
     body = (
         '<main class="lp-page">' + crumbs([("La Lupa", "/"), ("Lecturas", None)])
-        + '<header class="lp-lhead"><h1>Lecturas: emprendimiento, ciencia y tecnología</h1>'
+        + '<header class="lp-lhead"><h1>Lecturas: IA, oportunidades, emprendimiento, investigación, ciencia y tecnología</h1>'
         + f'<p class="lp-sub">{len(lecturas)} artículos seleccionados por interés y resumidos en español, cada uno con enlace a su fuente original. También disponibles por <a href="/feed-lecturas.xml">RSS</a>.</p></header>'
         + "".join(blocks) + "</main>"
     )
-    write("lecturas/index.html", page("Lecturas", f"{len(lecturas)} lecturas de emprendimiento, ciencia y tecnología, resumidas en español con enlace a la fuente.", "/lecturas/", body, og_type="website"))
+    write("lecturas/index.html", page("Lecturas", f"{len(lecturas)} lecturas de inteligencia artificial, oportunidades, emprendimiento, investigación, ciencia y tecnología, resumidas en español con enlace a la fuente.", "/lecturas/", body, og_type="website"))
     urls.append(("/lecturas/", iso_date(lecturas[0].get("fecha")) if lecturas else None, "daily", "0.8"))
     return urls, len(lecturas)
 

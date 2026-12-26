@@ -4592,6 +4592,7 @@ h1, h2, h3, h4 { font-family: var(--lp-serif); text-wrap: balance; }
 }
 .lp-snav-link:hover { background: var(--lp-surface-2); border-bottom-color: var(--c, var(--lp-ink)); }
 .lp-snav-link.active { border-bottom-color: var(--lp-ink); }
+.lp-snav-link[hidden] { display: none; }
 .lp-dot { width: 8px; height: 8px; border-radius: 2px; background: var(--c, var(--lp-ink)); display: inline-block; }
 .lp-snav-hot { color: var(--lp-petro); }
 .lp-snav-hot:hover { border-bottom-color: var(--lp-petro); }
@@ -5219,12 +5220,14 @@ h1, h2, h3, h4 { font-family: var(--lp-serif); text-wrap: balance; }
 .lp-hoy-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--lp-rule); padding-bottom: 8px; margin-bottom: 4px; }
 .lp-hoy-head h2 { font-family: var(--lp-serif); font-size: 26px; font-weight: 800; letter-spacing: -.015em; margin: 0; }
 .lp-hoy-sub { font-family: var(--lp-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--lp-muted); }
-.lp-hoy-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 28px; }
+.lp-hoy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 28px; }
 .lp-hoy .lp-lectura { border-top: 0; padding-top: 12px; }
 .lp-hoy .lp-lectura + .lp-lectura { border-left: 1px solid var(--lp-rule); padding-left: 20px; margin-left: -14px; }
+.lp-hoy .lp-lectura:nth-child(3n+1) { border-left: 0; padding-left: 0; margin-left: 0; }
+.lp-hoy .lp-lectura:nth-child(n+4) { border-top: 1px solid var(--lp-rule); }
 .lp-hoy .lp-lectura h3 { font-size: 19px; }
 .lp-hoy .lp-lectura-resumen { font-size: 14px; }
-@media (max-width: 1024px) { .lp-hoy-grid { grid-template-columns: repeat(2, 1fr); } .lp-hoy .lp-lectura:nth-child(3) { border-left: 0; padding-left: 0; margin-left: 0; } }
+@media (max-width: 1024px) { .lp-hoy-grid { grid-template-columns: repeat(2, 1fr); } .lp-hoy .lp-lectura:nth-child(n) { border-left: 1px solid var(--lp-rule); padding-left: 20px; margin-left: -14px; } .lp-hoy .lp-lectura:nth-child(2n+1) { border-left: 0; padding-left: 0; margin-left: 0; } .lp-hoy .lp-lectura:nth-child(n+3) { border-top: 1px solid var(--lp-rule); } }
 @media (max-width: 640px) {
     .lp-hoy-grid { grid-template-columns: 1fr; }
     .lp-hoy .lp-lectura + .lp-lectura { border-left: 0; padding-left: 0; margin-left: 0; border-top: 1px solid var(--lp-rule); }

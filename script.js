@@ -805,13 +805,13 @@ function renderPortadaLecturas() {
     let pool = getLecturasVisibles(null, true).filter(l => (l.fecha || '') >= desde);
     if (pool.length < 3) pool = getLecturasVisibles(null, true).slice(0, 8);
     pool = [...pool].sort((a, b) => (b.interes_score || 0) - (a.interes_score || 0) || (b.fecha || '').localeCompare(a.fecha || ''));
-    // Variedad: máximo 2 por sección entre las 4 destacadas
+    // Variedad: máximo 2 por sección entre las 6 destacadas
     const porSec = {}, top = [];
     for (const l of pool) {
         if ((porSec[l.seccion] || 0) >= 2) continue;
         porSec[l.seccion] = (porSec[l.seccion] || 0) + 1;
         top.push(l);
-        if (top.length === 4) break;
+        if (top.length === 6) break;
     }
     cont.hidden = top.length === 0;
     if (!top.length) return;

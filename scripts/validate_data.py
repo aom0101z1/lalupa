@@ -147,8 +147,8 @@ REQUIRED_IDS = [
     "terremoto-resumen", "terremoto-regiones", "terremoto-filters", "terremoto-grid", "terremoto-count",
     "temas-interes", "admin-content",
     "politica", "politica-tabs", "archivo", "nuevo-gobierno", "violencia",
-    "portada-lecturas", "emprendimiento", "ciencia", "tecnologia",
-    "lecturas-emprendimiento", "lecturas-ciencia", "lecturas-tecnologia",
+    "portada-lecturas", "ia", "oportunidades", "emprendimiento", "investigacion", "ciencia", "tecnologia",
+    "lecturas-ia", "lecturas-oportunidades", "lecturas-emprendimiento", "lecturas-investigacion", "lecturas-ciencia", "lecturas-tecnologia",
     "promesas", "promesas-content", "tab-promesas",
 ]
 
@@ -263,7 +263,7 @@ def validate_feed():
 
 
 # ---------------------------------------------------------------- lecturas.json
-LECTURA_SECCIONES = {"emprendimiento", "ciencia", "tecnologia"}
+LECTURA_SECCIONES = {"ia", "oportunidades", "emprendimiento", "investigacion", "ciencia", "tecnologia"}
 LECTURA_REQUIRED = ("id", "titulo", "resumen", "seccion", "fuente", "fecha", "interes_score")
 
 

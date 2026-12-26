@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La Lupa · Lo que vale la pena leer</title>
-    <meta name="description" content="Periódico digital colombiano. Política con fuentes verificables: investigaciones en curso, gestión pública y cifras de violencia. Pronto también ciencia, tecnología y emprendimiento.">
-    <link rel="stylesheet" href="styles.css?v=20261105">
+    <meta name="description" content="Lo que vale la pena leer cada día: inteligencia artificial, oportunidades de negocio y convocatorias, emprendimiento, investigación, ciencia y tecnología, resumido en español y con su fuente.">
+    <link rel="stylesheet" href="styles.css?v=20261226">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="alternate" type="application/rss+xml" title="La Lupa · Lo que vale la pena leer" href="https://lalupa.com.co/feed-lecturas.xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,7 +47,7 @@
             </a>
             <div class="lp-motto">
                 <em>Lo que vale la pena leer</em>
-                <span>Noticias con fuente verificable. Política hoy; ciencia, tecnología y emprendimiento muy pronto. Aquí no inventamos nada.</span>
+                <span>Inteligencia artificial, oportunidades, emprendimiento, investigación, ciencia y tecnología. Pocas lecturas al día, con su fuente. Aquí no inventamos nada.</span>
             </div>
         </div>
     </header>
@@ -57,12 +57,15 @@
             <div class="container lp-snav-inner">
                 <a href="#portada" class="lp-snav-brand" aria-label="La Lupa">La Lupa</a>
                 <a href="#portada" class="lp-snav-link active">Portada</a>
-                <a href="#politica" class="lp-snav-link" style="--c: var(--lp-pol)"><i class="lp-dot"></i>Política</a>
-                <a href="#terremoto" class="lp-snav-link" style="--c: var(--lp-terr)"><i class="lp-dot"></i>Terremoto</a>
+                <a href="#ia" class="lp-snav-link lp-snav-lectura" data-seccion="ia" style="--c: #2456C9" hidden><i class="lp-dot"></i>IA</a>
+                <a href="#oportunidades" class="lp-snav-link lp-snav-lectura" data-seccion="oportunidades" style="--c: #B4232C" hidden><i class="lp-dot"></i>Oportunidades</a>
                 <a href="#emprendimiento" class="lp-snav-link lp-snav-lectura" data-seccion="emprendimiento" style="--c: #0F7B6C" hidden><i class="lp-dot"></i>Emprendimiento</a>
+                <a href="#investigacion" class="lp-snav-link lp-snav-lectura" data-seccion="investigacion" style="--c: #4A6B1F" hidden><i class="lp-dot"></i>Investigación</a>
                 <a href="#ciencia" class="lp-snav-link lp-snav-lectura" data-seccion="ciencia" style="--c: #7A3E9D" hidden><i class="lp-dot"></i>Ciencia</a>
                 <a href="#tecnologia" class="lp-snav-link lp-snav-lectura" data-seccion="tecnologia" style="--c: #B8620B" hidden><i class="lp-dot"></i>Tecnología</a>
                 <a href="#temas-interes" class="lp-snav-link" style="--c: var(--lp-opi)"><i class="lp-dot"></i>Opinión</a>
+                <a href="#politica" class="lp-snav-link" style="--c: var(--lp-pol)"><i class="lp-dot"></i>Política</a>
+                <a href="#terremoto" class="lp-snav-link" style="--c: var(--lp-terr)"><i class="lp-dot"></i>Terremoto</a>
                 <a href="#" class="lp-snav-link" id="btn-medios">Medios</a>
             </div>
         </nav>
@@ -510,8 +513,26 @@
                 </section>
 
 
-                <!-- LECTURAS (fase 2): Emprendimiento · Ciencia · Tecnología. Datos en lecturas.json;
+                <!-- LECTURAS: IA · Oportunidades · Emprendimiento · Investigación · Ciencia · Tecnología. Datos en lecturas.json;
                      renderLecturas() llena cada grid y oculta la sección si no hay lecturas. -->
+                <section id="ia" class="lp-lecturas-section" data-seccion="ia" style="--c: #2456C9" hidden>
+                    <div class="lp-section-head">
+                        <span class="lp-kicker">Sección · Inteligencia Artificial</span>
+                        <h2>Inteligencia Artificial</h2>
+                        <p>Modelos, herramientas y lanzamientos de los laboratorios, y lo que ya se puede usar hoy en un negocio o en un salón de clase. Sin hype: qué salió, qué hace y para qué sirve.</p>
+                    </div>
+                    <div class="lp-lecturas-grid" id="lecturas-ia"></div>
+                </section>
+
+                <section id="oportunidades" class="lp-lecturas-section" data-seccion="oportunidades" style="--c: #B4232C" hidden>
+                    <div class="lp-section-head">
+                        <span class="lp-kicker">Sección · Oportunidades</span>
+                        <h2>Oportunidades</h2>
+                        <p>Convocatorias, fondos, premios y aceleradoras de Colombia y del mundo, junto con nichos, tendencias y modelos de negocio que se pueden aprovechar. Cada una con su fuente.</p>
+                    </div>
+                    <div class="lp-lecturas-grid" id="lecturas-oportunidades"></div>
+                </section>
+
                 <section id="emprendimiento" class="lp-lecturas-section" data-seccion="emprendimiento" style="--c: #0F7B6C" hidden>
                     <div class="lp-section-head">
                         <span class="lp-kicker">Sección · Emprendimiento</span>
@@ -519,6 +540,15 @@
                         <p>Negocios, startups, mercados y cómo funcionan las industrias. Seleccionamos pocas lecturas al día, con fuente, y decimos por qué vale la pena abrir cada una.</p>
                     </div>
                     <div class="lp-lecturas-grid" id="lecturas-emprendimiento"></div>
+                </section>
+
+                <section id="investigacion" class="lp-lecturas-section" data-seccion="investigacion" style="--c: #4A6B1F" hidden>
+                    <div class="lp-section-head">
+                        <span class="lp-kicker">Sección · Investigación</span>
+                        <h2>Investigación</h2>
+                        <p>Informes, estudios y datos de fondo sobre economía, empresas, educación y trabajo: universidades, organismos internacionales y consultoras. Lo que sirve para decidir con evidencia.</p>
+                    </div>
+                    <div class="lp-lecturas-grid" id="lecturas-investigacion"></div>
                 </section>
 
                 <section id="ciencia" class="lp-lecturas-section" data-seccion="ciencia" style="--c: #7A3E9D" hidden>
@@ -534,7 +564,7 @@
                     <div class="lp-section-head">
                         <span class="lp-kicker">Sección · Tecnología</span>
                         <h2>Tecnología</h2>
-                        <p>Inteligencia artificial, herramientas nuevas e ingeniería que cambia cómo trabajamos. Sin hype: hechos, cifras y lo que se puede usar.</p>
+                        <p>Herramientas nuevas, ingeniería, energía y hardware que cambian cómo trabajamos. Sin hype: hechos, cifras y lo que se puede usar.</p>
                     </div>
                     <div class="lp-lecturas-grid" id="lecturas-tecnologia"></div>
                 </section>
@@ -6933,7 +6963,7 @@
     <!-- Firebase Configuration -->
     <script src="firebase-config.js"></script>
 
-    <script src="script.js?v=20261105"></script>
+    <script src="script.js?v=20261226"></script>
     <script>
         // Hero stats animation
         function animateValue(element, start, end, duration) {

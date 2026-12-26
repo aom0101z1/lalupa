@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-La Lupa - Actualizador de LECTURAS (Emprendimiento, Ciencia, Tecnologia).
+La Lupa - Actualizador de LECTURAS (IA, Oportunidades, Emprendimiento, Investigacion, Ciencia, Tecnologia).
 
 Segundo bot, separado de news_updater.py (que maneja los CASOS de data.json).
 Lee feeds en ingles y espanol, Claude escoge solo lo que vale la pena leer y lo
@@ -11,6 +11,7 @@ Reglas (ver harness/domains/lecturas-nuevas-secciones.md):
 - Structured outputs (output_config + OUTPUT_SCHEMA): JSON garantizado.
 - Sin creditos o modelo retirado -> SystemExit(1) (workflow en rojo).
 - Umbral de interes alto: pocas lecturas por corrida, pero buenas.
+- Cada articulo se analiza UNA sola vez: scripts/lecturas_vistos.json guarda los ya evaluados.
 """
 import hashlib
 import json
@@ -43,6 +44,8 @@ def salvage_lecturas(text: str) -> list:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LECTURAS_FILE = os.path.join(ROOT, "lecturas.json")
 FEED_FILE = os.path.join(ROOT, "feed-lecturas.xml")
+VISTOS_FILE = os.path.join(ROOT, "scripts", "lecturas_vistos.json")
+VISTOS_DAYS = 7
 SITE_URL = "https://lalupa.com.co"
 
 # Perfil del lector (fase 4): el secreto LECTOR_PERFIL del repo lo sobrescribe sin tocar el
@@ -55,19 +58,47 @@ DEFAULT_PERFIL = (
 LECTOR_PERFIL = (os.environ.get("LECTOR_PERFIL") or "").strip() or DEFAULT_PERFIL
 
 MODEL = "claude-sonnet-5"
-SECCIONES = ["emprendimiento", "ciencia", "tecnologia"]
+SECCIONES = ["ia", "oportunidades", "emprendimiento", "investigacion", "ciencia", "tecnologia"]
 MIN_INTERES = 7            # solo entra lo que Claude puntue >= 7/10
-MAX_POR_CORRIDA = 12       # pocas lecturas, buenas
-MAX_POR_SECCION = 5
+MAX_POR_CORRIDA = 18       # pocas lecturas, buenas (6 secciones)
+MAX_POR_SECCION = 4
 BATCH_SIZE = 40
-MAX_ARTICLES_PER_RUN = 200
+MAX_ARTICLES_PER_RUN = 240
 HOURS_WINDOW = 48
 DEDUP_DAYS = 14
 PER_FEED = 25
 
-# Feeds verificados el 2026-10-18 (harness/domains/lecturas-nuevas-secciones.md).
+# Feeds verificados el 2026-10-18 y el 2026-12-26 (harness/domains/lecturas-nuevas-secciones.md).
 # "hint" orienta a Claude sobre la seccion probable; la decision final es suya.
 FEEDS = [
+    # --- Inteligencia artificial ---
+    {"name": "OpenAI", "url": "https://openai.com/news/rss.xml", "lang": "en", "hint": "ia"},
+    {"name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "lang": "en", "hint": "ia"},
+    {"name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "lang": "en", "hint": "ia"},
+    {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "lang": "en", "hint": "ia"},
+    {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "lang": "en", "hint": "ia"},
+    {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "lang": "en", "hint": "ia"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "lang": "en", "hint": "ia"},
+    {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "lang": "en", "hint": "ia"},
+    {"name": "Hacker News", "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Claude+OR+GPT&points=200", "lang": "en", "hint": "ia"},
+    # --- Oportunidades de negocio ---
+    {"name": "Product Hunt", "url": "https://www.producthunt.com/feed", "lang": "en", "hint": "oportunidades"},
+    {"name": "Trends.vc", "url": "https://trends.vc/feed/", "lang": "en", "hint": "oportunidades"},
+    {"name": "Y Combinator", "url": "https://www.ycombinator.com/blog/rss/", "lang": "en", "hint": "oportunidades"},
+    {"name": "Impacto TIC", "url": "https://impactotic.co/feed/", "lang": "es", "hint": "oportunidades"},
+    # --- Emprendimiento y negocios ---
+    {"name": "La Republica", "url": "https://www.larepublica.co/rss", "lang": "es", "hint": "emprendimiento"},
+    {"name": "Valora Analitik", "url": "https://www.valoraanalitik.com/feed/", "lang": "es", "hint": "emprendimiento"},
+    {"name": "Bloomberg Linea", "url": "https://www.bloomberglinea.com/arc/outboundfeeds/rss/?outputType=xml", "lang": "es", "hint": "emprendimiento"},
+    {"name": "Contxto", "url": "https://contxto.com/es/feed/", "lang": "es", "hint": "emprendimiento"},
+    {"name": "Portafolio", "url": "https://www.portafolio.co/rss/negocios.xml", "lang": "es", "hint": "emprendimiento"},
+    {"name": "LatamList", "url": "https://latamlist.com/feed/", "lang": "en", "hint": "emprendimiento"},
+    # --- Investigacion (informes, estudios y datos de fondo) ---
+    {"name": "MIT News", "url": "https://news.mit.edu/rss/research", "lang": "en", "hint": "investigacion"},
+    {"name": "Our World in Data", "url": "https://ourworldindata.org/atom.xml", "lang": "en", "hint": "investigacion"},
+    {"name": "The Conversation", "url": "https://theconversation.com/es/articles.atom", "lang": "es", "hint": "investigacion"},
+    {"name": "McKinsey", "url": "https://www.mckinsey.com/insights/rss", "lang": "en", "hint": "investigacion"},
+    {"name": "Knowledge at Wharton", "url": "https://knowledge.wharton.upenn.edu/feed/", "lang": "en", "hint": "investigacion"},
     # --- Ciencia ---
     {"name": "Phys.org", "url": "https://phys.org/rss-feed/", "lang": "en", "hint": "ciencia"},
     {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/top/science.xml", "lang": "en", "hint": "ciencia"},
@@ -79,26 +110,30 @@ FEEDS = [
     {"name": "Hacker News", "url": "https://hnrss.org/frontpage?points=150", "lang": "en", "hint": "tecnologia"},
     {"name": "Xataka", "url": "https://www.xataka.com/feedburner.xml", "lang": "es", "hint": "tecnologia"},
     {"name": "Hipertextual", "url": "https://hipertextual.com/feed", "lang": "es", "hint": "tecnologia"},
-    # --- Emprendimiento y negocios ---
-    {"name": "La Republica", "url": "https://www.larepublica.co/rss", "lang": "es", "hint": "emprendimiento"},
-    {"name": "Valora Analitik", "url": "https://www.valoraanalitik.com/feed/", "lang": "es", "hint": "emprendimiento"},
-    {"name": "Bloomberg Linea", "url": "https://www.bloomberglinea.com/arc/outboundfeeds/rss/?outputType=xml", "lang": "es", "hint": "emprendimiento"},
-    {"name": "Contxto", "url": "https://contxto.com/es/feed/", "lang": "es", "hint": "emprendimiento"},
 ]
 
-# Busquedas en Google News para lo que los feeds no cubren (startups y ciencia en Colombia)
+# Busquedas en Google News para lo que los feeds no cubren: (consulta, seccion probable)
 GOOGLE_NEWS_QUERIES = [
-    "startup colombiana ronda inversión OR levantó millones",
-    "emprendimiento Colombia empresa innovación caso de éxito",
-    "universidad colombiana investigación descubrimiento OR patente",
-    "startup latinoamérica ronda serie A OR serie B",
+    ("convocatoria emprendedores Colombia capital semilla OR financiación OR recursos", "oportunidades"),
+    ("iNNpulsa OR \"Fondo Emprender\" OR MinCiencias convocatoria abierta", "oportunidades"),
+    ("convocatoria internacional startups América Latina grant OR aceleradora OR premio", "oportunidades"),
+    ("oportunidad de negocio Colombia tendencia mercado demanda creciente", "oportunidades"),
+    ("startup colombiana ronda inversión OR levantó millones", "emprendimiento"),
+    ("emprendimiento Colombia empresa innovación caso de éxito", "emprendimiento"),
+    ("startup latinoamérica ronda serie A OR serie B", "emprendimiento"),
+    ("universidad colombiana investigación descubrimiento OR patente", "investigacion"),
+    ("estudio OR informe Colombia BID OR OCDE OR \"Banco Mundial\" OR CEPAL productividad OR educación OR empresas", "investigacion"),
+    ("inteligencia artificial Colombia empresas OR lanzamiento OR herramienta", "ia"),
 ]
 
 # Descripcion de las secciones (misma copia en lecturas.json -> secciones)
 SECCIONES_DESC = {
+    "ia": "Inteligencia artificial: modelos y herramientas nuevas, lanzamientos de los laboratorios, investigaciones de IA, usos practicos en negocios y educacion, lo que ya se puede usar hoy",
+    "oportunidades": "Oportunidades concretas para hacer negocio: convocatorias, fondos, capital semilla, premios y aceleradoras (nacionales e internacionales), nichos y tendencias de demanda, modelos de negocio nuevos que se pueden replicar",
     "emprendimiento": "Negocios, startups, rondas de inversion, mercados, historias de empresas, como funciona una industria, dinero y finanzas practicas",
+    "investigacion": "Informes, estudios y datos de fondo sobre economia, empresas, educacion, trabajo y sociedad: universidades, organismos (BID, OCDE, Banco Mundial), consultoras; lo que sirve para decidir con evidencia",
     "ciencia": "Descubrimientos, estudios con datos, salud y medicina, espacio, biologia, fisica, clima medido con evidencia",
-    "tecnologia": "Inteligencia artificial, software y herramientas nuevas, ingenieria, energia, hardware, seguridad informatica, lo que cambia como trabajamos",
+    "tecnologia": "Software y herramientas nuevas que NO son de IA, ingenieria, energia, hardware, seguridad informatica, lo que cambia como trabajamos",
 }
 
 
@@ -142,6 +177,36 @@ def save_lecturas(data: dict):
         f.write("\n")
 
 
+def load_vistos() -> dict:
+    """Articulos ya evaluados por Claude ({hash_url: fecha}); evita pagar dos veces por el mismo."""
+    try:
+        with open(VISTOS_FILE, encoding="utf-8") as f:
+            vistos = json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return {}
+    limite = (datetime.now() - timedelta(days=VISTOS_DAYS)).strftime("%Y-%m-%d")
+    return {h: d for h, d in vistos.items() if d >= limite}
+
+
+def save_vistos(vistos: dict):
+    with open(VISTOS_FILE, "w", encoding="utf-8") as f:
+        json.dump(vistos, f, sort_keys=True, indent=0)
+        f.write("\n")
+
+
+def intercalar(articles: list) -> list:
+    """Reparte por turnos entre fuentes, para que el tope por corrida no deje fuera a las ultimas de la lista."""
+    grupos = {}
+    for a in articles:
+        grupos.setdefault(a["source"] + "|" + a["hint"], []).append(a)
+    out, colas = [], list(grupos.values())
+    while colas:
+        colas = [c for c in colas if c]
+        for c in colas:
+            out.append(c.pop(0))
+    return out
+
+
 # ---------------------------------------------------------------- fetch
 def fetch_feeds() -> list:
     articles = []
@@ -179,7 +244,7 @@ def fetch_google_news() -> list:
     from urllib.parse import quote
     articles = []
     cutoff = datetime.now() - timedelta(hours=HOURS_WINDOW)
-    for query in GOOGLE_NEWS_QUERIES:
+    for query, hint in GOOGLE_NEWS_QUERIES:
         try:
             url = f"https://news.google.com/rss/search?q={quote(query)}&hl=es-419&gl=CO&ceid=CO:es-419"
             print(f"  Google News: {query}...")
@@ -200,7 +265,7 @@ def fetch_google_news() -> list:
                     "summary": clean(entry.get("summary", "")),
                     "source": source_name,
                     "lang": "es",
-                    "hint": "emprendimiento",
+                    "hint": hint,
                     "date": pub.strftime("%Y-%m-%d"),
                 })
         except Exception as e:
@@ -238,6 +303,9 @@ OUTPUT_SCHEMA = {
 }
 
 
+SECCIONES_TEXT = "\n".join(f"- {s}: {SECCIONES_DESC[s]}" for s in SECCIONES)
+
+
 def build_prompt(articles_text: str, recientes_text: str) -> str:
     return f"""Eres el editor de "La Lupa", un periodico digital colombiano cuyo lema es "Lo que vale la pena leer".
 Tu trabajo: de una lista de articulos, escoger SOLO los que de verdad valen la pena y resumirlos en espanol.
@@ -246,18 +314,17 @@ EL LECTOR: {LECTOR_PERFIL}
 En general NO le interesan: deportes, farandula, politica partidista (eso va en otra seccion), horoscopos, notas de bolsa del dia, promociones ni cambios de precio menores. Suma 1 o 2 puntos de interes cuando el articulo toca directamente los temas que le gustan al lector.
 
 SECCIONES:
-- emprendimiento: {SECCIONES_DESC['emprendimiento']}
-- ciencia: {SECCIONES_DESC['ciencia']}
-- tecnologia: {SECCIONES_DESC['tecnologia']}
+{SECCIONES_TEXT}
+Si un articulo cabe en dos secciones, prefiere la mas especifica: todo lo de inteligencia artificial va en "ia"; una convocatoria, fondo o premio al que se pueda aplicar va en "oportunidades" (di en el resumen quien convoca, para quien es y la fecha de cierre si aparece).
 
 COMO PUNTUAR "interes_score" (1-10):
 - Novedad: es algo que no se sabia o acaba de pasar.
 - Sorpresa: cambia lo que uno creia o explica algo que no se entendia.
 - Utilidad: el lector puede usarlo (una herramienta, un dato para decidir, una leccion de negocio).
 - Evidencia: hay cifras, un estudio, una fuente concreta, no solo opinion.
-- Suma puntos si es de Colombia o America Latina, o si le sirve a alguien que emprende.
+- Suma puntos si es de Colombia o America Latina, si le sirve a alguien que emprende, o si es una oportunidad a la que se puede aplicar o actuar ya.
 - Resta puntos: opiniones y columnas, listas ("las 10 mejores"), rumores, anuncios corporativos sin sustancia, notas de producto menores, politica, duplicados de un tema ya cubierto.
-Solo devuelve articulos con interes_score >= {MIN_INTERES}. De un lote de 40 suelen salir entre 2 y 6; si de verdad ninguno vale la pena, devuelve una lista vacia. Las fuentes en ingles (Phys.org, ScienceDaily, Ars Technica, Hacker News, TechCrunch, NASA, Quanta) valen igual que las de espanol: traduce y resume. Si varios tratan el mismo tema, deja solo el mejor.
+Solo devuelve articulos con interes_score >= {MIN_INTERES}. De un lote de 40 suelen salir entre 2 y 6; si de verdad ninguno vale la pena, devuelve una lista vacia. Las fuentes en ingles valen igual que las de espanol: traduce y resume. Si varios tratan el mismo tema, deja solo el mejor.
 
 LECTURAS YA PUBLICADAS (ultimos {DEDUP_DAYS} dias) - NO REPETIR EL TEMA:
 {recientes_text}
@@ -277,7 +344,8 @@ ARTICULOS A EVALUAR:
 Responde SOLO con el JSON."""
 
 
-def analyze_batch(client: anthropic.Anthropic, batch: list, recientes_text: str) -> list:
+def analyze_batch(client: anthropic.Anthropic, batch: list, recientes_text: str):
+    """Devuelve la lista de lecturas propuestas, o None si la llamada fallo (el lote no se marca como visto)."""
     articles_text = "\n\n".join([
         f"ARTICULO {i+1}:\nTitulo: {a['title']}\nResumen: {a['summary']}\nFuente: {a['source']} (idioma {a['lang']}, seccion probable {a['hint']})\nFecha: {a['date']}\nURL: {a['url']}"
         for i, a in enumerate(batch)
@@ -293,7 +361,7 @@ def analyze_batch(client: anthropic.Anthropic, batch: list, recientes_text: str)
         m = re.search(r"\{[\s\S]*\}", text)
         if not m:
             print(f"  [WARN] Claude no devolvio JSON: {text[:200]!r}")
-            return []
+            return None
         try:
             result = json.loads(m.group())
         except json.JSONDecodeError as e:
@@ -315,7 +383,7 @@ def analyze_batch(client: anthropic.Anthropic, batch: list, recientes_text: str)
         if "not_found_error" in err and "model" in err:
             print("\nERROR FATAL: El modelo de Claude ya no existe en la API. Actualizar MODEL en scripts/lecturas_updater.py")
             raise SystemExit(1)
-        return []
+        return None
 
 
 # ---------------------------------------------------------------- feed RSS (fase 4)
@@ -351,7 +419,7 @@ def write_rss(data: dict, max_items: int = 60):
         "    <title>La Lupa - Lo que vale la pena leer</title>\n"
         f"    <link>{SITE_URL}/</link>\n"
         f'    <atom:link href="{SITE_URL}/feed-lecturas.xml" rel="self" type="application/rss+xml"/>\n'
-        "    <description>Pocas lecturas al dia sobre emprendimiento, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>\n"
+        "    <description>Pocas lecturas al dia sobre inteligencia artificial, oportunidades de negocio, emprendimiento, investigacion, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>\n"
         "    <language>es-co</language>\n"
         f"    <lastBuildDate>{format_datetime(datetime.now())}</lastBuildDate>\n"
         + "\n".join(items) + "\n"
@@ -395,7 +463,7 @@ def send_telegram(entries: list, secciones: dict):
 # ---------------------------------------------------------------- main
 def main():
     print("=" * 60)
-    print("LA LUPA - Actualizador de Lecturas (emprendimiento, ciencia, tecnologia)")
+    print("LA LUPA - Actualizador de Lecturas (6 secciones)")
     print("=" * 60)
     print(f"Inicio: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
 
@@ -421,7 +489,8 @@ def main():
         print(f"   -> {before - len(articles)} de medios bloqueados descartados")
 
     # Dedup por URL (contra lo publicado y dentro de la corrida)
-    seen, nuevos = set(existing_hashes), []
+    vistos = load_vistos()
+    seen, nuevos = set(existing_hashes) | set(vistos), []
     for a in articles:
         h = url_hash(a["url"])
         if h in seen:
@@ -433,15 +502,22 @@ def main():
         print("No hay articulos nuevos")
         return
 
-    nuevos = nuevos[:MAX_ARTICLES_PER_RUN]
+    nuevos = intercalar(nuevos)[:MAX_ARTICLES_PER_RUN]
     batches = [nuevos[i:i + BATCH_SIZE] for i in range(0, len(nuevos), BATCH_SIZE)]
     print(f"\nAnalizando con Claude: {len(nuevos)} articulos en {len(batches)} lotes de {BATCH_SIZE}...")
     candidatas = []
     for i, batch in enumerate(batches, 1):
         print(f"  Lote {i}/{len(batches)} ({len(batch)} articulos)")
         res = analyze_batch(client, batch, recientes_text)
+        if res is None:
+            print("     -> lote fallido; se reintenta en la proxima corrida")
+            continue
         print(f"     -> {len(res)} lecturas propuestas")
         candidatas.extend(res)
+        hoy = datetime.now().strftime("%Y-%m-%d")
+        for a in batch:
+            vistos[url_hash(a["url"])] = hoy
+    save_vistos(vistos)
 
     # Filtro de calidad, dedup por titulo y topes por seccion/corrida
     candidatas = [c for c in candidatas if c.get("interes_score", 0) >= MIN_INTERES and c.get("seccion") in SECCIONES]
