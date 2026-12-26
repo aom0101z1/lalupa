@@ -221,6 +221,126 @@
   ],
   "casos": [
     {
+      "id": 4386,
+      "titulo": "Cancillería repatría a 79 colombianos víctimas de estafa en Brasil",
+      "categoria": "internacional",
+      "fecha": "2026-12-24",
+      "descripcion": "Los consulados de Colombia en São Paulo, Asunción y Panamá coordinaron con autoridades de Brasil y Paraguay la repatriación de 79 colombianos que fueron víctimas de estafa en Brasil, garantizando tiquetes aéreos, alojamiento, alimentación y transporte terrestre para su regreso al país.",
+      "evidencia": "Reportado por El Nuevo Siglo",
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/nacion/cancilleria-repatria-79-colombianos-estafados-en-brasil",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-26 12:26",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4385,
+      "titulo": "Comision de Acusacion evalua prueba toxicologica a Gustavo Petro",
+      "categoria": "abuso-poder",
+      "fecha": "2026-12-24",
+      "descripcion": "La Comision de Acusacion de la Camara de Representantes estudia la posibilidad de someter al expresidente Gustavo Petro a una prueba toxicologica, en el marco de una investigacion derivada del testimonio de Angie Rodriguez relacionado con el caso Marelbys Meza y la muerte del coronel Davila.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/investigacion/comision-de-acusacion-de-la-camara-evalua-someter-a-prueba-toxicologica-al-expresidente-gustavo-petro-en-medio-de-investigacion-3611811",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Angie Rodriguez"
+      ],
+      "entidad": "Comision de Acusacion de la Camara de Representantes",
+      "estado": "En investigacion",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-26 12:26"
+    },
+    {
+      "id": 4384,
+      "titulo": "Gobierno ofrece recompensa por alias Silvana, cabecilla del ELN",
+      "categoria": "seguridad",
+      "fecha": "2026-12-26",
+      "descripcion": "El presidente Abelardo de la Espriella ofreció una millonaria recompensa por información que permita la captura de alias Silvana, señalada como cabecilla del ELN. La medida se suma a los esfuerzos del gobierno por desarticular estructuras de mando de ese grupo armado.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-ofrece-millonaria-recompensa-por-alias-silvana-cabecilla-del-eln/202622/",
+          "fecha": "2026-12-26"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella",
+        "alias Silvana"
+      ],
+      "entidad": "Presidencia de la Republica / Ejercito Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-26 12:26",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4383,
+      "titulo": "Corte Constitucional tumba decretos de emergencia del terremoto en salud, contratación y datos del DANE",
+      "categoria": "control",
+      "fecha": "2026-12-26",
+      "descripcion": "La Corte Constitucional declaró inexequibles varios decretos de emergencia expedidos tras el terremoto del 10 de agosto de 2026 en materias de salud, contratación pública y manejo de datos del DANE, y condicionó la aplicación de otros decretos relacionados con la reconstrucción. La decisión judicial pone en entredicho el marco normativo usado por el Gobierno Nacional para gestionar la emergencia y la asignación de recursos.",
+      "evidencia": "Reportado por CAMBIO Colombia",
+      "fuentes": [
+        {
+          "nombre": "CAMBIO Colombia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYzNRWHg3ZlQ5RGJhT2EtVk9mdkJtcFNPakZXREd4OEdGMFdNWGpLZ2xkTEc3aUNsLWRkTzBhcEUxWnVXbGc1aDRtVXpRempCZVM0cGVyRHp1elJIX05CTzB4RGVXUXd5S1VGdFRpOWVycnU0R3BxUUIzSFFVTm5VWGlxZUoyRUk1TkxwVEFNbGVDOXVSRURUWTV0Rk4zQlljekc3NHZ5dm1UTUtBSG81RU5JQ3dZLVRHRk5QbHpKZkxCOGRsYjBuLUlXMm0?oc=5",
+          "fecha": "2026-12-26"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Corte Constitucional / Gobierno Nacional",
+      "estado": "Comprobado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-26 12:26",
+      "seccion": "terremoto",
+      "region": "nacional",
+      "signo": "negativo"
+    },
+    {
+      "id": 4382,
+      "titulo": "Gobierno De la Espriella denuncia 'nómina paralela' de 900.000 contratos OPS heredada de Petro",
+      "categoria": "empalme",
+      "fecha": "2026-12-26",
+      "descripcion": "En medio de la crisis fiscal heredada del gobierno de Gustavo Petro, el gobierno de Abelardo de la Espriella asegura haber encontrado una 'nómina paralela' de cerca de 900.000 contratos por prestación de servicios (OPS). El hallazgo se menciona como parte del diagnóstico que sustentó la Ley de Rescate Fiscal, que incluye nuevos impuestos y facultades extraordinarias por seis meses para el Presidente.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/lista-funcionarios-con-mejor-salario-que-de-la-espriella-MF45265458",
+          "fecha": "2026-12-26"
+        }
+      ],
+      "personas_involucradas": [
+        "Gustavo Petro",
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Gobierno Nacional",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-26 12:26",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4381,
       "titulo": "Disminuyen 22% los homicidios en Nochebuena",
       "categoria": "seguridad",
@@ -102154,7 +102274,7 @@
   ],
   "estadisticas": {
     "ultima_actualizacion": "2026-12-26",
-    "total_casos": 4292,
+    "total_casos": 4297,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
