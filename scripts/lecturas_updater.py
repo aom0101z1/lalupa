@@ -67,6 +67,7 @@ MAX_ARTICLES_PER_RUN = 240
 HOURS_WINDOW = 48
 DEDUP_DAYS = 14
 PER_FEED = 25
+GOOGLE_NEWS_DAYS = 7      # las busquedas (convocatorias, informes) salen por relevancia, no por hora
 
 # Feeds verificados el 2026-10-18 y el 2026-12-26 (harness/domains/lecturas-nuevas-secciones.md).
 # "hint" orienta a Claude sobre la seccion probable; la decision final es suya.
@@ -243,13 +244,14 @@ def fetch_feeds() -> list:
 def fetch_google_news() -> list:
     from urllib.parse import quote
     articles = []
-    cutoff = datetime.now() - timedelta(hours=HOURS_WINDOW)
+    cutoff = datetime.now() - timedelta(days=GOOGLE_NEWS_DAYS)
     for query, hint in GOOGLE_NEWS_QUERIES:
         try:
-            url = f"https://news.google.com/rss/search?q={quote(query)}&hl=es-419&gl=CO&ceid=CO:es-419"
+            url = f"https://news.google.com/rss/search?q={quote(query + f' when:{GOOGLE_NEWS_DAYS}d')}&hl=es-419&gl=CO&ceid=CO:es-419"
             print(f"  Google News: {query}...")
             feed = feedparser.parse(url)
-            for entry in feed.entries[:15]:
+            n = 0
+            for entry in feed.entries[:20]:
                 source_name = "Google News"
                 if hasattr(entry, "source") and hasattr(entry.source, "title"):
                     source_name = entry.source.title
@@ -268,6 +270,8 @@ def fetch_google_news() -> list:
                     "hint": hint,
                     "date": pub.strftime("%Y-%m-%d"),
                 })
+                n += 1
+            print(f"     {n} articulos")
         except Exception as e:
             print(f"  Error fetching Google News for '{query}': {e}")
     return articles
