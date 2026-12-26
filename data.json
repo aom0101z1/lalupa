@@ -221,6 +221,122 @@
   ],
   "casos": [
     {
+      "id": 4381,
+      "titulo": "Disminuyen 22% los homicidios en Nochebuena",
+      "categoria": "seguridad",
+      "fecha": "2026-12-25",
+      "descripcion": "La Policía Nacional reportó una reducción del 22% en los homicidios durante la Nochebuena de 2026 frente al mismo periodo de 2025, con 13 casos menos registrados a nivel nacional, como parte del balance de seguridad de la temporada navideña.",
+      "evidencia": "Reportado por El Colombiano",
+      "fuentes": [
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/reduccion-homicidios-navidad-colombia-2026-GF45263014",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-26 04:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4380,
+      "titulo": "ICBF reporta 234 menores afectados por pólvora en diciembre",
+      "categoria": "gestion-emergencia",
+      "fecha": "2026-12-25",
+      "descripcion": "El ICBF reportó que 234 menores de edad resultaron afectados por pólvora durante diciembre de 2026 y activó 49 procesos de restablecimiento de derechos para atender los casos, como parte de las medidas de prevención y atención ante la temporada navideña.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/icbf-reporta-234-menores-afectados-por-polvora-en-diciembre-y-activa-49-procesos-de-restablecimiento-de-derechos/202632/",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "personas_involucradas": [],
+      "entidad": "Instituto Colombiano de Bienestar Familiar (ICBF)",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-26 04:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4379,
+      "titulo": "Policía reporta balance de seguridad en Navidad con 23 toneladas de pólvora incautadas",
+      "categoria": "seguridad",
+      "fecha": "2026-12-25",
+      "descripcion": "La Policía Nacional entregó el balance de orden público durante la Navidad, reportando una reducción en la tasa de homicidios y la incautación de 23 toneladas de pólvora en todo el país. El general Ricardo Alarcón reiteró el llamado a no manipular pólvora cerca de menores de edad.",
+      "evidencia": "Reportado por El Tiempo",
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/justicia/servicios/policia-entrego-el-balance-de-orden-publico-en-la-navidad-se-redujo-el-homicidio-y-van-incautadas-23-toneladas-de-polvora-3611898",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "personas_involucradas": [
+        "Ricardo Alarcon"
+      ],
+      "entidad": "Policia Nacional",
+      "estado": "Reportado",
+      "gravedad": "media",
+      "auto_generated": true,
+      "added_date": "2026-12-26 04:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4378,
+      "titulo": "Gobierno formaliza a Amaury Rafael García Burgos como embajador en Uruguay",
+      "categoria": "gabinete",
+      "fecha": "2026-12-26",
+      "descripcion": "El Gobierno nacional formalizó el nombramiento de Amaury Rafael García Burgos como embajador de Colombia en Uruguay, dentro del proceso de conformación del cuerpo diplomático del nuevo gobierno.",
+      "evidencia": "Reportado por Semana",
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/politica/articulo/amaury-rafael-garcia-burgos-fue-formalizado-por-el-gobierno-nacional-como-embajador-en-uruguay/202622/",
+          "fecha": "2026-12-26"
+        }
+      ],
+      "personas_involucradas": [
+        "Amaury Rafael Garcia Burgos"
+      ],
+      "entidad": "Gobierno Nacional / Cancilleria de Colombia",
+      "estado": "Reportado",
+      "gravedad": "baja",
+      "auto_generated": true,
+      "added_date": "2026-12-26 04:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
+      "id": 4377,
+      "titulo": "Operativo con apoyo de DEA y Comando Sur destruye megalaboratorio de cocaína del Clan del Golfo en Chocó",
+      "categoria": "seguridad",
+      "fecha": "2026-12-26",
+      "descripcion": "Una operación militar en zona rural de Unguía, Chocó, con apoyo tecnológico de la DEA y el Comando Sur de Estados Unidos, permitió localizar y destruir un megalaboratorio de cocaína del Clan del Golfo. Las autoridades hallaron más de 355 kilogramos de cocaína procesada y una infraestructura con capacidad de producir cerca de 1,5 toneladas del alcaloide. El presidente De la Espriella confirmó la cooperación internacional en la operación.",
+      "evidencia": "Reportado por Eje21",
+      "fuentes": [
+        {
+          "nombre": "Eje21",
+          "url": "https://www.eje21.com.co/2026/12/cooperacion-de-estados-unidos-permitio-localizar-un-megalaboratorio-de-cocaina-del-clan-del-golfo-en-choco/",
+          "fecha": "2026-12-26"
+        }
+      ],
+      "personas_involucradas": [
+        "Abelardo de la Espriella"
+      ],
+      "entidad": "Ministerio de Defensa / Fuerza Publica / DEA / Comando Sur",
+      "estado": "Reportado",
+      "gravedad": "alta",
+      "auto_generated": true,
+      "added_date": "2026-12-26 04:35",
+      "seccion": "nuevo-gobierno"
+    },
+    {
       "id": 4376,
       "titulo": "CNE obtiene presupuesto propio para elecciones de 2027",
       "categoria": "transparencia",
@@ -102037,8 +102153,8 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-25",
-    "total_casos": 4287,
+    "ultima_actualizacion": "2026-12-26",
+    "total_casos": 4292,
     "por_categoria": {
       "mentiras": 25,
       "corrupcion": 31,
