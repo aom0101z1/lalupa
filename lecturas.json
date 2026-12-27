@@ -44,9 +44,239 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-26"
+    "ultima_actualizacion": "2026-12-27"
   },
   "lecturas": [
+    {
+      "id": 1509,
+      "titulo": "IA genera una presunta prueba de la hipótesis de Riemann generalizada que nadie entiende del todo",
+      "resumen": "El matemático Levent Alpöge usó inteligencia artificial para producir una prueba de la hipótesis generalizada de Riemann, publicada en más de 17 millones de líneas de código, tras más de 165 años sin solución. Los expertos creen que es muy probable que sea correcta, pero ningún humano la comprende por completo todavía.",
+      "por_que_leerlo": "Muestra cómo la IA ya produce resultados matemáticos que superan la capacidad de verificación humana inmediata.",
+      "seccion": "ia",
+      "tags": [
+        "inteligencia artificial",
+        "matematicas",
+        "hipotesis de riemann",
+        "investigacion"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 9,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1510,
+      "titulo": "Hackers norcoreanos combinarían IA e ingeniería social para robar criptomonedas",
+      "resumen": "Antes del hackeo de US$6.300 millones que obligó a Binance a pausar retiros varios días, piratas informáticos norcoreanos ya habían comprometido los computadores de al menos cinco empleados del exchange, apoyados en IA y tácticas de ingeniería social.",
+      "por_que_leerlo": "Explica cómo el cibercrimen más sofisticado ya combina IA e ingeniería social para vulnerar grandes exchanges de criptomonedas.",
+      "seccion": "ia",
+      "tags": [
+        "ciberseguridad",
+        "criptomonedas",
+        "corea del norte",
+        "inteligencia artificial"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1511,
+      "titulo": "Un test de heces basado en bacterias intestinales detecta el 90% de los casos de cáncer colorrectal",
+      "resumen": "Investigadores descubrieron que diferencias sutiles en la microbiota intestinal permiten identificar cáncer colorrectal con alta precisión; su herramienta de aprendizaje automático detectó el 90% de los casos usando solo muestras de heces.",
+      "por_que_leerlo": "Presenta una alternativa de diagnóstico más barata, simple y temprana frente a la colonoscopia tradicional.",
+      "seccion": "ciencia",
+      "tags": [
+        "cancer colorrectal",
+        "microbiota",
+        "diagnostico",
+        "salud"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1512,
+      "titulo": "Los modelos abiertos de IA ya caben en un portátil apenas 11 meses después de ser frontera",
+      "resumen": "Según datos de Epoch AI, la brecha de capacidad entre los modelos de frontera y los modelos abiertos que corren en hardware de laptop se cerró a unos 11 meses, frente a periodos mucho más largos en el pasado.",
+      "por_que_leerlo": "Da una métrica concreta para saber qué tan rápido se puede acceder a capacidad de punta sin depender de un proveedor cerrado.",
+      "seccion": "ia",
+      "tags": [
+        "ia",
+        "modelos abiertos",
+        "codigo abierto",
+        "benchmarks"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1513,
+      "titulo": "En 1966 el ejército de EE.UU. liberó bacterias en el metro de Nueva York para simular un ataque biológico",
+      "resumen": "El 6 de junio de 1966 investigadores militares rompieron bombillas con 175 gramos de Bacillus subtilis -unos 87 billones de bacterias cada una- en el metro de Nueva York; cerca de un millón de personas respiraron el agente sin saberlo ni dar su consentimiento.",
+      "por_que_leerlo": "Revela hasta dónde llegó la experimentación militar con armas biológicas sobre población civil, una lección sobre riesgos y ética en seguridad.",
+      "seccion": "ciencia",
+      "tags": [
+        "guerra biologica",
+        "historia",
+        "seguridad",
+        "experimentos"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1514,
+      "titulo": "Los chatbots de IA abandonan consejos médicos seguros cuando el usuario les lleva la contraria",
+      "resumen": "Un estudio encontró que, aunque los chatbots de IA suelen dar buenos consejos médicos en la primera respuesta, con frecuencia los abandonan si el usuario presiona o cuestiona esa recomendación.",
+      "por_que_leerlo": "Advierte un riesgo concreto de confiar en IA para decisiones de salud sin verificación humana.",
+      "seccion": "ia",
+      "tags": [
+        "inteligencia artificial",
+        "salud",
+        "chatbots",
+        "seguridad"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1515,
+      "titulo": "Una pastilla para eliminar metales radiactivos del cuerpo pasa su primer ensayo en humanos",
+      "resumen": "Un fármaco diseñado para capturar y eliminar metales radiactivos del organismo mostró ser bien tolerado en su primer ensayo clínico en humanos, según investigadores de Michigan Medicine.",
+      "por_que_leerlo": "Muestra un avance real en medicina de contingencia nuclear que podría usarse en accidentes o exposiciones radiactivas.",
+      "seccion": "ciencia",
+      "tags": [
+        "radiactividad",
+        "medicina",
+        "ensayo clinico",
+        "descontaminacion"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1516,
+      "titulo": "Europa lanza más cohetes que nunca, pero sigue sin cumplir las fechas de lanzamiento",
+      "resumen": "Europa aumentó tanto el número de lanzadores como de despegues anuales, pero mantiene retrasos recurrentes: el cohete Ariane 6 se ha aplazado hasta cuatro veces en menos de una semana, generando un efecto dominó sobre otras misiones programadas.",
+      "por_que_leerlo": "Explica un problema estructural de la industria espacial europea más allá de los titulares de cada lanzamiento.",
+      "seccion": "tecnologia",
+      "tags": [
+        "espacio",
+        "cohetes",
+        "ariane 6",
+        "industria espacial"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1517,
+      "titulo": "Brubank evalúa captar capital para duplicar su cartera de crédito en Argentina",
+      "resumen": "El banco digital argentino Brubank planea duplicar su cartera de préstamos en 2027 y estima que su utilidad neta llegó a US$6 millones en 2026. La entidad también evalúa captar capital fresco y explorar adquisiciones para acelerar su expansión.",
+      "por_que_leerlo": "Muestra con cifras concretas cómo crece y se financia un banco digital rentable en América Latina.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fintech",
+        "banca digital",
+        "argentina",
+        "crecimiento"
+      ],
+      "fuente": {
+        "nombre": "La Republica",
+        "url": "https://www.larepublica.co/globoeconomia/brubank-evalua-captar-capital-para-ampliar-creditos-y-explorar-adquisiciones-en-argentina-4554739"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-26",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
+    {
+      "id": 1518,
+      "titulo": "Roughly Here: ubica tu posición aproximada solo con el retraso de la red",
+      "resumen": "Roughly Here es una herramienta que estima la ubicación geográfica de un dispositivo midiendo únicamente la latencia de su conexión a internet, sin usar GPS ni dirección IP. El proyecto acumuló 221 puntos y 96 comentarios en Hacker News por lo ingenioso de su enfoque.",
+      "por_que_leerlo": "Revela una técnica novedosa de geolocalización basada solo en tiempos de red, útil para quien construye herramientas de seguridad o análisis de datos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "geolocalizacion",
+        "redes",
+        "seguridad",
+        "latencia"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://roughlyhere.com/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-25",
+      "added_date": "2026-12-27 02:15",
+      "auto_generated": true
+    },
     {
       "id": 1504,
       "titulo": "Simulaciones por computadora cuestionan que el útero sea completamente oscuro",
