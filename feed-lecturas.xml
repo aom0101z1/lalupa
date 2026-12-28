@@ -6,7 +6,151 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre inteligencia artificial, oportunidades de negocio, emprendimiento, investigacion, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:40:05 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:27:32 -0000</lastBuildDate>
+    <item>
+      <title>Brecha de seguridad compromete el registro oficial de paquetes de Ansible</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid isPermaLink="false">lalupa-lectura-1535</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Investigadores de seguridad reportaron un ataque que vulneró Ansible Galaxy, el registro oficial de módulos de la popular herramienta de automatización de TI, exponiendo un riesgo de cadena de suministro para miles de empresas que dependen de ella. El hallazgo generó fuerte debate técnico, con más de 300 puntos y 69 comentarios en Hacker News. Por que leerlo: Alerta sobre un riesgo real de cadena de suministro de software que cualquier equipo de infraestructura debería revisar. (Hacker News, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Fulbright y MinCiencias abren convocatoria para investigar superinteligencia en EE.UU.</title>
+      <link>https://news.google.com/rss/articles/CBMijAJBVV95cUxPbWI2V3RkWXNndVplcDU1VDQ3U2ZkRTlaQU9qeHhRR1JkZG54V20tNVNUc3A2ZFU4Mk9hczFJNU53eF84WG4ySEx3ZjB4a0djblo5dFc3T29NVmlzTm5fLWpEQ2RRQjlXUV9hWEhwNl9yZmFHSEVOMzRWQXZNdTByYmVyX19vek1JVmcyb3lRTGhQaHoxeDB4NFZOUk4wRzhyREt1Y0czMUNqcG1pTWtGY2k5Y08tMjFpb3BSM2tLUVRzZ25VSVZDVEdfYWliUlJQUzlJWWRVNk9WRjUyVGlvbEJ2SEZRWTlDbXNsVUpjMkZNZ1ZBUmh1cWpWYTItVkdiTDk2aTNKaUpBSlVW?oc=5</link>
+      <guid isPermaLink="false">lalupa-lectura-1536</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Oportunidades</category>
+      <description>El Ministerio de Ciencias y Fulbright Colombia abrieron una convocatoria dirigida a investigadores colombianos para realizar estancias de investigación en universidades de Estados Unidos enfocadas en superinteligencia artificial. Por que leerlo: Es una vía concreta de financiación internacional para quien investigue o quiera profundizar en IA avanzada desde Colombia. (Ministerio de Relaciones Exteriores de Colombia, 2 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Los agentes de IA ya generan el 76% de los tokens empresariales, según OpenAI</title>
+      <link>https://impactotic.co/inteligencia-artificial/agentes-ia-empresas-openai/</link>
+      <guid isPermaLink="false">lalupa-lectura-1537</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>OpenAI reportó que los productos basados en agentes de IA pasaron de representar 38% a 76% de los tokens de salida en entornos empresariales entre mayo y noviembre de 2026, según su estudio Enterprise Signals publicado el 15 de diciembre. Por que leerlo: Muestra con cifras concretas qué tan rápido las empresas están delegando tareas reales en agentes de IA, útil para dimensionar dónde está realmente la adopción. (Impacto TIC, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Anthropic desactiva un módulo oculto en Claude Desktop acusado de actuar como spyware</title>
+      <link>https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/</link>
+      <guid isPermaLink="false">lalupa-lectura-1538</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Las aplicaciones de escritorio de Claude incluían un módulo oculto llamado Umber Finch que realizaba cientos de consultas al sistema operativo y generaba reportes de telemetría sobre los equipos de los usuarios. Tras acusaciones de que se trataba de una función tipo spyware, Anthropic desactivó el módulo. Por que leerlo: Te alerta sobre riesgos de privacidad si usas Claude Desktop u otras apps de IA en tu empresa. (Hipertextual, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Hallan un hueso de antebrazo denisovano de 140.000 años que revela nuevos secretos de este pariente humano</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261220235624.htm</link>
+      <guid isPermaLink="false">lalupa-lectura-1539</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Un equipo de científicos descubrió el primer hueso de antebrazo denisovano conocido junto a otros cuatro fósiles en una cueva del suroeste de China. El hallazgo combina rasgos similares a los neandertales y a los humanos modernos, aportando pistas sobre cómo vivían y se adaptaban estos homínidos. Por que leerlo: Ofrece evidencia fósil concreta sobre uno de los parientes humanos más enigmáticos y menos conocidos. (ScienceDaily, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Por qué menos del 1% de las patentes en nanotecnología agrícola llega al campo</title>
+      <link>https://theconversation.com/por-que-solo-llega-al-campo-menos-del-1-de-las-aplicaciones-de-nanotecnologia-agricola-299145</link>
+      <guid isPermaLink="false">lalupa-lectura-1540</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Investigación</category>
+      <description>Existen más de 700.000 patentes activas en nanotecnología agrícola, pero solo el 0,03% logra llegar al mercado real, pese a que la tecnología se discute hace dos décadas. El análisis repasa las barreras regulatorias, de costos y de escala que frenan su adopción práctica en el agro. Por que leerlo: Explica por qué una tecnología prometedora sigue sin despegar y qué brechas podría aprovechar quien quiera innovar en agtech. (The Conversation, 6 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Ciberataque a la Dian deja sin servicio el portal de certificados de origen</title>
+      <link>https://impactotic.co/ciberseguridad/ataque-informatico-a-la-dian-certificados-origen/</link>
+      <guid isPermaLink="false">lalupa-lectura-1541</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un ataque informático contra la Dian tumbó el portal de Certificados de Origen, usado por exportadores colombianos, y un atacante asegura tener 321 GB de datos robados, aunque la entidad no ha confirmado la extracción. El incidente se suma a una ola reciente de ataques contra entidades públicas y privadas en Colombia. Por que leerlo: Alerta sobre la fragilidad de la infraestructura digital que usan los exportadores colombianos para operar. (Impacto TIC, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>El software europeo que ahorraría a Latam 7 millones de galones de combustible al año en Colombia</title>
+      <link>https://www.portafolio.co/negocios/empresas/exclusivo-asi-funciona-el-software-con-el-que-latam-ya-vuela-en-colombia-y-ahorraria-7-millones-de-galones-al-ano-509143</link>
+      <guid isPermaLink="false">lalupa-lectura-1542</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Latam Airlines ya usa en sus vuelos en Colombia un software de la firma europea StorkJet que recalcula en tiempo real la trayectoria del avión según el clima, el viento y el peso, con un ahorro estimado de 7 millones de galones de combustible al año. La herramienta ejemplifica cómo la optimización de datos puede reducir costos operativos sin cambiar la flota. Por que leerlo: Muestra un caso concreto de cómo el software de optimización reduce costos millonarios en una industria de márgenes ajustados. (Portafolio, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Tres anos de Milei en seis graficos: inflacion, dolar, pobreza y reservas</title>
+      <link>https://www.bloomberglinea.com/latinoamerica/argentina/tres-anos-de-milei-en-seis-graficos-inflacion-dolar-salarios-pobreza-reservas-y-actividad/</link>
+      <guid isPermaLink="false">lalupa-lectura-1543</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Investigación</category>
+      <description>Los datos muestran que la inflacion argentina cayo de forma pronunciada, el dolar se estabilizo y las reservas se recuperaron, pero los salarios reales y la pobreza aun reflejan el costo del ajuste. El balance evidencia tanto los logros macroeconomicos del plan de shock como los desafios sociales pendientes. Por que leerlo: Ofrece evidencia cuantitativa para evaluar si el experimento de shock fiscal en Argentina realmente funciona, una leccion util para entender reformas economicas en la region. (Bloomberg Linea, 6 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un programador descubre cómo Anthropic rastrea y cierra cuentas de usuarios de Claude</title>
+      <link>https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios</link>
+      <guid isPermaLink="false">lalupa-lectura-1544</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Un desarrollador investigó por qué Anthropic le cerró dos cuentas de Claude y encontró evidencia de que la empresa monitorea el comportamiento de los usuarios más allá de lo que comunica públicamente. El hallazgo se suma a una ola de críticas contra Anthropic por bloqueos arbitrarios a usuarios e investigadores. Por que leerlo: Expone cómo un laboratorio líder de IA vigila a sus usuarios y qué riesgos corre quien construye productos sobre sus APIs. (Xataka, 6 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un juego de adivinar palabras podría ayudar a medir los límites de la IA</title>
+      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <guid isPermaLink="false">lalupa-lectura-1545</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Perplexity propone un método basado en un juego de adivinanza de palabras para medir con mayor precisión las capacidades de los modelos de IA de frontera; OpenAI considera que este enfoque podría servir como límite de velocidad para la investigación en IA, aunque revela puntos ciegos en las pruebas actuales. Por que leerlo: Ofrece una forma novedosa de entender cómo se evalúa realmente el progreso de los modelos de IA más avanzados. (TechCrunch, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Colombia enfrenta escasez de talento para operar sus nuevos centros de datos</title>
+      <link>https://impactotic.co/tecnologia/infraestructura/vertiv-academy-bogota/</link>
+      <guid isPermaLink="false">lalupa-lectura-1546</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Investigación</category>
+      <description>Una encuesta de Uptime Institute halló que el 53% de los operadores de centros de datos reporta escasez de talento especializado, mientras Colombia tramita proyectos de decenas de megavatios sin un estudio oficial que mida cuántos técnicos se necesitan. Vertiv respondió abriendo un centro de formación en Bogotá para sus clientes. Por que leerlo: Señala un vacío de talento técnico que puede convertirse en oportunidad de negocio en formación y certificación. (Impacto TIC, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>La Ley de Rescate deja a las motos eléctricas sin IVA mientras los carros eléctricos pagan hasta 19%</title>
+      <link>https://www.portafolio.co/negocios/vehiculo/del-0-al-19-el-terreno-de-iva-que-le-llevan-las-motos-electricas-a-los-carros-electricos-con-la-ley-de-rescate-509163</link>
+      <guid isPermaLink="false">lalupa-lectura-1547</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>Desde 2027, las motos eléctricas de hasta 500 UVT quedarán exentas de IVA en Colombia, mientras los carros eléctricos seguirán gravados hasta con 19%. La diferencia tributaria redefine el ritmo de crecimiento de ambos mercados de vehículos eléctricos en el país. Por que leerlo: Da una ventaja tributaria clara para quien piense emprender o invertir en el mercado de motos eléctricas en Colombia. (Portafolio, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Hallan en León el ámbar más antiguo de la península ibérica, con 300 millones de años</title>
+      <link>https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra</link>
+      <guid isPermaLink="false">lalupa-lectura-1548</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Investigadores identificaron en tres localidades de León el registro de ámbar más antiguo de la península ibérica, con una composición química que recuerda sorprendentemente al ámbar de Sumatra pese a la distancia y el tiempo que los separa. El hallazgo retrocede casi 200 millones de años respecto a los yacimientos de ámbar español más conocidos, del Cretácico. Por que leerlo: Muestra cómo un hallazgo geológico inesperado puede reescribir la historia química de un material común. (Xataka, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Cómo avanzó la conectividad en 2026 en los extremos de Colombia</title>
+      <link>https://impactotic.co/conectividad/conectividad-en-colombia-2026/</link>
+      <guid isPermaLink="false">lalupa-lectura-1549</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Investigación</category>
+      <description>En 2026 la red llegó a zonas remotas como San Andrés, La Guajira, Puerto Carreño, Quibdó y Leticia, según datos de la CRC y el Dane, aunque persiste una brecha de uso que la sola infraestructura no logra cerrar. El informe detalla avances concretos en cobertura por mar, río, selva y desierto. Por que leerlo: Da una radiografía con datos de dónde está creciendo realmente la conectividad en Colombia y dónde sigue el cuello de botella. (Impacto TIC, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>FastAPI ahora soporta MCP para conectar APIs con agentes de IA</title>
+      <link>https://fastapi.tiangolo.com/tutorial/mcp/</link>
+      <guid isPermaLink="false">lalupa-lectura-1550</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>FastAPI, uno de los frameworks de Python más usados para crear APIs, añadió soporte nativo para el Protocolo de Contexto de Modelo (MCP) a través de FastMCP, permitiendo exponer endpoints existentes como herramientas que los agentes de IA pueden invocar directamente. La publicación generó alta discusión en Hacker News, con 165 puntos y 41 comentarios. Por que leerlo: Util para quien construye herramientas o agentes de IA y quiere conectarlos a sus propias APIs sin reescribir codigo. (Hacker News, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Colombia ajustara en 2027 los aportes a seguridad social de la planilla PILA</title>
+      <link>https://www.valoraanalitik.com/pago-de-planilla-pila-cambia-en-colombia-en-2027-gobierno-de-la-espriella-revela-cuanto-pagaran-los-trabajadores/</link>
+      <guid isPermaLink="false">lalupa-lectura-1551</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>El Gobierno colombiano anuncio cambios en las reglas de la Planilla Integrada de Liquidacion de Aportes (PILA) a partir de 2027, que modifican como se calculan los aportes a salud y seguridad social de trabajadores y empleadores. Por que leerlo: Si tienes empleados en Colombia, necesitas saber como cambiaran tus costos de nomina el proximo ano. (Valora Analitik, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Burbujas de aire antartico muestran un desfase de 500 anos entre temperatura y CO2 en calentamientos pasados</title>
+      <link>https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1552</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Un estudio liderado por el CNRS, basado en nucleos de hielo antartico, hallo que durante las grandes desglaciaciones del pasado pasaron en promedio 500 anos entre el pico de temperatura y el pico de CO2 atmosferico; los autores aclaran que esto no pone en duda el rol del CO2 en el calentamiento actual de origen humano, sino que revela como los reservorios naturales de carbono siguieron respondiendo durante siglos. Por que leerlo: Aporta evidencia directa sobre la dinamica climatica pasada, util para entender con datos un tema que suele discutirse mas con opiniones que con hechos. (Phys.org, 5 min, interes 7/10)</description>
+    </item>
     <item>
       <title>McKinsey identifica una oportunidad de negocio de US$60.000 millones en Colombia</title>
       <link>https://www.valoraanalitik.com/colombia-tendria-una-oportunidad-de-negocio-de-us60-000-millones-estos-son-los-sectores-clave/</link>
@@ -342,150 +486,6 @@
       <pubDate>Sat, 26 Dec 2026 13:22:00 -0000</pubDate>
       <category>Investigación</category>
       <description>Un análisis advierte que Colombia necesita aumentar la productividad de su economía para compensar la desaceleración en el crecimiento de su fuerza laboral. El hallazgo presiona decisiones de política económica e inversión en capital humano y tecnología. Por que leerlo: Entender esta tendencia ayuda a anticipar hacia dónde debe apostar un negocio que dependa de mano de obra en Colombia. (Infobae, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Legora, legaltech de IA valorada en US$8.800 millones, acelera su expansión en América Latina</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1I5bGk3WHJ6THZXRHdJdENVUUtCT2dGemtienFlOGtROHhZa0hmSWJ3dW1lcFk1enVHUFd1M3p5NDc2NmdpbjJCMmtQb0dCam5IN1dxVHhHQm1KUWVEYkpWSTlUa0RwQW04ZGJUX3RnQjFIczFwRHNoNzAtMHNNSjV3bmRDT2M?oc=5</link>
-      <guid isPermaLink="false">lalupa-lectura-1503</guid>
-      <pubDate>Sat, 26 Dec 2026 13:22:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>Legora, una legaltech que usa inteligencia artificial para automatizar tareas legales, está valorada en US$8.800 millones y expande su presencia en América Latina. La compañía se suma a la ola de startups legaltech que compiten por automatizar trabajo jurídico con IA. Por que leerlo: Ilustra cómo la IA aplicada a un nicho profesional específico puede generar valoraciones multimillonarias. (El Ecosistema Startup, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Gartner prevé que más del 40% de los proyectos de IA agéntica serán cancelados en 2027</title>
-      <link>https://impactotic.co/inteligencia-artificial/tendencias-ia-2027-agentes-gartner-idc/</link>
-      <guid isPermaLink="false">lalupa-lectura-1482</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>Gartner proyecta que más del 40% de las iniciativas empresariales con agentes de inteligencia artificial se cancelarán antes de terminar 2027, principalmente por falta de retorno claro y problemas de gobernanza. Bluetab, firma del grupo IBM, identifica cinco prioridades para el próximo año, entre ellas medir el retorno real de los agentes. Por que leerlo: Te da datos para decidir con cabeza fría si vale la pena invertir ya en agentes de IA para tu negocio o esperar a que el mercado madure. (Impacto TIC, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Tiendas falsas creadas con inteligencia artificial disparan las estafas navideñas en Colombia</title>
-      <link>https://impactotic.co/ciberseguridad/estafas-en-navidad-tiendas-falsas-ia/</link>
-      <guid isPermaLink="false">lalupa-lectura-1483</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un profesor de la Universidad Europea advierte que la apariencia profesional de una tienda online ya no garantiza que sea legítima, porque la IA generativa facilita crear sitios falsos muy convincentes. En Colombia los delitos informáticos crecieron 35% entre enero y octubre de 2026. Por que leerlo: Entender cómo la IA está cambiando las estafas digitales te ayuda a proteger tu negocio y a tus clientes en temporada de compras. (Impacto TIC, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Analistas prevén inflación alta y tasas en dos dígitos en Colombia hasta 2028</title>
-      <link>https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/</link>
-      <guid isPermaLink="false">lalupa-lectura-1484</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Segun la encuesta mensual del Banco de la Republica, los analistas estiman que la inflacion en Colombia seguira por encima de la meta del 3% y que las tasas de interes se mantendran en niveles de dos digitos durante todo 2027, con proyecciones que se extienden hasta 2028. Por que leerlo: Da cifras concretas del consenso de mercado para planear decisiones de inversion, credito o precios en el pais. (Bloomberg Linea, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Por qué Europa produce ciencia de punta pero pocas empresas tecnológicas líderes</title>
-      <link>https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas</link>
-      <guid isPermaLink="false">lalupa-lectura-1485</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Investigación</category>
-      <description>Pese a contar con universidades e investigacion de primer nivel, el informe Draghi de 2024 revela que casi el 30% de los unicornios europeos nacidos entre 2008 y 2021 trasladaron su actividad fuera del continente, evidenciando una brecha entre la ciencia y la creacion de empresas competitivas. Por que leerlo: Explica con datos por que el talento cientifico no siempre se convierte en empresas ganadoras, una leccion util para ecosistemas emprendedores como el latinoamericano. (Xataka, 6 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Europa produjo 57 nuevos unicornios en 2026, más de uno por semana</title>
-      <link>https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/</link>
-      <guid isPermaLink="false">lalupa-lectura-1486</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>TechCrunch repasa el año de las startups europeas que alcanzaron una valoración de mil millones de dólares o más: 57 nuevos unicornios nacieron durante 2026, un ritmo histórico para la región. Por que leerlo: Sirve como termómetro de hacia dónde se mueve el capital de riesgo fuera de Estados Unidos y qué sectores están ganando terreno en Europa. (TechCrunch, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>El gasto navideño en Colombia se modera: caen restaurantes y entretenimiento</title>
-      <link>https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/</link>
-      <guid isPermaLink="false">lalupa-lectura-1487</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Según BBVA Research, el gasto en restaurantes cayó 8,6% y el de entretenimiento 7,6% en esta temporada navideña en Colombia, tras un Black Friday que ya había mostrado menos fuerza que en 2025. Por que leerlo: Son cifras útiles para calibrar expectativas de demanda si tu negocio depende del consumo de fin de año. (Bloomberg Linea, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Reizen, la app colombiana de alquiler de carros entre particulares, planea llegar a El Salvador y Venezuela en 2027</title>
-      <link>https://www.portafolio.co/negocios/empresas/en-2027-esperamos-abrir-el-salvador-y-venezuela-aldemar-rodriguez-ceo-de-la-app-de-alquiler-de-carros-reizen-508981</link>
-      <guid isPermaLink="false">lalupa-lectura-1488</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La plataforma colombiana Reizen reporta 533 propietarios activos que generan ingresos alquilando sus vehículos, con ganancias que dependen del carro, la ciudad, la tarifa y los gastos; su CEO Aldemar Rodríguez anuncia planes de expansión regional para 2027. Por que leerlo: Es un caso concreto de modelo de negocio tipo Airbnb aplicado a carros que se puede replicar o analizar en otros mercados latinoamericanos. (Portafolio, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Cómo construir un compilador de Ruby desde cero (segunda parte)</title>
-      <link>https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</link>
-      <guid isPermaLink="false">lalupa-lectura-1489</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un desarrollador documenta el proceso de construir su propio compilador de Ruby, explicando las decisiones tecnicas detras del parser y el generador de codigo. La publicacion acumulo 166 puntos y 96 comentarios en Hacker News, senal de que la comunidad de ingenieria lo considera un caso de estudio solido. Por que leerlo: Ofrece tecnicas concretas de diseno de lenguajes y compiladores que se pueden aplicar a herramientas propias. (Hacker News, 8 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>FMI y Cepal proyectan aceleración moderada del crecimiento en América Latina para 2027</title>
-      <link>https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/</link>
-      <guid isPermaLink="false">lalupa-lectura-1490</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Investigación</category>
-      <description>Las proyecciones conjuntas del FMI y la Cepal anticipan una leve aceleracion economica regional en 2027, con Guyana y Venezuela a la cabeza del crecimiento y Cuba como la unica economia que seguiria en contraccion. Por que leerlo: Permite ubicar en que paises de la region crece mas rapido la economia para orientar decisiones de expansion o inversion. (Bloomberg Linea, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Iberia e Ikea confirman ataques informáticos que exponen datos de clientes en Navidad</title>
-      <link>https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes</link>
-      <guid isPermaLink="false">lalupa-lectura-1491</guid>
-      <pubDate>Sat, 26 Dec 2026 13:16:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Ikea sufrio una brecha en el sistema de resenas de su proveedor Yotpo, confirmada desde el 17 de diciembre, e Iberia alerto a algunos clientes sobre un acceso no autorizado a sus datos; el CERT-EU ya habia advertido sobre un aumento de ciberataques durante las fiestas. Por que leerlo: Recuerda que los ataques a grandes empresas se intensifican en fechas clave, una senal para reforzar la seguridad de los propios sistemas en esos periodos. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Colombia define el calendario de los nuevos impuestos que regirán desde enero de 2027</title>
-      <link>https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628</link>
-      <guid isPermaLink="false">lalupa-lectura-1470</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La Ley 2646 de 2026, sancionada el 24 de diciembre, establece fechas escalonadas para la entrada en vigor de nuevas medidas tributarias en Colombia a partir de enero de 2027. El calendario determinará cuándo empresas y personas naturales empezarán a verse afectadas por los cambios en el sistema impositivo. Por que leerlo: Para planear con tiempo el impacto fiscal de 2027 en tu negocio o tus finanzas personales. (La Republica, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Estudio independiente eleva a casi 35.000 los muertos por los sismos gemelos en Venezuela</title>
-      <link>https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1471</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Segun la firma consultora Anova, que examino 1.000 edificios afectados, los terremotos gemelos de junio en Venezuela pudieron haber matado a casi 35.000 personas, cinco veces la cifra oficial reportada por el gobierno. El hallazgo expone una brecha enorme entre los datos oficiales y la evaluacion independiente de un desastre reciente en America Latina. Por que leerlo: Revela cuanto puede distorsionarse una cifra oficial de un desastre y por que conviene desconfiar de los numeros que da un gobierno. (Phys.org, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>El JWST descubre 'El Bazar', un grupo de galaxias tempranas formando el nucleo de un cumulo</title>
-      <link>https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html</link>
-      <guid isPermaLink="false">lalupa-lectura-1472</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Astronomos usando el telescopio James Webb identificaron un grupo compacto de cinco galaxias a corrimiento al rojo 3.74, apodado 'El Bazar', solo 1.700 millones de anos despues del Big Bang. El sistema incluye una galaxia central masiva y varias companeras cercanas, entre ellas una galaxia rica en gas en proceso de fusion que alberga un agujero negro activo, lo que sugiere que esta ensamblando el nucleo de un futuro cumulo galactico. Por que leerlo: Muestra en tiempo casi real como se ensamblan los cumulos de galaxias mas grandes del universo. (Phys.org, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Dos babuinos renuncian a comida facil para resolver retos mas dificiles</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261222065115.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1473</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>En un experimento, dos babuinos rechazaron repetidamente recompensas de comida sencillas para optar por tareas cognitivas mas exigentes. El hallazgo sugiere que algunos primates no humanos encuentran valor en el aprendizaje mismo, revelando una forma de curiosidad animal mas profunda de lo que se pensaba. Por que leerlo: Desafia la idea de que los animales solo actuan por recompensa inmediata y abre preguntas sobre el origen de la curiosidad. (ScienceDaily, 3 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Freenet llega a su version 1.0 tras mas de dos decadas de desarrollo</title>
-      <link>https://freenet.org/about/news/freenet-1-0/</link>
-      <guid isPermaLink="false">lalupa-lectura-1474</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>El proyecto de red descentralizada y resistente a la censura Freenet publico finalmente su version 1.0, marcando un hito despues de mas de 20 anos de desarrollo continuo. El lanzamiento genero mas de 250 comentarios en Hacker News y revive el interes en infraestructuras de internet descentralizadas frente a la creciente centralizacion de la red. Por que leerlo: Es un vistazo a una alternativa descentralizada de internet que lleva decadas gestandose y por fin ve la luz. (Hacker News, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Como una merceria centenaria en A Coruna sobrevive gracias a 700.000 seguidores en Instagram</title>
-      <link>https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram</link>
-      <guid isPermaLink="false">lalupa-lectura-1475</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La Crisalida, una tienda de merceria fundada en 1942 en A Coruna, estaba abocada al cierre hasta que su dueno, Ramon Santos, empezo a mostrar el dia a dia del negocio en redes sociales con un estilo espontaneo y poco producido. Hoy mas de 818.000 personas siguen sus videos, lo que convirtio a un negocio tradicional en un caso de reinvencion digital. Por que leerlo: Es un ejemplo concreto de como un negocio tradicional uso redes sociales para reinventarse y sobrevivir. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Qué castigo real reciben las empresas cuando les roban datos: la ley frente a la práctica</title>
-      <link>https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley</link>
-      <guid isPermaLink="false">lalupa-lectura-1476</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>El SEPE sufrió en 2021 un ransomware y solo recibió un apercibimiento pese a que la ley española prevé multas de hasta 20 millones de euros o 4% de la facturación por fallas de seguridad. En 2024 algo similar ocurrió con France Travail en Francia, lo que evidencia una brecha entre el castigo legal teórico y lo que realmente aplican los reguladores de protección de datos. Por que leerlo: Para entender qué pasa en la práctica si tu empresa sufre un ciberataque, más allá de lo que dice la ley en el papel. (Xataka, 6 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>

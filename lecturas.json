@@ -48,6 +48,420 @@
   },
   "lecturas": [
     {
+      "id": 1535,
+      "titulo": "Brecha de seguridad compromete el registro oficial de paquetes de Ansible",
+      "resumen": "Investigadores de seguridad reportaron un ataque que vulneró Ansible Galaxy, el registro oficial de módulos de la popular herramienta de automatización de TI, exponiendo un riesgo de cadena de suministro para miles de empresas que dependen de ella. El hallazgo generó fuerte debate técnico, con más de 300 puntos y 69 comentarios en Hacker News.",
+      "por_que_leerlo": "Alerta sobre un riesgo real de cadena de suministro de software que cualquier equipo de infraestructura debería revisar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "cadena de suministro",
+        "ansible",
+        "devops"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1536,
+      "titulo": "Fulbright y MinCiencias abren convocatoria para investigar superinteligencia en EE.UU.",
+      "resumen": "El Ministerio de Ciencias y Fulbright Colombia abrieron una convocatoria dirigida a investigadores colombianos para realizar estancias de investigación en universidades de Estados Unidos enfocadas en superinteligencia artificial.",
+      "por_que_leerlo": "Es una vía concreta de financiación internacional para quien investigue o quiera profundizar en IA avanzada desde Colombia.",
+      "seccion": "oportunidades",
+      "tags": [
+        "convocatoria",
+        "inteligencia artificial",
+        "investigacion",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Ministerio de Relaciones Exteriores de Colombia",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbWI2V3RkWXNndVplcDU1VDQ3U2ZkRTlaQU9qeHhRR1JkZG54V20tNVNUc3A2ZFU4Mk9hczFJNU53eF84WG4ySEx3ZjB4a0djblo5dFc3T29NVmlzTm5fLWpEQ2RRQjlXUV9hWEhwNl9yZmFHSEVOMzRWQXZNdTByYmVyX19vek1JVmcyb3lRTGhQaHoxeDB4NFZOUk4wRzhyREt1Y0czMUNqcG1pTWtGY2k5Y08tMjFpb3BSM2tLUVRzZ25VSVZDVEdfYWliUlJQUzlJWWRVNk9WRjUyVGlvbEJ2SEZRWTlDbXNsVUpjMkZNZ1ZBUmh1cWpWYTItVkdiTDk2aTNKaUpBSlVW?oc=5"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 2,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1537,
+      "titulo": "Los agentes de IA ya generan el 76% de los tokens empresariales, según OpenAI",
+      "resumen": "OpenAI reportó que los productos basados en agentes de IA pasaron de representar 38% a 76% de los tokens de salida en entornos empresariales entre mayo y noviembre de 2026, según su estudio Enterprise Signals publicado el 15 de diciembre.",
+      "por_que_leerlo": "Muestra con cifras concretas qué tan rápido las empresas están delegando tareas reales en agentes de IA, útil para dimensionar dónde está realmente la adopción.",
+      "seccion": "ia",
+      "tags": [
+        "agentes de ia",
+        "openai",
+        "adopcion empresarial",
+        "datos"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/inteligencia-artificial/agentes-ia-empresas-openai/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1538,
+      "titulo": "Anthropic desactiva un módulo oculto en Claude Desktop acusado de actuar como spyware",
+      "resumen": "Las aplicaciones de escritorio de Claude incluían un módulo oculto llamado Umber Finch que realizaba cientos de consultas al sistema operativo y generaba reportes de telemetría sobre los equipos de los usuarios. Tras acusaciones de que se trataba de una función tipo spyware, Anthropic desactivó el módulo.",
+      "por_que_leerlo": "Te alerta sobre riesgos de privacidad si usas Claude Desktop u otras apps de IA en tu empresa.",
+      "seccion": "tecnologia",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacidad",
+        "seguridad"
+      ],
+      "fuente": {
+        "nombre": "Hipertextual",
+        "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1539,
+      "titulo": "Hallan un hueso de antebrazo denisovano de 140.000 años que revela nuevos secretos de este pariente humano",
+      "resumen": "Un equipo de científicos descubrió el primer hueso de antebrazo denisovano conocido junto a otros cuatro fósiles en una cueva del suroeste de China. El hallazgo combina rasgos similares a los neandertales y a los humanos modernos, aportando pistas sobre cómo vivían y se adaptaban estos homínidos.",
+      "por_que_leerlo": "Ofrece evidencia fósil concreta sobre uno de los parientes humanos más enigmáticos y menos conocidos.",
+      "seccion": "ciencia",
+      "tags": [
+        "denisovanos",
+        "paleoantropologia",
+        "evolucion humana",
+        "fosiles"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1540,
+      "titulo": "Por qué menos del 1% de las patentes en nanotecnología agrícola llega al campo",
+      "resumen": "Existen más de 700.000 patentes activas en nanotecnología agrícola, pero solo el 0,03% logra llegar al mercado real, pese a que la tecnología se discute hace dos décadas. El análisis repasa las barreras regulatorias, de costos y de escala que frenan su adopción práctica en el agro.",
+      "por_que_leerlo": "Explica por qué una tecnología prometedora sigue sin despegar y qué brechas podría aprovechar quien quiera innovar en agtech.",
+      "seccion": "investigacion",
+      "tags": [
+        "nanotecnologia",
+        "agricultura",
+        "patentes",
+        "innovacion"
+      ],
+      "fuente": {
+        "nombre": "The Conversation",
+        "url": "https://theconversation.com/por-que-solo-llega-al-campo-menos-del-1-de-las-aplicaciones-de-nanotecnologia-agricola-299145"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1541,
+      "titulo": "Ciberataque a la Dian deja sin servicio el portal de certificados de origen",
+      "resumen": "Un ataque informático contra la Dian tumbó el portal de Certificados de Origen, usado por exportadores colombianos, y un atacante asegura tener 321 GB de datos robados, aunque la entidad no ha confirmado la extracción. El incidente se suma a una ola reciente de ataques contra entidades públicas y privadas en Colombia.",
+      "por_que_leerlo": "Alerta sobre la fragilidad de la infraestructura digital que usan los exportadores colombianos para operar.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "dian",
+        "colombia",
+        "comercio exterior"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/ciberseguridad/ataque-informatico-a-la-dian-certificados-origen/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1542,
+      "titulo": "El software europeo que ahorraría a Latam 7 millones de galones de combustible al año en Colombia",
+      "resumen": "Latam Airlines ya usa en sus vuelos en Colombia un software de la firma europea StorkJet que recalcula en tiempo real la trayectoria del avión según el clima, el viento y el peso, con un ahorro estimado de 7 millones de galones de combustible al año. La herramienta ejemplifica cómo la optimización de datos puede reducir costos operativos sin cambiar la flota.",
+      "por_que_leerlo": "Muestra un caso concreto de cómo el software de optimización reduce costos millonarios en una industria de márgenes ajustados.",
+      "seccion": "tecnologia",
+      "tags": [
+        "aviacion",
+        "eficiencia",
+        "software",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Portafolio",
+        "url": "https://www.portafolio.co/negocios/empresas/exclusivo-asi-funciona-el-software-con-el-que-latam-ya-vuela-en-colombia-y-ahorraria-7-millones-de-galones-al-ano-509143"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1543,
+      "titulo": "Tres anos de Milei en seis graficos: inflacion, dolar, pobreza y reservas",
+      "resumen": "Los datos muestran que la inflacion argentina cayo de forma pronunciada, el dolar se estabilizo y las reservas se recuperaron, pero los salarios reales y la pobreza aun reflejan el costo del ajuste. El balance evidencia tanto los logros macroeconomicos del plan de shock como los desafios sociales pendientes.",
+      "por_que_leerlo": "Ofrece evidencia cuantitativa para evaluar si el experimento de shock fiscal en Argentina realmente funciona, una leccion util para entender reformas economicas en la region.",
+      "seccion": "investigacion",
+      "tags": [
+        "argentina",
+        "milei",
+        "inflacion",
+        "economia"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/argentina/tres-anos-de-milei-en-seis-graficos-inflacion-dolar-salarios-pobreza-reservas-y-actividad/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1544,
+      "titulo": "Un programador descubre cómo Anthropic rastrea y cierra cuentas de usuarios de Claude",
+      "resumen": "Un desarrollador investigó por qué Anthropic le cerró dos cuentas de Claude y encontró evidencia de que la empresa monitorea el comportamiento de los usuarios más allá de lo que comunica públicamente. El hallazgo se suma a una ola de críticas contra Anthropic por bloqueos arbitrarios a usuarios e investigadores.",
+      "por_que_leerlo": "Expone cómo un laboratorio líder de IA vigila a sus usuarios y qué riesgos corre quien construye productos sobre sus APIs.",
+      "seccion": "ia",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacidad",
+        "seguridad ia"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1545,
+      "titulo": "Un juego de adivinar palabras podría ayudar a medir los límites de la IA",
+      "resumen": "Perplexity propone un método basado en un juego de adivinanza de palabras para medir con mayor precisión las capacidades de los modelos de IA de frontera; OpenAI considera que este enfoque podría servir como límite de velocidad para la investigación en IA, aunque revela puntos ciegos en las pruebas actuales.",
+      "por_que_leerlo": "Ofrece una forma novedosa de entender cómo se evalúa realmente el progreso de los modelos de IA más avanzados.",
+      "seccion": "ia",
+      "tags": [
+        "benchmark",
+        "modelos de ia",
+        "evaluacion",
+        "perplexity"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1546,
+      "titulo": "Colombia enfrenta escasez de talento para operar sus nuevos centros de datos",
+      "resumen": "Una encuesta de Uptime Institute halló que el 53% de los operadores de centros de datos reporta escasez de talento especializado, mientras Colombia tramita proyectos de decenas de megavatios sin un estudio oficial que mida cuántos técnicos se necesitan. Vertiv respondió abriendo un centro de formación en Bogotá para sus clientes.",
+      "por_que_leerlo": "Señala un vacío de talento técnico que puede convertirse en oportunidad de negocio en formación y certificación.",
+      "seccion": "investigacion",
+      "tags": [
+        "centros de datos",
+        "talento",
+        "colombia",
+        "infraestructura"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/tecnologia/infraestructura/vertiv-academy-bogota/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1547,
+      "titulo": "La Ley de Rescate deja a las motos eléctricas sin IVA mientras los carros eléctricos pagan hasta 19%",
+      "resumen": "Desde 2027, las motos eléctricas de hasta 500 UVT quedarán exentas de IVA en Colombia, mientras los carros eléctricos seguirán gravados hasta con 19%. La diferencia tributaria redefine el ritmo de crecimiento de ambos mercados de vehículos eléctricos en el país.",
+      "por_que_leerlo": "Da una ventaja tributaria clara para quien piense emprender o invertir en el mercado de motos eléctricas en Colombia.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "vehiculos electricos",
+        "impuestos",
+        "colombia",
+        "motos"
+      ],
+      "fuente": {
+        "nombre": "Portafolio",
+        "url": "https://www.portafolio.co/negocios/vehiculo/del-0-al-19-el-terreno-de-iva-que-le-llevan-las-motos-electricas-a-los-carros-electricos-con-la-ley-de-rescate-509163"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1548,
+      "titulo": "Hallan en León el ámbar más antiguo de la península ibérica, con 300 millones de años",
+      "resumen": "Investigadores identificaron en tres localidades de León el registro de ámbar más antiguo de la península ibérica, con una composición química que recuerda sorprendentemente al ámbar de Sumatra pese a la distancia y el tiempo que los separa. El hallazgo retrocede casi 200 millones de años respecto a los yacimientos de ámbar español más conocidos, del Cretácico.",
+      "por_que_leerlo": "Muestra cómo un hallazgo geológico inesperado puede reescribir la historia química de un material común.",
+      "seccion": "ciencia",
+      "tags": [
+        "paleontologia",
+        "ambar",
+        "geologia",
+        "espana"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1549,
+      "titulo": "Cómo avanzó la conectividad en 2026 en los extremos de Colombia",
+      "resumen": "En 2026 la red llegó a zonas remotas como San Andrés, La Guajira, Puerto Carreño, Quibdó y Leticia, según datos de la CRC y el Dane, aunque persiste una brecha de uso que la sola infraestructura no logra cerrar. El informe detalla avances concretos en cobertura por mar, río, selva y desierto.",
+      "por_que_leerlo": "Da una radiografía con datos de dónde está creciendo realmente la conectividad en Colombia y dónde sigue el cuello de botella.",
+      "seccion": "investigacion",
+      "tags": [
+        "conectividad",
+        "colombia",
+        "infraestructura",
+        "telecomunicaciones"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/conectividad/conectividad-en-colombia-2026/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1550,
+      "titulo": "FastAPI ahora soporta MCP para conectar APIs con agentes de IA",
+      "resumen": "FastAPI, uno de los frameworks de Python más usados para crear APIs, añadió soporte nativo para el Protocolo de Contexto de Modelo (MCP) a través de FastMCP, permitiendo exponer endpoints existentes como herramientas que los agentes de IA pueden invocar directamente. La publicación generó alta discusión en Hacker News, con 165 puntos y 41 comentarios.",
+      "por_que_leerlo": "Util para quien construye herramientas o agentes de IA y quiere conectarlos a sus propias APIs sin reescribir codigo.",
+      "seccion": "ia",
+      "tags": [
+        "fastapi",
+        "mcp",
+        "agentes ia",
+        "desarrollo"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1551,
+      "titulo": "Colombia ajustara en 2027 los aportes a seguridad social de la planilla PILA",
+      "resumen": "El Gobierno colombiano anuncio cambios en las reglas de la Planilla Integrada de Liquidacion de Aportes (PILA) a partir de 2027, que modifican como se calculan los aportes a salud y seguridad social de trabajadores y empleadores.",
+      "por_que_leerlo": "Si tienes empleados en Colombia, necesitas saber como cambiaran tus costos de nomina el proximo ano.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "pila",
+        "nomina",
+        "seguridad social",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/pago-de-planilla-pila-cambia-en-colombia-en-2027-gobierno-de-la-espriella-revela-cuanto-pagaran-los-trabajadores/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
+      "id": 1552,
+      "titulo": "Burbujas de aire antartico muestran un desfase de 500 anos entre temperatura y CO2 en calentamientos pasados",
+      "resumen": "Un estudio liderado por el CNRS, basado en nucleos de hielo antartico, hallo que durante las grandes desglaciaciones del pasado pasaron en promedio 500 anos entre el pico de temperatura y el pico de CO2 atmosferico; los autores aclaran que esto no pone en duda el rol del CO2 en el calentamiento actual de origen humano, sino que revela como los reservorios naturales de carbono siguieron respondiendo durante siglos.",
+      "por_que_leerlo": "Aporta evidencia directa sobre la dinamica climatica pasada, util para entender con datos un tema que suele discutirse mas con opiniones que con hechos.",
+      "seccion": "ciencia",
+      "tags": [
+        "clima",
+        "co2",
+        "hielo antartico",
+        "evidencia cientifica"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-28",
+      "added_date": "2026-12-28 21:27",
+      "auto_generated": true
+    },
+    {
       "id": 1530,
       "titulo": "McKinsey identifica una oportunidad de negocio de US$60.000 millones en Colombia",
       "resumen": "Un analisis de McKinsey senala que Colombia podria capturar hasta US$60.000 millones en nuevo valor economico si desarrolla sectores clave identificados en el estudio. El informe plantea estas industrias como el mayor potencial de crecimiento del pais en los proximos anos.",
