@@ -44,9 +44,124 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-27"
+    "ultima_actualizacion": "2026-12-28"
   },
   "lecturas": [
+    {
+      "id": 1530,
+      "titulo": "McKinsey identifica una oportunidad de negocio de US$60.000 millones en Colombia",
+      "resumen": "Un analisis de McKinsey senala que Colombia podria capturar hasta US$60.000 millones en nuevo valor economico si desarrolla sectores clave identificados en el estudio. El informe plantea estas industrias como el mayor potencial de crecimiento del pais en los proximos anos.",
+      "por_que_leerlo": "Da pistas concretas de en que sectores podria haber demanda y capital para emprender en Colombia.",
+      "seccion": "oportunidades",
+      "tags": [
+        "colombia",
+        "mckinsey",
+        "sectores",
+        "oportunidad de negocio"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/colombia-tendria-una-oportunidad-de-negocio-de-us60-000-millones-estos-son-los-sectores-clave/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-27",
+      "added_date": "2026-12-28 02:40",
+      "auto_generated": true
+    },
+    {
+      "id": 1531,
+      "titulo": "Los chips de IA de Nvidia ya consumen entre 6% y 9% de la capacidad mundial de litografia EUV",
+      "resumen": "Un analisis de Epoch AI muestra que la fabricacion de chips de Nvidia para IA pasa de usar apenas 1% de la capacidad global de litografia EUV en 2023 a entre 6% y 9% en la actualidad. El dato ilustra cuanto esta presionando el boom de la IA a la cadena de suministro de semiconductores.",
+      "por_que_leerlo": "Una cifra concreta que explica por que la demanda de IA esta tensionando la produccion mundial de chips.",
+      "seccion": "tecnologia",
+      "tags": [
+        "nvidia",
+        "semiconductores",
+        "ia",
+        "manufactura"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-27",
+      "added_date": "2026-12-28 02:40",
+      "auto_generated": true
+    },
+    {
+      "id": 1532,
+      "titulo": "Google limita a Gemini para evitar que debilite sistemas de cifrado",
+      "resumen": "Google anuncio nuevas restricciones en su modelo Gemini para impedir que la IA ayude a debilitar algoritmos de criptografia, una decision dificil porque limita las capacidades del modelo en nombre de la seguridad. La medida refleja la tension entre potenciar la IA y evitar que se use para romper sistemas de seguridad digital.",
+      "por_que_leerlo": "Muestra como los laboratorios de IA empiezan a poner barreras tecnicas concretas frente a riesgos de seguridad informatica.",
+      "seccion": "ia",
+      "tags": [
+        "ia",
+        "criptografia",
+        "seguridad",
+        "google"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-27",
+      "added_date": "2026-12-28 02:40",
+      "auto_generated": true
+    },
+    {
+      "id": 1533,
+      "titulo": "Un nuevo algoritmo acelera el analisis de archivos JSON usando GPUs",
+      "resumen": "Un desarrollador publico un metodo para procesar (parsear) archivos JSON aprovechando el paralelismo de las tarjetas graficas en lugar del procesador tradicional, lo que promete ganancias de velocidad significativas. El proyecto genero fuerte debate tecnico en la comunidad, con casi 90 comentarios y 470 votos en Hacker News.",
+      "por_que_leerlo": "Util para quien construye herramientas de software y quiere exprimir mas rendimiento de sus sistemas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "gpu",
+        "json",
+        "ingenieria de software",
+        "rendimiento"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "http://chunkofcoal.com/posts/gpu-json/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 8,
+      "interes_score": 7,
+      "fecha": "2026-12-27",
+      "added_date": "2026-12-28 02:40",
+      "auto_generated": true
+    },
+    {
+      "id": 1534,
+      "titulo": "Rusia planea instalar centros de datos dentro de minas de carbon en el Artico",
+      "resumen": "Vladimir Putin respaldo publicamente la idea de convertir minas de carbon en el Artico ruso en centros de datos subterraneos e invito a empresas tecnologicas estadounidenses a participar. Por ahora solo hay respaldo politico y un programa en preparacion, sin presupuesto, calendario ni empresas confirmadas.",
+      "por_que_leerlo": "Una apuesta de infraestructura poco convencional que conecta energia, geopolitica y la carrera global por capacidad de computo.",
+      "seccion": "tecnologia",
+      "tags": [
+        "centros de datos",
+        "rusia",
+        "energia",
+        "infraestructura"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-27",
+      "added_date": "2026-12-28 02:40",
+      "auto_generated": true
+    },
     {
       "id": 1519,
       "titulo": "Kapital, fintech colombiana, capta US$80 millones de Fasanara para pymes",

@@ -6,7 +6,47 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre inteligencia artificial, oportunidades de negocio, emprendimiento, investigacion, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:18:52 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:40:05 -0000</lastBuildDate>
+    <item>
+      <title>McKinsey identifica una oportunidad de negocio de US$60.000 millones en Colombia</title>
+      <link>https://www.valoraanalitik.com/colombia-tendria-una-oportunidad-de-negocio-de-us60-000-millones-estos-son-los-sectores-clave/</link>
+      <guid isPermaLink="false">lalupa-lectura-1530</guid>
+      <pubDate>Mon, 28 Dec 2026 02:40:00 -0000</pubDate>
+      <category>Oportunidades</category>
+      <description>Un analisis de McKinsey senala que Colombia podria capturar hasta US$60.000 millones en nuevo valor economico si desarrolla sectores clave identificados en el estudio. El informe plantea estas industrias como el mayor potencial de crecimiento del pais en los proximos anos. Por que leerlo: Da pistas concretas de en que sectores podria haber demanda y capital para emprender en Colombia. (Valora Analitik, 5 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Los chips de IA de Nvidia ya consumen entre 6% y 9% de la capacidad mundial de litografia EUV</title>
+      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+      <guid isPermaLink="false">lalupa-lectura-1531</guid>
+      <pubDate>Mon, 28 Dec 2026 02:40:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un analisis de Epoch AI muestra que la fabricacion de chips de Nvidia para IA pasa de usar apenas 1% de la capacidad global de litografia EUV en 2023 a entre 6% y 9% en la actualidad. El dato ilustra cuanto esta presionando el boom de la IA a la cadena de suministro de semiconductores. Por que leerlo: Una cifra concreta que explica por que la demanda de IA esta tensionando la produccion mundial de chips. (Hacker News, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Google limita a Gemini para evitar que debilite sistemas de cifrado</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <guid isPermaLink="false">lalupa-lectura-1532</guid>
+      <pubDate>Mon, 28 Dec 2026 02:40:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Google anuncio nuevas restricciones en su modelo Gemini para impedir que la IA ayude a debilitar algoritmos de criptografia, una decision dificil porque limita las capacidades del modelo en nombre de la seguridad. La medida refleja la tension entre potenciar la IA y evitar que se use para romper sistemas de seguridad digital. Por que leerlo: Muestra como los laboratorios de IA empiezan a poner barreras tecnicas concretas frente a riesgos de seguridad informatica. (TechCrunch, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Un nuevo algoritmo acelera el analisis de archivos JSON usando GPUs</title>
+      <link>http://chunkofcoal.com/posts/gpu-json/</link>
+      <guid isPermaLink="false">lalupa-lectura-1533</guid>
+      <pubDate>Mon, 28 Dec 2026 02:40:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Un desarrollador publico un metodo para procesar (parsear) archivos JSON aprovechando el paralelismo de las tarjetas graficas en lugar del procesador tradicional, lo que promete ganancias de velocidad significativas. El proyecto genero fuerte debate tecnico en la comunidad, con casi 90 comentarios y 470 votos en Hacker News. Por que leerlo: Util para quien construye herramientas de software y quiere exprimir mas rendimiento de sus sistemas. (Hacker News, 8 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Rusia planea instalar centros de datos dentro de minas de carbon en el Artico</title>
+      <link>https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico</link>
+      <guid isPermaLink="false">lalupa-lectura-1534</guid>
+      <pubDate>Mon, 28 Dec 2026 02:40:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Vladimir Putin respaldo publicamente la idea de convertir minas de carbon en el Artico ruso en centros de datos subterraneos e invito a empresas tecnologicas estadounidenses a participar. Por ahora solo hay respaldo politico y un programa en preparacion, sin presupuesto, calendario ni empresas confirmadas. Por que leerlo: Una apuesta de infraestructura poco convencional que conecta energia, geopolitica y la carrera global por capacidad de computo. (Xataka, 4 min, interes 7/10)</description>
+    </item>
     <item>
       <title>Kapital, fintech colombiana, capta US$80 millones de Fasanara para pymes</title>
       <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOQnowMkJpSTlQV2F0VUhHb1ZYRVpycFphV0JZOWRLQi1kYXpFcFJCMHFmNjd3ZWdrOTNsZWh0VWZ2YUF1Q0ZuUEltM3U1ZWN2VmhBVTI3R2FVMC1pUDlGZXdNeTdGNGRWTVo3NFFBaC03MGNLZWh4MkVXSms0Rm9WbGZSbnR2WGZJbDltN3ZuOXM?oc=5</link>
@@ -446,46 +486,6 @@
       <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
       <category>Tecnología</category>
       <description>El SEPE sufrió en 2021 un ransomware y solo recibió un apercibimiento pese a que la ley española prevé multas de hasta 20 millones de euros o 4% de la facturación por fallas de seguridad. En 2024 algo similar ocurrió con France Travail en Francia, lo que evidencia una brecha entre el castigo legal teórico y lo que realmente aplican los reguladores de protección de datos. Por que leerlo: Para entender qué pasa en la práctica si tu empresa sufre un ciberataque, más allá de lo que dice la ley en el papel. (Xataka, 6 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>La inversión inmobiliaria en España bate récord con más de 16.300 millones de euros en 2026</title>
-      <link>https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones</link>
-      <guid isPermaLink="false">lalupa-lectura-1477</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Entre enero y septiembre de 2026, la inversión inmobiliaria registrada en España superó los 16.300 millones de euros, un 25% más que en el mismo período de 2025, según la consultora CBRE, marcando un máximo histórico. El reporte apunta al ladrillo como el refugio preferido de las grandes fortunas ante la incertidumbre en otros mercados. Por que leerlo: Datos concretos sobre hacia dónde está migrando el capital de los grandes inversores en tiempos de incertidumbre económica. (Xataka, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Un tribunal holandés prohíbe la venta de las gafas inteligentes de Meta por violar la privacidad</title>
-      <link>https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad</link>
-      <guid isPermaLink="false">lalupa-lectura-1478</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un tribunal de Ámsterdam ordenó de forma cautelar a Meta detener la comercialización de sus gafas inteligentes, incluidos los modelos propios y los desarrollados con Ray-Ban y Oakley, al considerar que vulneran normas de privacidad. Un segundo fallo, impulsado por una asociación de consumidores, refuerza la decisión y sienta un precedente regulatorio para dispositivos con cámaras e IA integradas. Por que leerlo: Anticipa cómo los reguladores europeos podrían frenar productos de hardware con IA que graban a terceros sin su consentimiento. (Xataka, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Qué inversiones reducen el impuesto de renta en Colombia</title>
-      <link>https://www.larepublica.co/finanzas/las-inversiones-que-generan-beneficios-tributarios-4554108</link>
-      <guid isPermaLink="false">lalupa-lectura-1479</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>Los aportes a fondos de pensiones voluntarias, seguros privados de pensión y cuentas de Ahorro para el Fomento a la Construcción (AFC) permiten a las personas naturales descontar parte de su ingreso gravable. Son vehículos que combinan ahorro de largo plazo con beneficios tributarios reconocidos por la ley colombiana. Por que leerlo: Te muestra qué productos financieros puedes usar antes de fin de año para pagar menos impuesto de renta. (La Republica, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Empresa colombiana de calzado con casi 90 años de historia desfila en una pasarela de París</title>
-      <link>https://www.valoraanalitik.com/empresa-colombiana-de-casi-90-anos-llego-a-una-de-las-pasarelas-mas-importantes-de-paris-plan-de-expansion-para-2027/</link>
-      <guid isPermaLink="false">lalupa-lectura-1480</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Emprendimiento</category>
-      <description>La compañía, que fabrica calzado en Colombia desde hace casi nueve décadas, presentó su colección en una de las pasarelas más relevantes de la moda en París y anunció un plan de expansión para 2027 enfocado en generar empleo y crecer en nuevos mercados. Por que leerlo: Es un caso real de cómo una pyme colombiana tradicional logra visibilidad internacional y traza una ruta de expansión. (Valora Analitik, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Banco Caja Social y Colmena Seguros reportan acceso no autorizado a datos de clientes</title>
-      <link>https://www.valoraanalitik.com/tras-hackeo-banco-caja-social-y-colmena-seguros-revelan-acciones-para-proteger-informacion-de-clientes/</link>
-      <guid isPermaLink="false">lalupa-lectura-1481</guid>
-      <pubDate>Sat, 26 Dec 2026 02:47:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Un acceso indebido a bases de datos activó los protocolos de seguridad y contingencia de ambas entidades financieras colombianas, que ya informaron las medidas tomadas para proteger la información de sus clientes. Por que leerlo: Es un nuevo caso de brecha de datos en el sector financiero colombiano que conviene monitorear si usas estos servicios. (Valora Analitik, 3 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>
