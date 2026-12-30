@@ -44,9 +44,285 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2026-12-29"
+    "ultima_actualizacion": "2026-12-30"
   },
   "lecturas": [
+    {
+      "id": 1575,
+      "titulo": "Los embalses de Colombia caen al 70,8% mientras las térmicas no cumplen la generación exigida",
+      "resumen": "Según XM, los embalses del país bajaron al 72,2% de su capacidad útil el 22 de diciembre de 2026 y siguieron cayendo hasta el 70,8%. Las plantas térmicas solo cumplieron la generación mínima exigida en 19 de los últimos 107 días, lo que eleva el riesgo de racionamiento ante un eventual fenómeno de El Niño.",
+      "por_que_leerlo": "Para entender el riesgo real de desabastecimiento eléctrico en Colombia y cómo podría afectar costos de energía para negocios y hogares.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energia",
+        "embalses",
+        "colombia",
+        "el nino"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/micrositios-tic/impacto-eco/embalses-colombia-generacion-termica-nino/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2026-12-30",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1576,
+      "titulo": "La nueva Ley de Rescate podría hacer que Colombia 'pierda' CDT y cheques sin cobrar tras tres años",
+      "resumen": "La Ley de Rescate Económico, sancionada por el presidente De la Espriella, ordena trasladar a un fondo de la rama judicial los CDT, cheques y dividendos que lleven más de tres años sin ser cobrados por sus dueños. La norma no establece con claridad el mecanismo para que los titulares puedan reclamar después ese dinero.",
+      "por_que_leerlo": "Para revisar tus propios CDT y cuentas inactivas antes de que una nueva ley traslade ese dinero a un fondo estatal sin un camino claro de devolución.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "finanzas personales",
+        "cdt",
+        "ley colombia",
+        "ahorro"
+      ],
+      "fuente": {
+        "nombre": "Bloomberg Linea",
+        "url": "https://www.bloomberglinea.com/latinoamerica/colombia/cdt-que-por-tres-anos-no-se-cobren-podrian-perderse-de-la-espriella-sanciono-polemica-ley/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1577,
+      "titulo": "Un estudio de Cornell halla más de 128.000 citas científicas inventadas por IA en un año",
+      "resumen": "Investigadores de Cornell auditaron 111 millones de referencias en 2,5 millones de artículos de cuatro repositorios y estimaron 128.193 citas fabricadas con IA durante 2025, según un estudio publicado en Nature el 23 de diciembre de 2026. El hallazgo muestra que la IA generativa ya está contaminando la literatura académica a gran escala.",
+      "por_que_leerlo": "Pone una cifra exacta al riesgo de usar IA generativa sin verificación en trabajos de investigación o negocios.",
+      "seccion": "ia",
+      "tags": [
+        "inteligencia artificial",
+        "citas falsas",
+        "investigacion cientifica",
+        "integridad academica"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/innovacion/citas-inventadas-ia-literatura-cientifica/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1578,
+      "titulo": "ConfusedTCP: una falla permite corromper memoria del kernel de Linux de forma remota",
+      "resumen": "Investigadores reportaron una vulnerabilidad llamada ConfusedTCP que permite corromper la memoria del kernel de Linux de forma remota en configuraciones por defecto, según un aviso publicado en la lista de seguridad Openwall. La discusión en Hacker News acumuló 168 puntos y 29 comentarios por la gravedad del hallazgo.",
+      "por_que_leerlo": "Alerta temprana sobre una falla crítica que puede afectar servidores Linux expuestos directamente a internet.",
+      "seccion": "tecnologia",
+      "tags": [
+        "seguridad informatica",
+        "linux",
+        "kernel",
+        "vulnerabilidad"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1579,
+      "titulo": "Un creador controla una impresora 3D por voz usando IA generativa",
+      "resumen": "Usando Skydive, la herramienta de voz de OpenAI, el desarrollador Simon Willison controló Bambu Studio en su Mac para modelar objetos describiéndolos en voz alta, y el sistema generó el diseño y lo envió directamente a la impresora 3D. El experimento muestra cómo los modelos de lenguaje ya conectan voz, diseño generativo y manufactura física en un solo flujo de trabajo.",
+      "por_que_leerlo": "Para ver un ejemplo concreto y replicable de cómo la IA generativa puede automatizar el diseño y la fabricación física desde una simple instrucción de voz.",
+      "seccion": "ia",
+      "tags": [
+        "ia generativa",
+        "impresion 3d",
+        "openai",
+        "automatizacion"
+      ],
+      "fuente": {
+        "nombre": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-30",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1580,
+      "titulo": "Cinco proyectos colombianos muestran usos creativos de la inteligencia artificial",
+      "resumen": "Creadores colombianos usan IA para construir un videojuego que recrea Bogotá, un recorrido peatonal en 3D, una muñeca inspirada en la cultura vallenata y dos producciones audiovisuales. Los casos ilustran cómo la IA generativa ya se aplica a proyectos culturales y de entretenimiento locales, más allá de las grandes empresas tecnológicas.",
+      "por_que_leerlo": "Para inspirarte con ejemplos reales y locales de cómo convertir la IA generativa en productos digitales concretos.",
+      "seccion": "ia",
+      "tags": [
+        "ia generativa",
+        "colombia",
+        "proyectos digitales",
+        "videojuegos"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/inteligencia-artificial/bogotown-proyectos-colombianos-inteligencia-artificial/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1581,
+      "titulo": "Una IA convierte escaneos de rocas en modelos 3D con mucho menos trabajo manual",
+      "resumen": "Investigadores de Skoltech entrenaron una red neuronal con aprendizaje no supervisado para construir modelos digitales tridimensionales de núcleos de roca usados en perforación, reduciendo drásticamente el etiquetado manual de datos que antes era obligatorio. El método solo requiere intervención de expertos en la etapa final y sobre una pequeña fracción de los datos.",
+      "por_que_leerlo": "Para ver cómo el aprendizaje no supervisado puede recortar costos de trabajo manual en industrias de ingeniería y ciencias de la tierra.",
+      "seccion": "ia",
+      "tags": [
+        "inteligencia artificial",
+        "geologia",
+        "automatizacion",
+        "aprendizaje no supervisado"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1582,
+      "titulo": "El CEO de XPeng prevé que sus robots humanoides sean más rentables que sus autos",
+      "resumen": "He Xiaopeng, fundador y CEO de la automotriz china XPeng, dijo a TechCrunch que espera que el negocio de robótica humanoide de la empresa genere más utilidades que su negocio automotriz dentro de tres a cuatro años. La declaración refleja cómo fabricantes de vehículos eléctricos están apostando a la robótica impulsada por IA como su próximo gran negocio.",
+      "por_que_leerlo": "Para entender hacia dónde están moviendo su apuesta de crecimiento las grandes automotrices eléctricas chinas.",
+      "seccion": "tecnologia",
+      "tags": [
+        "robotica",
+        "xpeng",
+        "ia",
+        "vehiculos electricos"
+      ],
+      "fuente": {
+        "nombre": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1583,
+      "titulo": "10 empresas concentran el 40% de las exportaciones de Colombia",
+      "resumen": "Ecopetrol se mantiene al frente del ranking de exportadores colombianos, pero el sector de metales preciosos gana protagonismo entre las compañías con mayores saltos recientes. El listado muestra que una decena de firmas explica casi la mitad de las ventas externas del país.",
+      "por_que_leerlo": "Da una radiografía concreta de quién domina el comercio exterior colombiano y hacia dónde se mueve la demanda.",
+      "seccion": "investigacion",
+      "tags": [
+        "exportaciones",
+        "colombia",
+        "comercio exterior",
+        "concentracion economica"
+      ],
+      "fuente": {
+        "nombre": "Portafolio",
+        "url": "https://www.portafolio.co/negocios/comercio/10-empresas-concentran-el-40-de-las-exportaciones-de-colombia-estas-registraron-los-mayores-saltos-509228"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1584,
+      "titulo": "El calentamiento global altera la composición del carbono orgánico del suelo",
+      "resumen": "Una síntesis global de experimentos de campo con calentamiento artificial, publicada en PNAS, encontró que el cambio climático puede modificar la composición del carbono orgánico del suelo aunque las reservas totales casi no varíen. El hallazgo sugiere riesgos no capturados por los modelos climáticos que solo miden la cantidad total de carbono almacenado.",
+      "por_que_leerlo": "Revela un mecanismo poco conocido por el que el calentamiento puede afectar la capacidad de los suelos para retener carbono.",
+      "seccion": "ciencia",
+      "tags": [
+        "cambio climatico",
+        "suelo",
+        "carbono",
+        "ciencia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1585,
+      "titulo": "La cuenca de Wilkes: el gigante de hielo antártico que podría elevar varios metros el nivel del mar",
+      "resumen": "Bajo hasta tres kilómetros de hielo en la Antártida oriental se esconde la cuenca subglacial de Wilkes, una de las regiones menos exploradas del planeta y especialmente vulnerable al cambio climático. Los científicos advierten que su eventual deshielo podría elevar el nivel del mar en varios metros.",
+      "por_que_leerlo": "Dimensiona un riesgo climático de gran escala que pocas veces se cubre fuera de círculos científicos especializados.",
+      "seccion": "ciencia",
+      "tags": [
+        "antartida",
+        "cambio climatico",
+        "nivel del mar",
+        "glaciologia"
+      ],
+      "fuente": {
+        "nombre": "The Conversation",
+        "url": "https://theconversation.com/el-desconocido-gigante-de-hielo-antartico-cuya-fusion-podria-elevar-varios-metros-el-nivel-del-mar-299201"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
+    {
+      "id": 1586,
+      "titulo": "Europe's Electricity Live: un panel en tiempo real del consumo eléctrico europeo",
+      "resumen": "El sitio 380kv.eu ofrece visualización en vivo de la generación y el consumo eléctrico en distintos países europeos, mostrando la mezcla de fuentes de energía en tiempo real. La publicación ganó fuerte tracción en Hacker News con más de 600 puntos y 248 comentarios.",
+      "por_que_leerlo": "Una herramienta práctica para entender en tiempo real cómo funciona la red eléctrica y la transición energética en Europa.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energia",
+        "electricidad",
+        "datos abiertos",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://380kv.eu/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-29",
+      "added_date": "2026-12-30 03:17",
+      "auto_generated": true
+    },
     {
       "id": 1559,
       "titulo": "Colombia destina recursos para evaluar viabilidad de pequeños reactores nucleares en el Eje Cafetero",

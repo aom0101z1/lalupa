@@ -6,7 +6,103 @@
     <atom:link href="https://lalupa.com.co/feed-lecturas.xml" rel="self" type="application/rss+xml"/>
     <description>Pocas lecturas al dia sobre inteligencia artificial, oportunidades de negocio, emprendimiento, investigacion, ciencia y tecnologia, elegidas por interes y resumidas en espanol, con su fuente.</description>
     <language>es-co</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:35:47 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:17:12 -0000</lastBuildDate>
+    <item>
+      <title>Los embalses de Colombia caen al 70,8% mientras las térmicas no cumplen la generación exigida</title>
+      <link>https://impactotic.co/micrositios-tic/impacto-eco/embalses-colombia-generacion-termica-nino/</link>
+      <guid isPermaLink="false">lalupa-lectura-1575</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Según XM, los embalses del país bajaron al 72,2% de su capacidad útil el 22 de diciembre de 2026 y siguieron cayendo hasta el 70,8%. Las plantas térmicas solo cumplieron la generación mínima exigida en 19 de los últimos 107 días, lo que eleva el riesgo de racionamiento ante un eventual fenómeno de El Niño. Por que leerlo: Para entender el riesgo real de desabastecimiento eléctrico en Colombia y cómo podría afectar costos de energía para negocios y hogares. (Impacto TIC, 3 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>La nueva Ley de Rescate podría hacer que Colombia 'pierda' CDT y cheques sin cobrar tras tres años</title>
+      <link>https://www.bloomberglinea.com/latinoamerica/colombia/cdt-que-por-tres-anos-no-se-cobren-podrian-perderse-de-la-espriella-sanciono-polemica-ley/</link>
+      <guid isPermaLink="false">lalupa-lectura-1576</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Emprendimiento</category>
+      <description>La Ley de Rescate Económico, sancionada por el presidente De la Espriella, ordena trasladar a un fondo de la rama judicial los CDT, cheques y dividendos que lleven más de tres años sin ser cobrados por sus dueños. La norma no establece con claridad el mecanismo para que los titulares puedan reclamar después ese dinero. Por que leerlo: Para revisar tus propios CDT y cuentas inactivas antes de que una nueva ley traslade ese dinero a un fondo estatal sin un camino claro de devolución. (Bloomberg Linea, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un estudio de Cornell halla más de 128.000 citas científicas inventadas por IA en un año</title>
+      <link>https://impactotic.co/innovacion/citas-inventadas-ia-literatura-cientifica/</link>
+      <guid isPermaLink="false">lalupa-lectura-1577</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Investigadores de Cornell auditaron 111 millones de referencias en 2,5 millones de artículos de cuatro repositorios y estimaron 128.193 citas fabricadas con IA durante 2025, según un estudio publicado en Nature el 23 de diciembre de 2026. El hallazgo muestra que la IA generativa ya está contaminando la literatura académica a gran escala. Por que leerlo: Pone una cifra exacta al riesgo de usar IA generativa sin verificación en trabajos de investigación o negocios. (Impacto TIC, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>ConfusedTCP: una falla permite corromper memoria del kernel de Linux de forma remota</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <guid isPermaLink="false">lalupa-lectura-1578</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>Investigadores reportaron una vulnerabilidad llamada ConfusedTCP que permite corromper la memoria del kernel de Linux de forma remota en configuraciones por defecto, según un aviso publicado en la lista de seguridad Openwall. La discusión en Hacker News acumuló 168 puntos y 29 comentarios por la gravedad del hallazgo. Por que leerlo: Alerta temprana sobre una falla crítica que puede afectar servidores Linux expuestos directamente a internet. (Hacker News, 4 min, interes 8/10)</description>
+    </item>
+    <item>
+      <title>Un creador controla una impresora 3D por voz usando IA generativa</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid isPermaLink="false">lalupa-lectura-1579</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Usando Skydive, la herramienta de voz de OpenAI, el desarrollador Simon Willison controló Bambu Studio en su Mac para modelar objetos describiéndolos en voz alta, y el sistema generó el diseño y lo envió directamente a la impresora 3D. El experimento muestra cómo los modelos de lenguaje ya conectan voz, diseño generativo y manufactura física en un solo flujo de trabajo. Por que leerlo: Para ver un ejemplo concreto y replicable de cómo la IA generativa puede automatizar el diseño y la fabricación física desde una simple instrucción de voz. (Simon Willison, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Cinco proyectos colombianos muestran usos creativos de la inteligencia artificial</title>
+      <link>https://impactotic.co/inteligencia-artificial/bogotown-proyectos-colombianos-inteligencia-artificial/</link>
+      <guid isPermaLink="false">lalupa-lectura-1580</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Creadores colombianos usan IA para construir un videojuego que recrea Bogotá, un recorrido peatonal en 3D, una muñeca inspirada en la cultura vallenata y dos producciones audiovisuales. Los casos ilustran cómo la IA generativa ya se aplica a proyectos culturales y de entretenimiento locales, más allá de las grandes empresas tecnológicas. Por que leerlo: Para inspirarte con ejemplos reales y locales de cómo convertir la IA generativa en productos digitales concretos. (Impacto TIC, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Una IA convierte escaneos de rocas en modelos 3D con mucho menos trabajo manual</title>
+      <link>https://phys.org/news/2026-12-ai-method-scans-3d-manual.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1581</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Inteligencia Artificial</category>
+      <description>Investigadores de Skoltech entrenaron una red neuronal con aprendizaje no supervisado para construir modelos digitales tridimensionales de núcleos de roca usados en perforación, reduciendo drásticamente el etiquetado manual de datos que antes era obligatorio. El método solo requiere intervención de expertos en la etapa final y sobre una pequeña fracción de los datos. Por que leerlo: Para ver cómo el aprendizaje no supervisado puede recortar costos de trabajo manual en industrias de ingeniería y ciencias de la tierra. (Phys.org, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>El CEO de XPeng prevé que sus robots humanoides sean más rentables que sus autos</title>
+      <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
+      <guid isPermaLink="false">lalupa-lectura-1582</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>He Xiaopeng, fundador y CEO de la automotriz china XPeng, dijo a TechCrunch que espera que el negocio de robótica humanoide de la empresa genere más utilidades que su negocio automotriz dentro de tres a cuatro años. La declaración refleja cómo fabricantes de vehículos eléctricos están apostando a la robótica impulsada por IA como su próximo gran negocio. Por que leerlo: Para entender hacia dónde están moviendo su apuesta de crecimiento las grandes automotrices eléctricas chinas. (TechCrunch, 3 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>10 empresas concentran el 40% de las exportaciones de Colombia</title>
+      <link>https://www.portafolio.co/negocios/comercio/10-empresas-concentran-el-40-de-las-exportaciones-de-colombia-estas-registraron-los-mayores-saltos-509228</link>
+      <guid isPermaLink="false">lalupa-lectura-1583</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Investigación</category>
+      <description>Ecopetrol se mantiene al frente del ranking de exportadores colombianos, pero el sector de metales preciosos gana protagonismo entre las compañías con mayores saltos recientes. El listado muestra que una decena de firmas explica casi la mitad de las ventas externas del país. Por que leerlo: Da una radiografía concreta de quién domina el comercio exterior colombiano y hacia dónde se mueve la demanda. (Portafolio, 4 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>El calentamiento global altera la composición del carbono orgánico del suelo</title>
+      <link>https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html</link>
+      <guid isPermaLink="false">lalupa-lectura-1584</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Una síntesis global de experimentos de campo con calentamiento artificial, publicada en PNAS, encontró que el cambio climático puede modificar la composición del carbono orgánico del suelo aunque las reservas totales casi no varíen. El hallazgo sugiere riesgos no capturados por los modelos climáticos que solo miden la cantidad total de carbono almacenado. Por que leerlo: Revela un mecanismo poco conocido por el que el calentamiento puede afectar la capacidad de los suelos para retener carbono. (Phys.org, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>La cuenca de Wilkes: el gigante de hielo antártico que podría elevar varios metros el nivel del mar</title>
+      <link>https://theconversation.com/el-desconocido-gigante-de-hielo-antartico-cuya-fusion-podria-elevar-varios-metros-el-nivel-del-mar-299201</link>
+      <guid isPermaLink="false">lalupa-lectura-1585</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Ciencia</category>
+      <description>Bajo hasta tres kilómetros de hielo en la Antártida oriental se esconde la cuenca subglacial de Wilkes, una de las regiones menos exploradas del planeta y especialmente vulnerable al cambio climático. Los científicos advierten que su eventual deshielo podría elevar el nivel del mar en varios metros. Por que leerlo: Dimensiona un riesgo climático de gran escala que pocas veces se cubre fuera de círculos científicos especializados. (The Conversation, 5 min, interes 7/10)</description>
+    </item>
+    <item>
+      <title>Europe's Electricity Live: un panel en tiempo real del consumo eléctrico europeo</title>
+      <link>https://380kv.eu/</link>
+      <guid isPermaLink="false">lalupa-lectura-1586</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:00 -0000</pubDate>
+      <category>Tecnología</category>
+      <description>El sitio 380kv.eu ofrece visualización en vivo de la generación y el consumo eléctrico en distintos países europeos, mostrando la mezcla de fuentes de energía en tiempo real. La publicación ganó fuerte tracción en Hacker News con más de 600 puntos y 248 comentarios. Por que leerlo: Una herramienta práctica para entender en tiempo real cómo funciona la red eléctrica y la transición energética en Europa. (Hacker News, 3 min, interes 7/10)</description>
+    </item>
     <item>
       <title>Colombia destina recursos para evaluar viabilidad de pequeños reactores nucleares en el Eje Cafetero</title>
       <link>https://www.valoraanalitik.com/energia-nuclear-en-colombia-aprueban-millonarios-recursos-para-viabilidad-de-pequenos-reactores-en-el-eje-cafetero/</link>
@@ -390,102 +486,6 @@
       <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
       <category>Tecnología</category>
       <description>China repite con los diamantes la estrategia que ya usó con los paneles solares y los autos eléctricos: produce piedras sintéticas en grandes volúmenes y a bajo costo, golpeando al mercado del lujo desde la oferta y la demanda. Los consumidores empiezan a preferir los diamantes de laboratorio frente a los extraídos de minas. Por que leerlo: Es un caso práctico de cómo China escala manufactura para convertir en commodity lo que antes era un bien de lujo, una lección replicable en otras industrias. (Xataka, 5 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Un narcotraficante muy buscado terminó comprando un país de África Occidental</title>
-      <link>https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone</link>
-      <guid isPermaLink="false">lalupa-lectura-1522</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Investigación</category>
-      <description>Una investigación de The Economist documenta cómo un narcotraficante internacional, perseguido por autoridades de varios países, logró capturar el control de facto de un país de África Occidental usando dinero del narcotráfico. El reportaje reconstruye la red financiera y política que hizo posible esta toma de control. Por que leerlo: Expone con evidencia periodística cómo el dinero del crimen organizado puede llegar a controlar un estado entero, una lección sobre economía criminal y seguridad. (Hacker News, 8 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>La mayor revisión científica hasta la fecha identifica qué funciona para reducir el crimen y la violencia</title>
-      <link>https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and</link>
-      <guid isPermaLink="false">lalupa-lectura-1523</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Investigación</category>
-      <description>Investigadores de la Universidad de Maryland realizaron la meta-revisión más grande hasta ahora sobre estrategias para reducir el crimen, evaluando decenas de intervenciones y determinando cuáles cuentan con evidencia sólida de funcionar y cuáles no. Por que leerlo: Ofrece evidencia robusta sobre qué políticas de seguridad realmente reducen el crimen, útil para decisores y emprendedores del sector. (Hacker News, 7 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Arrancar iOS en hardware Android parecía imposible: la IA ayudó a lograrlo</title>
-      <link>https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso</link>
-      <guid isPermaLink="false">lalupa-lectura-1524</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>Pese a compartir la arquitectura ARM, la naturaleza cerrada de iOS (sistema, drivers y bootloader) había impedido portarlo a hardware Android; desarrolladores independientes usaron herramientas de IA para avanzar en esta ingeniería inversa antes inalcanzable. Por que leerlo: Muestra cómo la IA está rompiendo barreras técnicas que llevaban años consideradas imposibles de cruzar. (Xataka, 6 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>La IA podría sumar 5,1% al PIB de América Latina, según un informe</title>
-      <link>https://news.google.com/rss/articles/CBMilwJBVV95cUxNX2FZWlg4MWZjWkZNRVpzVzFiUWk3NmZtcldTcldOV1lVeTFmWUh3RkpOa0RweUpTU0dXVEp1UW5oU3VvUzdXV1E2N1QwWEgxS1Y1M1p0cjR2VmVETW1ZRm4xcmhaSDd3RV91X0NtN3FMZlJ4M2hfWlQyb2d5bnRPUllWclJHdWVEaC0xNU1lNG5SV2Fxdkk1SVlLYmphM1BDblFGZlhLUFd2NFkwVTBSZVQwbTBVT3JUQXhMWDEtYWVKaWtjNjJkOXYyckxmS2xGb3FZZUotTnJkNldUNzRrazE0cjdTdFVHNkw3SHdqZXZ5Q3RSOGlkV3ZaVWVUT3NDODgtM1pzdkxGMGdFb2pWSTJnYUVSMXfSAZwCQVVfeXFMUHkyeU5FVENjcUV1ME85eThCV0oxSzlfVEFFUmg5dzRaNU1qZ3hQc2FRLVgxRFZCUG0tcUNQcE9HbEJ4TWFTTllOeFZtbV9KZXFBMUx2LVRGN0luYkRvc2VHT0lXWTJ3XzczelZPT3pxQzlzNlRjNzhvMXVXN1lwMFFBdDFqVXplZS1FRVZqT014VE9FajQtN2xNSTltOU80dElFMndXWlFwOG1CR0M3MDVkMzUwNW10YWdBbm9hbmZMdnkzTEtYdzVtV0xYcUJ6SHJyV1gzaTVNcUhicGZhTmI3NEsydUFMM2hUQVlyNnBMSjlTZTVQbm1RanE4ZEN4aFRzbXRjVFZ1cjRFTWFWSmNPcHRtaEs5YTMyUEY?oc=5</link>
-      <guid isPermaLink="false">lalupa-lectura-1525</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Investigación</category>
-      <description>Un informe estima que la adopción de inteligencia artificial podría aumentar el PIB de América Latina en un 5,1%, con efectos positivos sobre los salarios y la productividad regional en los próximos años. Por que leerlo: Ofrece una cifra concreta para dimensionar el impacto económico de la IA en la región, útil para evaluar inversión en estas tecnologías. (El Tiempo, 4 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Parques eólicos del Estrecho usan alertas en tiempo real para proteger aves migratorias</title>
-      <link>https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias</link>
-      <guid isPermaLink="false">lalupa-lectura-1526</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Los parques eólicos del Estrecho de Gibraltar implementaron un sistema que detecta en tiempo real la presencia de aves migratorias y detiene temporalmente los aerogeneradores para evitar colisiones. La medida busca reducir el impacto ambiental de la energía eólica sin frenar su despliegue. Por que leerlo: Presenta una solución tecnológica concreta al conflicto entre energías renovables y biodiversidad, aplicable a otros proyectos eólicos. (Xataka, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>El cambio climático está afectando la basura espacial, según un nuevo estudio</title>
-      <link>https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico</link>
-      <guid isPermaLink="false">lalupa-lectura-1527</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Investigadores de la Universidad Sri Venkateswara y un laboratorio nacional hallaron que el cambio climático altera la atmósfera superior terrestre, modificando el comportamiento y la persistencia de los desechos espaciales en órbita. Por que leerlo: Revela una conexión inesperada entre el clima y el espacio que explica un riesgo creciente para satélites y futuras misiones. (Xataka, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>Cofundador de Prometheus: el mundo físico será el gran cuello de botella de la IA</title>
-      <link>https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona</link>
-      <guid isPermaLink="false">lalupa-lectura-1528</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>Cristian Bodnar explica que, más allá de los modelos de lenguaje, los 'modelos de mundo' buscan que la IA entienda las leyes físicas y el movimiento, con aplicaciones en simulación, robótica y vehículos autónomos, aunque su desarrollo exige construir y probar en el mundo real para validar que funcionan. Por que leerlo: Una mirada a la próxima frontera de la IA más allá de los chatbots, clave para quien construye productos con inteligencia artificial. (Xataka, 6 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>WhatsApp empieza a blindar sus chats con cifrado resistente a la computación cuántica</title>
-      <link>https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico</link>
-      <guid isPermaLink="false">lalupa-lectura-1529</guid>
-      <pubDate>Sun, 27 Dec 2026 17:18:00 -0000</pubDate>
-      <category>Tecnología</category>
-      <description>Meta anunció el despliegue de criptografía poscuántica híbrida en el cifrado de extremo a extremo de WhatsApp, comenzando por mensajes individuales en móvil y web, en medio de advertencias de la NSA para migrar hacia este tipo de protección. Por que leerlo: Entiende cómo se prepara la mensajería masiva ante la amenaza cuántica y qué implica para la seguridad de tus datos. (Xataka, 5 min, interes 7/10)</description>
-    </item>
-    <item>
-      <title>IA genera una presunta prueba de la hipótesis de Riemann generalizada que nadie entiende del todo</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261220235615.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1509</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>El matemático Levent Alpöge usó inteligencia artificial para producir una prueba de la hipótesis generalizada de Riemann, publicada en más de 17 millones de líneas de código, tras más de 165 años sin solución. Los expertos creen que es muy probable que sea correcta, pero ningún humano la comprende por completo todavía. Por que leerlo: Muestra cómo la IA ya produce resultados matemáticos que superan la capacidad de verificación humana inmediata. (ScienceDaily, 5 min, interes 9/10)</description>
-    </item>
-    <item>
-      <title>Hackers norcoreanos combinarían IA e ingeniería social para robar criptomonedas</title>
-      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
-      <guid isPermaLink="false">lalupa-lectura-1510</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>Antes del hackeo de US$6.300 millones que obligó a Binance a pausar retiros varios días, piratas informáticos norcoreanos ya habían comprometido los computadores de al menos cinco empleados del exchange, apoyados en IA y tácticas de ingeniería social. Por que leerlo: Explica cómo el cibercrimen más sofisticado ya combina IA e ingeniería social para vulnerar grandes exchanges de criptomonedas. (TechCrunch, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Un test de heces basado en bacterias intestinales detecta el 90% de los casos de cáncer colorrectal</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
-      <guid isPermaLink="false">lalupa-lectura-1511</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:00 -0000</pubDate>
-      <category>Ciencia</category>
-      <description>Investigadores descubrieron que diferencias sutiles en la microbiota intestinal permiten identificar cáncer colorrectal con alta precisión; su herramienta de aprendizaje automático detectó el 90% de los casos usando solo muestras de heces. Por que leerlo: Presenta una alternativa de diagnóstico más barata, simple y temprana frente a la colonoscopia tradicional. (ScienceDaily, 4 min, interes 8/10)</description>
-    </item>
-    <item>
-      <title>Los modelos abiertos de IA ya caben en un portátil apenas 11 meses después de ser frontera</title>
-      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <guid isPermaLink="false">lalupa-lectura-1512</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:00 -0000</pubDate>
-      <category>Inteligencia Artificial</category>
-      <description>Según datos de Epoch AI, la brecha de capacidad entre los modelos de frontera y los modelos abiertos que corren en hardware de laptop se cerró a unos 11 meses, frente a periodos mucho más largos en el pasado. Por que leerlo: Da una métrica concreta para saber qué tan rápido se puede acceder a capacidad de punta sin depender de un proveedor cerrado. (Hacker News, 4 min, interes 7/10)</description>
     </item>
   </channel>
 </rss>
