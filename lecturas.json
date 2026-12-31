@@ -48,6 +48,281 @@
   },
   "lecturas": [
     {
+      "id": 1609,
+      "titulo": "La IA dispara la demanda electrica: el centro de datos de Meta en Luisiana triplicaria el consumo de Nueva Orleans",
+      "resumen": "Al inicio de 2026, el nuevo centro de datos de IA de Meta en una zona rural de Luisiana iba a consumir el triple de electricidad al ano que toda la ciudad de Nueva Orleans. Para suplir la demanda del proyecto de US$27.000 millones, la electrica local Entergy planeaba construir tres plantas de gas nuevas.",
+      "por_que_leerlo": "Muestra cuanto esta cambiando la infraestructura energetica de EEUU por la carrera de la IA y que decisiones toman las utilities para responder.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ia",
+        "energia",
+        "centros de datos",
+        "infraestructura"
+      ],
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1610,
+      "titulo": "IA ayuda a disenar imanes mas resistentes para reactores de fusion nuclear mas pequenos",
+      "resumen": "Investigadores del MIT desarrollaron un metodo basado en IA para simular el efecto de defectos microestructurales en los imanes superconductores que permiten construir reactores de fusion mas compactos. La tecnica podria acelerar el diseno de imanes mas potentes y confiables para la proxima generacion de plantas de fusion.",
+      "por_que_leerlo": "Explica como la IA esta resolviendo un cuello de botella tecnico clave para que la energia de fusion sea viable a escala comercial.",
+      "seccion": "tecnologia",
+      "tags": [
+        "fusion nuclear",
+        "inteligencia artificial",
+        "energia",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "MIT News",
+        "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1611,
+      "titulo": "ChatGPT Desktop sigue subiendo codigo local aunque el usuario desactive entrenamiento y analiticas",
+      "resumen": "Una investigacion revela que la aplicacion de escritorio de ChatGPT continua enviando codigo local a los servidores de OpenAI incluso cuando el usuario desactiva las opciones de entrenamiento y analitica. El hallazgo genero fuerte debate en Hacker News, con mas de 800 votos y 300 comentarios.",
+      "por_que_leerlo": "Alerta a cualquiera que use ChatGPT Desktop para programar sobre un riesgo real de privacidad que las opciones de configuracion no resuelven.",
+      "seccion": "tecnologia",
+      "tags": [
+        "privacidad",
+        "chatgpt",
+        "seguridad informatica",
+        "desarrollo"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1612,
+      "titulo": "En 2026 las fusiones y adquisiciones en Colombia cayeron 20% pero duplicaron su tamaño",
+      "resumen": "El año cerró con un 20% menos de operaciones empresariales en Colombia, pero cada una en promedio el doble de grande que en 2025, con cambios de control en Gilinski, Millicom y varias petroleras. El mapa de dueños corporativos del país se reconfiguró significativamente durante el año.",
+      "por_que_leerlo": "Entender quién controla hoy las grandes empresas colombianas y hacia dónde se mueve el capital.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "fusiones y adquisiciones",
+        "colombia",
+        "gilinski",
+        "millicom"
+      ],
+      "fuente": {
+        "nombre": "Portafolio",
+        "url": "https://www.portafolio.co/negocios/empresas/2026-no-trajo-mas-inversion-trajo-nuevos-duenos-gilinski-millicom-petroleras-y-otros-grandes-cambios-de-manos-509344"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 8,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1613,
+      "titulo": "Una idea de un estudiante de posgrado abre un avance clave contra el envejecimiento celular",
+      "resumen": "Investigadores descubrieron moléculas de ADN raras capaces de identificar 'células zombi' (senescentes) vinculadas al envejecimiento y a numerosas enfermedades. El hallazgo, logrado en células de ratón, podría dar paso a terapias que eliminen selectivamente estas células en humanos.",
+      "por_que_leerlo": "Conocer un avance científico real, con evidencia, que podría cambiar el tratamiento de enfermedades asociadas a la edad.",
+      "seccion": "ciencia",
+      "tags": [
+        "envejecimiento",
+        "celulas senescentes",
+        "adn",
+        "medicina"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-30",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1614,
+      "titulo": "La demanda de centros de datos de IA redibuja el mapa energético de España",
+      "resumen": "Un análisis energético muestra que aunque Madrid y Aragón concentran hoy el interés inversor en centros de datos, regiones del norte como Galicia y Asturias reúnen mejores condiciones de terreno, recursos renovables y conexión eléctrica para alimentarlos. La paradoja revela dónde podría moverse la próxima ola de inversión en infraestructura para IA.",
+      "por_que_leerlo": "Entender cómo la demanda energética de la IA está reconfigurando decisiones de inversión e infraestructura en tiempo real.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energia",
+        "centros de datos",
+        "ia",
+        "espana"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 8,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1615,
+      "titulo": "Cientificos reprograman cloroplastos de plantas para fabricar biomateriales y farmacos",
+      "resumen": "La ingenieria genetica de cloroplastos permite insertar varios genes sinteticos a la vez como una sola pieza de ADN, lo que abre la puerta a usar plantas como plataformas de produccion de biomateriales, proteinas de alto valor y farmacos.",
+      "por_que_leerlo": "Presenta una via de biotecnologia vegetal que podria abaratar la produccion de compuestos de alto valor usando plantas en vez de fabricas quimicas.",
+      "seccion": "ciencia",
+      "tags": [
+        "biotecnologia",
+        "plantas",
+        "ingenieria genetica",
+        "farmacos"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1616,
+      "titulo": "Colombia reduce las tarifas del registro mercantil para abrir y renovar empresas en 2027",
+      "resumen": "El Decreto 1990 de 2026 establece tarifas mas progresivas para los registros publicos en Colombia, modificando el cobro para que abrir y renovar un negocio cueste menos a partir de 2027.",
+      "por_que_leerlo": "Da un dato concreto y accionable para cualquiera que este por registrar o renovar su empresa en Colombia el proximo ano.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "emprendimiento",
+        "registro mercantil",
+        "colombia",
+        "regulacion"
+      ],
+      "fuente": {
+        "nombre": "Portafolio",
+        "url": "https://www.portafolio.co/negocios/empresas/abrir-y-renovar-un-negocio-costara-menos-asi-cambia-el-registro-mercantil-para-los-empresarios-en-509370"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1617,
+      "titulo": "Cientificos descifran como las plantas producen mitrafilina, un compuesto raro contra el cancer",
+      "resumen": "Investigadores decodificaron la ruta bioquimica que usan algunas plantas para producir mitrafilina, un compuesto con propiedades anticancerigenas y antiinflamatorias que hasta ahora era dificil de obtener en cantidad. El hallazgo podria permitir producirlo de forma sostenible y a mayor escala.",
+      "por_que_leerlo": "Muestra como entender la bioquimica de una planta puede destrabar la produccion de un farmaco prometedor contra el cancer.",
+      "seccion": "ciencia",
+      "tags": [
+        "cancer",
+        "biotecnologia",
+        "plantas",
+        "medicina"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1618,
+      "titulo": "El mundo sumo 185 nuevos unicornios en 2026, casi todos ligados a la inteligencia artificial",
+      "resumen": "Durante 2026 nacieron 185 nuevas startups valoradas en mas de US$1.000 millones, y la gran mayoria pertenece al sector de inteligencia artificial, segun un recuento de El Ecosistema Startup.",
+      "por_que_leerlo": "Da una cifra concreta para dimensionar cuanto esta concentrando la IA la creacion de valor entre las startups globales.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "unicornios",
+        "startups",
+        "inteligencia artificial",
+        "inversion"
+      ],
+      "fuente": {
+        "nombre": "El Ecosistema Startup",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd1RMWS1aaWtGMmJOdFNxT3hRVjdjU0RRaXJjV09hTm5pRWZtZUY1SVlocVNBZ0Y2RVNOamIzbW80ZjdFNHpsM1dpOHdROXVRVWNqdzRELU5IWUZaVnQxN285VEpDVVVhN1RRdE1SbmRrbGFfRTVqSEMyUms0bjJnWHRNbw?oc=5"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1619,
+      "titulo": "Unsloth lanza Creative Studio para crear imagenes, video y audio con IA local",
+      "resumen": "La nueva herramienta permite generar contenido multimedia usando modelos de inteligencia artificial que corren localmente, sin depender de servicios en la nube ni pagar por API. Ya está disponible como producto listado en Product Hunt.",
+      "por_que_leerlo": "Una herramienta concreta para crear contenido con IA sin depender de la nube ni de costos recurrentes.",
+      "seccion": "ia",
+      "tags": [
+        "ia generativa",
+        "herramientas",
+        "producto local"
+      ],
+      "fuente": {
+        "nombre": "Product Hunt",
+        "url": "https://www.producthunt.com/products/unsloth"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-30",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
+      "id": 1620,
+      "titulo": "El telescopio James Webb halla un anillo inesperado de formación estelar en una galaxia del universo temprano",
+      "resumen": "Astrónomos usando el telescopio James Webb detectaron en RUBIES-166691, una galaxia masiva oscurecida por polvo observada cuando el universo tenía apenas 1.500 millones de años, un anillo externo donde ocurre casi la mitad de su formación estelar, pese a que la mayoría de su masa está concentrada en el centro.",
+      "por_que_leerlo": "Desafía los modelos estándar de cómo se forman las galaxias masivas en las primeras etapas del universo.",
+      "seccion": "ciencia",
+      "tags": [
+        "astronomia",
+        "james webb",
+        "formacion estelar",
+        "galaxias"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2026-12-31",
+      "added_date": "2026-12-31 18:26",
+      "auto_generated": true
+    },
+    {
       "id": 1604,
       "titulo": "Physical Intelligence, startup de IA para robots, alcanza valoración de US$20.600 millones",
       "resumen": "Physical Intelligence, compañía que desarrolla modelos de inteligencia artificial para controlar robots, fue valorada en US$20.600 millones. La cifra la ubica entre las startups de robótica con IA más valiosas del momento.",
