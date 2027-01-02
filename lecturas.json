@@ -48,6 +48,236 @@
   },
   "lecturas": [
     {
+      "id": 1650,
+      "titulo": "Mapas a escala atomica revelan como se emparejan los electrones en un superconductor",
+      "resumen": "Fisicos lograron observar directamente, atomo por atomo, como se forman los pares de electrones que permiten la superconductividad sin perdida de energia. El hallazgo aporta evidencia concreta a un debate abierto sobre el mecanismo de emparejamiento en superconductores que funcionan a temperaturas mas altas de lo usual.",
+      "por_que_leerlo": "Entender este mecanismo es clave para algun dia lograr superconductores que funcionen sin refrigeracion extrema, lo que cambiaria redes electricas y transporte de energia.",
+      "seccion": "ciencia",
+      "tags": [
+        "superconductividad",
+        "fisica",
+        "materiales",
+        "energia"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1651,
+      "titulo": "Hallan 27 millones de toneladas de nanoplasticos 'perdidos' en el Atlantico Norte",
+      "resumen": "Un estudio identifico unas 27 millones de toneladas de nanoplasticos casi invisibles dispersos en el Atlantico Norte, lo que resolveria el misterio de adonde va a parar el plastico oceanico que no se habia podido contabilizar. Los investigadores advierten que estas particulas podrian infiltrarse en toda la cadena alimentaria marina con consecuencias aun poco conocidas.",
+      "por_que_leerlo": "Es el primer dato solido sobre una de las mayores incognitas de la contaminacion oceanica y revela un riesgo ambiental mucho mayor de lo estimado.",
+      "seccion": "ciencia",
+      "tags": [
+        "nanoplasticos",
+        "oceanos",
+        "contaminacion",
+        "medio ambiente"
+      ],
+      "fuente": {
+        "nombre": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1652,
+      "titulo": "Dos estudiantes austriacos hackean una antena Starlink y SpaceX les paga US$100.000 por reportarlo",
+      "resumen": "Georg Felber y Johannes Berndorfer, de la Universidad Técnica de Viena, lograron vulnerar una antena Starlink mediante un cable de red sin tocarla físicamente, revelando una falla de software que había pasado desapercibida para los ingenieros de SpaceX. En vez de explotar el hallazgo, lo reportaron a la compañía, que corrigió el problema y les pagó una recompensa de US$100.000 dentro de su programa de bug bounty.",
+      "por_que_leerlo": "Muestra como funciona el hacking etico y los programas de bug bounty, un modelo real de negocio en seguridad informatica.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "starlink",
+        "bug bounty",
+        "hacking etico"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/espacio/dos-estudiantes-han-conseguido-hackear-antena-starlink-spacex-ha-recompensado-100-000-dolares-contarlo"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1653,
+      "titulo": "Los terminos de uso de Grok reclaman derecho irrevocable a usar y redistribuir tu contenido",
+      "resumen": "Los nuevos terminos de servicio de Grok otorgan a la empresa un derecho irrevocable para usar, reproducir y redistribuir cualquier contenido que los usuarios suban a la plataforma, segun el documento legal publicado. La noticia genero fuerte reaccion en la comunidad tecnologica, superando los 400 puntos y 80 comentarios en Hacker News.",
+      "por_que_leerlo": "Antes de usar Grok para tu negocio o contenido, entiende exactamente que derechos estas cediendo sobre tu propio trabajo.",
+      "seccion": "ia",
+      "tags": [
+        "ia",
+        "terminos de servicio",
+        "grok",
+        "privacidad"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://spacexsi.com/legal/terms-of-service"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 8,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1654,
+      "titulo": "Informe Colcert 2026 detalla las amenazas digitales del ano y 10 riesgos de la IA en Colombia",
+      "resumen": "El reporte anual de Colcert recopila las principales amenazas de ciberseguridad que enfrento Colombia durante 2026, y un documento complementario enumera 10 riesgos especificos del uso de inteligencia artificial en el pais.",
+      "por_que_leerlo": "Ofrece un panorama con cifras reales de los riesgos digitales que cualquier negocio colombiano deberia tener en cuenta para 2027.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "colombia",
+        "inteligencia artificial",
+        "informe"
+      ],
+      "fuente": {
+        "nombre": "Impacto TIC",
+        "url": "https://impactotic.co/ciberseguridad/informe-colcert-2026-amenazas-riesgos-ia/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1655,
+      "titulo": "Blue Origin, la firma espacial de Jeff Bezos, levanta US$10.000 millones",
+      "resumen": "Blue Origin cerro una ronda de financiamiento por US$10.000 millones, una de las mayores captaciones de capital privado en la historia de la industria espacial.",
+      "por_que_leerlo": "Dimensiona cuanto capital privado esta entrando a la carrera espacial comercial frente a rivales como SpaceX.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "espacio",
+        "financiamiento",
+        "blue origin",
+        "capital privado"
+      ],
+      "fuente": {
+        "nombre": "El Ecosistema Startup",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeVVXRjgwN1lKQlluY0gwWWw0Si1WUHhiMlhIcWtlTV95d3dhajNmSXBibVlhSDVRSHBMVDVXdVVjTjJLMWU5TXZoZ1lrQlc1cURCbHZWTHBOdmQ5Zm5LUC1NQi1CTFNaYktuTXBVbUY3ZDJKdU5zWEpYOURDTHVQbFM5T3dMLWV3a2dna2NyVEc?oc=5"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1656,
+      "titulo": "AutoFlight presenta un eVTOL de carga capaz de transportar 2 toneladas en Hong Kong",
+      "resumen": "La compania AutoFlight desarrollo un vehiculo electrico de despegue y aterrizaje vertical (eVTOL) disenado para transportar hasta 2 toneladas de carga, probado en Hong Kong como alternativa de logistica aerea urbana.",
+      "por_que_leerlo": "Ilustra como la movilidad aerea electrica esta pasando del transporte de pasajeros al transporte de carga pesada, un nicho con potencial logistico real.",
+      "seccion": "tecnologia",
+      "tags": [
+        "evtol",
+        "logistica",
+        "drones de carga",
+        "hong kong"
+      ],
+      "fuente": {
+        "nombre": "El Ecosistema Startup",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0ItalJqb05RS2NyNk9peHYtSGs1M2ZMamZzZnZMcklmSGJNLVlrdmtJU3NqOTdzdjRfOXNlZUZVYWsxbXFvb01QOVhQb0NicFBQZGNwN3J5enRvdkhrTlhsWHhpRUdCemoyR3NDUV9Ia000QUZpSkNLc1JoWTV2dUJNQU1zb1J2YkN3WA?oc=5"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2026-12-31",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1657,
+      "titulo": "La paradoja de Buenaventura: un puerto de US$600 millones en una ciudad golpeada por la pobreza",
+      "resumen": "La terminal portuaria de Aguadulce en Buenaventura acumula inversiones por US$600 millones, mientras el municipio sigue marcado por secuelas de un terremoto, la extorsion y la falta de servicios basicos.",
+      "por_que_leerlo": "Expone con datos la brecha entre la inversion privada de gran escala y el desarrollo local en una de las ciudades mas importantes para el comercio exterior colombiano.",
+      "seccion": "investigacion",
+      "tags": [
+        "buenaventura",
+        "puertos",
+        "infraestructura",
+        "colombia"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/cronica-puerto-millonario-ciudad-olvidada-buenaventura/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 6,
+      "interes_score": 7,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1658,
+      "titulo": "Colombia empezara a descontar la pension directamente de los pagos a independientes",
+      "resumen": "Una reforma tributaria en Colombia establece que a los trabajadores independientes se les descontara automaticamente el aporte a pension desde los pagos que reciben por sus servicios, con una fecha especifica de entrada en vigor. El cambio busca mejorar el recaudo de seguridad social entre quienes facturan por cuenta propia.",
+      "por_que_leerlo": "Si facturas como independiente en Colombia, necesitas entender como este cambio reducira tus ingresos netos desde ya.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "pension",
+        "independientes",
+        "colombia",
+        "reforma tributaria"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/a-los-trabajadores-independientes-en-colombia-les-descontaran-pension-en-los-pagos-desde-esta-fecha-aplica/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
+      "id": 1659,
+      "titulo": "Italia apaga la banca online de varios bancos por temor a un ciberataque en el puente de fin de ano",
+      "resumen": "El proveedor informatico CSE suspendio las webs y apps de banca online de numerosas entidades italianas desde el fin de semana hasta el lunes, como medida preventiva ante un posible ciberataque durante el puente festivo. La decision dejo sin acceso a sus cuentas a millones de usuarios durante varios dias.",
+      "por_que_leerlo": "Es un caso real de como la gestion de riesgo en ciberseguridad puede llevar a sacrificar el servicio para blindar sistemas criticos.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "banca",
+        "italia",
+        "ciberataque"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2027-01-02",
+      "added_date": "2027-01-02 17:16",
+      "auto_generated": true
+    },
+    {
       "id": 1640,
       "titulo": "2026, el año en que los agentes de IA encadenaron herramientas, según Simon Willison",
       "resumen": "El desarrollador Simon Willison resume que 2026 consolidó un modelo de negocio para los laboratorios de IA, que llevó a Anthropic a una salida a bolsa valorada en un billón de dólares, y que los agentes se volvieron una categoría de software realmente útil. Ya no sorprende que el 95% del código de un proyecto sea escrito por IA, y la tecnología empezó a transformar matemáticas, criptografía y desarrollo de videojuegos.",
