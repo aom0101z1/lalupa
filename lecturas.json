@@ -44,9 +44,237 @@
     }
   ],
   "estadisticas": {
-    "ultima_actualizacion": "2027-01-01"
+    "ultima_actualizacion": "2027-01-02"
   },
   "lecturas": [
+    {
+      "id": 1640,
+      "titulo": "2026, el año en que los agentes de IA encadenaron herramientas, según Simon Willison",
+      "resumen": "El desarrollador Simon Willison resume que 2026 consolidó un modelo de negocio para los laboratorios de IA, que llevó a Anthropic a una salida a bolsa valorada en un billón de dólares, y que los agentes se volvieron una categoría de software realmente útil. Ya no sorprende que el 95% del código de un proyecto sea escrito por IA, y la tecnología empezó a transformar matemáticas, criptografía y desarrollo de videojuegos.",
+      "por_que_leerlo": "Una lectura condensada de todo lo que cambió de verdad en IA y desarrollo de software durante 2026, útil para decidir hacia dónde apostar en 2027.",
+      "seccion": "ia",
+      "tags": [
+        "ia",
+        "agentes",
+        "desarrollo de software",
+        "anthropic"
+      ],
+      "fuente": {
+        "nombre": "Simon Willison",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 9,
+      "interes_score": 8,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1641,
+      "titulo": "Bacterias comunes pueden alterar el reloj biológico, segun estudio de UC Santa Cruz",
+      "resumen": "Una investigación publicada en Science Advances halló que componentes solubles de bacterias comunes pueden modificar directamente los ritmos circadianos, desplazando el reloj interno de células de mamíferos por varias horas. El hallazgo suma un factor nuevo, junto a la luz y la oscuridad, en la regulación de estos ciclos biológicos.",
+      "por_que_leerlo": "Revela un mecanismo biológico desconocido que conecta la microbiota con el sueño, la energía y la salud general.",
+      "seccion": "ciencia",
+      "tags": [
+        "biologia",
+        "ritmo circadiano",
+        "microbiota",
+        "salud"
+      ],
+      "fuente": {
+        "nombre": "Phys.org",
+        "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1642,
+      "titulo": "Solo el 27% de las startups latinoamericanas financiadas desde 2020 logró una segunda ronda",
+      "resumen": "De 3.032 startups de América Latina que recibieron capital de riesgo desde 2020, apenas el 27% consiguió financiamiento adicional posterior. Expertos señalan que fortalecer el branding se ha vuelto un factor decisivo para destacar ante los inversionistas en un mercado cada vez más competido y exigente.",
+      "por_que_leerlo": "Muestra con un dato concreto qué tan difícil es conseguir una segunda ronda de inversión en la región y qué factor ayuda a lograrlo.",
+      "seccion": "emprendimiento",
+      "tags": [
+        "startups",
+        "venture capital",
+        "branding",
+        "america latina"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/inversion-en-startups-2026-por-que-reforzar-el-branding-es-indispensable-para-conseguir-capital/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 4,
+      "interes_score": 8,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1643,
+      "titulo": "Hackeo expone grabaciones y transcripciones de usuarios del grabador de IA Plaud",
+      "resumen": "Plaud, una de las marcas más populares de grabadoras portátiles con inteligencia artificial, confirmó que un atacante accedió a datos de usuarios, incluyendo grabaciones completas, transcripciones y resúmenes generados por IA de sus conversaciones. La empresa reconoció la violación de datos públicamente tras detectar el acceso no autorizado.",
+      "por_que_leerlo": "Si usas dispositivos de grabación con IA, entiende qué información personal quedó expuesta y qué revisar en tu cuenta.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ciberseguridad",
+        "privacidad",
+        "hardware",
+        "ia"
+      ],
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1644,
+      "titulo": "Burbujas de jabón ayudan a modelar matemáticamente vórtices cuánticos exóticos",
+      "resumen": "Físicos descubrieron que las ecuaciones que describen el flujo de una solución jabonosa alrededor de un obstáculo coinciden con el comportamiento de vórtices cuánticos exóticos. El hallazgo ofrece una forma visual y accesible de estudiar fenómenos cuánticos complejos usando un sistema macroscópico fácil de reproducir.",
+      "por_que_leerlo": "Una manera sorprendente de visualizar fisica cuantica compleja con un experimento casero de jabón y agua.",
+      "seccion": "ciencia",
+      "tags": [
+        "fisica cuantica",
+        "ciencia",
+        "experimentos"
+      ],
+      "fuente": {
+        "nombre": "Ars Technica",
+        "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 4,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1645,
+      "titulo": "Alemania necesitará hasta 25,3 GW de nuevas centrales de gas para abandonar el carbón",
+      "resumen": "Tras cerrar sus plantas nucleares en 2023 y liderar Europa en eólica y solar, Alemania busca ahora despedirse definitivamente del carbón. El plan exige construir hasta 25,3 GW en nuevas centrales de gas para respaldar la red cuando las renovables no generan suficiente.",
+      "por_que_leerlo": "Muestra con cifras concretas el costo real de una gran transición energética lejos de los combustibles fósiles.",
+      "seccion": "tecnologia",
+      "tags": [
+        "energia",
+        "transicion energetica",
+        "gas natural",
+        "alemania"
+      ],
+      "fuente": {
+        "nombre": "Xataka",
+        "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1646,
+      "titulo": "Travis CI anuncia el cierre de su servicio de integración continua para julio de 2027",
+      "resumen": "La empresa notificó a sus clientes que descontinuará Travis CI citando cambios significativos en el panorama competitivo de las herramientas de integración y entrega continua. El aviso llega tras años de uso extendido en proyectos de código abierto y empresas.",
+      "por_que_leerlo": "Si tu equipo usa Travis CI, es el momento de planear la migración antes de quedarte sin servicio.",
+      "seccion": "tecnologia",
+      "tags": [
+        "ci/cd",
+        "desarrollo de software",
+        "herramientas"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51150413"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1647,
+      "titulo": "Microsoft lanza TRELLIS.3, modelo de IA para generar objetos 3D de alta calidad",
+      "resumen": "TRELLIS.3 es la nueva versión de un proyecto de investigación de Microsoft para generar modelos 3D con inteligencia artificial a partir de otras entradas. La publicación acumuló más de 700 puntos y cientos de comentarios en Hacker News, señal del fuerte interés que despertó entre desarrolladores.",
+      "por_que_leerlo": "Una herramienta que puede acelerar la creación de activos 3D para videojuegos, productos o prototipos usando IA.",
+      "seccion": "ia",
+      "tags": [
+        "ia",
+        "modelos 3d",
+        "microsoft",
+        "generacion de contenido"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://microsoft.github.io/TRELLIS.3/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 3,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1648,
+      "titulo": "Quién domina el mercado mundial de cobre, litio y cobalto",
+      "resumen": "Las reservas, la extracción y las exportaciones de minerales críticos como litio, cobalto y cobre están concentradas en un grupo reducido de países, lo que genera riesgos de suministro para las cadenas industriales y tecnológicas globales. El informe señala los retos que esto plantea para el comercio internacional y la seguridad energética.",
+      "por_que_leerlo": "Entender quién controla estos minerales ayuda a anticipar riesgos de suministro para los sectores de energía y tecnología que dependen de ellos.",
+      "seccion": "investigacion",
+      "tags": [
+        "minerales criticos",
+        "litio",
+        "cobalto",
+        "cadena de suministro"
+      ],
+      "fuente": {
+        "nombre": "Valora Analitik",
+        "url": "https://www.valoraanalitik.com/quienes-dominan-el-mercado-de-minerales-criticos-en-el-mundo/"
+      },
+      "idioma_original": "es",
+      "tiempo_lectura_min": 5,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
+    {
+      "id": 1649,
+      "titulo": "OoOpsie, un simulador interactivo de pipelines de CPU fuera de orden",
+      "resumen": "Un desarrollador lanzó una herramienta web gratuita que visualiza el funcionamiento interno de distintos tipos de procesadores, incluyendo la ejecución fuera de orden (out-of-order), permitiendo experimentar con varias arquitecturas de CPU simuladas.",
+      "por_que_leerlo": "Es una forma práctica y visual de entender cómo piensan los procesadores por dentro, útil para quien construye o estudia hardware y electrónica.",
+      "seccion": "tecnologia",
+      "tags": [
+        "cpu",
+        "arquitectura de computadores",
+        "simulador",
+        "ingenieria"
+      ],
+      "fuente": {
+        "nombre": "Hacker News",
+        "url": "https://ooopsie.dev/"
+      },
+      "idioma_original": "en",
+      "tiempo_lectura_min": 6,
+      "interes_score": 7,
+      "fecha": "2027-01-01",
+      "added_date": "2027-01-02 03:05",
+      "auto_generated": true
+    },
     {
       "id": 1628,
       "titulo": "Los carros electricos ya son el 16% del mercado automotor en Colombia",
